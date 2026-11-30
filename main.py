@@ -16,27 +16,19 @@ MATCHING
     - all non-alphanumerics removed ("Spider-Man" == "Spiderman")
   Year (from releaseDate) used as tiebreaker when >1 candidate.
 
-LANDSCAPE DERIVATION
---------------------
-  If a movie has a poster URL but no landscape URL, we try to derive
-  the landscape URL from the poster URL by preserving the filename
-  and rebuilding against BMS's known landscape path:
-
-    poster  : https://in.bmscdn.com/events/moviecard/<file>.jpg
-           or https://assets-in.bmscdn.com/iedb/movies/images/.../<file>.jpg
-                ↓
-    derived : https://assets-in.bmscdn.com/iedb/movies/images/mobile/
-              listing/medium/<file>.jpg
-
-  Guard rails:
-    - Only for bmscdn hosts
-    - Derived image must be landscape-oriented (w > h)
-    - Download failure / non-landscape -> branded fallback
+LANDSCAPE RESOLUTION ORDER
+--------------------------
+  1. Explicit lp URL from source-2
+  2. Derived from poster URL (BMS filename rule)
+  3. Poster placed on white 640x360 canvas (bars on left/right)
+       - Skipped if the portrait is itself a branded fallback
+       - Tied to poster URL: regen when poster URL changes
+  4. Branded BFILMY logo fallback
 
 OUTPUT
 ------
   database/<slug>/poster.jpg              (400x600 letterboxed)
-  database/<slug>/landscape-poster.jpg    (640x360 cover-cropped)
+  database/<slug>/landscape-poster.jpg    (640x360)
   database/<slug>/metadata.json
   database-manifest.json
 
@@ -45,7 +37,7 @@ BEHAVIOUR
   - Existing valid asset + unchanged effective URL -> SKIP (no HTTP)
   - URL changed / file invalid                     -> regenerate that asset
   - Portrait download fails                        -> branded fallback
-  - Landscape: explicit lp -> derived from p -> branded fallback
+  - Landscape: explicit -> derived -> poster-bars -> fallback
   - Legacy images/<slug>.jpg migrated once, no re-download
   - Every generated file hard-capped at 20 KB
   - Atomic writes everywhere (crash-safe)
@@ -69,7 +61,7 @@ import unicodedata
 
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
-from typing import Any, Optional
+from typing import Any, Callable, Optional
 from urllib.parse import urlparse
 
 import requests
@@ -86,22 +78,18 @@ SOURCE_1_URL = (
     "https://raw.githubusercontent.com/unknownman2024/"
     "bms-interest-track/main/Bookmyshow%20Data/moviesdb.json"
 )
-
 SOURCE_2_URL = (
     "https://raw.githubusercontent.com/unknownman2024/"
     "bms-movies/refs/heads/main/moviedata.json"
 )
-
 LOGO_URL = "https://bfilmy.pages.dev/newlogo.png"
 
 DATABASE_DIR       = Path("database")
 MANIFEST_FILE      = Path("database-manifest.json")
 LEGACY_IMAGES_DIR  = Path("images")
 
-# Portrait (40:60)
-POSTER_WIDTH, POSTER_HEIGHT         = 400, 600
-# Landscape (16:9)
-LANDSCAPE_WIDTH, LANDSCAPE_HEIGHT   = 640, 360
+POSTER_WIDTH, POSTER_HEIGHT         = 400, 600        # 40:60
+LANDSCAPE_WIDTH, LANDSCAPE_HEIGHT   = 640, 360        # 16:9
 
 MAX_FILE_SIZE = 20 * 1024
 
@@ -114,20 +102,19 @@ BACKOFF_FACTOR    = 0.5
 MIN_QUALITY = 25
 MAX_QUALITY = 95
 
-RESIZE_FACTOR = 0.90
-MIN_PORTRAIT_W, MIN_PORTRAIT_H     = 120, 180
+RESIZE_FACTOR                      = 0.90
+MIN_PORTRAIT_W,  MIN_PORTRAIT_H    = 120, 180
 MIN_LANDSCAPE_W, MIN_LANDSCAPE_H   = 320, 180
 
 MAX_PIXELS       = 20_000_000
 MAX_SOURCE_BYTES = 15 * 1024 * 1024
 
-USER_AGENT = "BFILMY-Asset-Pipeline/5.1 (production)"
+USER_AGENT = "BFILMY-Asset-Pipeline/5.2 (production)"
 
 POSTER_FILE    = "poster.jpg"
 LANDSCAPE_FILE = "landscape-poster.jpg"
 METADATA_FILE  = "metadata.json"
 
-# BMS landscape listing path.
 BMS_LANDSCAPE_TEMPLATE = (
     "https://assets-in.bmscdn.com/iedb/movies/images/mobile/"
     "listing/medium/{filename}"
@@ -221,23 +208,6 @@ def _extract_year(value: Any) -> Optional[int]:
 # ============================================================
 
 def derive_landscape_url(poster_url: str) -> str:
-    """
-    Attempt to derive a BMS landscape URL from a poster URL.
-
-    Preserves the filename, rebuilds against BMS's medium listing path.
-
-    Examples that work:
-      https://in.bmscdn.com/events/moviecard/foo-et123-456.jpg
-        -> https://assets-in.bmscdn.com/iedb/movies/images/mobile/
-           listing/medium/foo-et123-456.jpg
-
-      https://assets-in.bmscdn.com/iedb/movies/images/mobile/
-      listing/xlarge/foo-et123-456.jpg
-        -> https://assets-in.bmscdn.com/iedb/movies/images/mobile/
-           listing/medium/foo-et123-456.jpg
-
-    Returns "" for non-BMS hosts or URLs without a usable filename.
-    """
     if not poster_url:
         return ""
     try:
@@ -245,25 +215,15 @@ def derive_landscape_url(poster_url: str) -> str:
         host = (parsed.netloc or "").lower()
         if "bmscdn" not in host:
             return ""
-
         filename = (parsed.path or "").rsplit("/", 1)[-1]
-        if not filename:
+        if not filename or not filename.lower().endswith((".jpg", ".jpeg", ".png", ".webp")):
             return ""
-        if not filename.lower().endswith((".jpg", ".jpeg", ".png", ".webp")):
-            return ""
-
         return BMS_LANDSCAPE_TEMPLATE.format(filename=filename)
     except Exception:
         return ""
 
 
 def effective_landscape_url(movie: dict) -> str:
-    """
-    The URL we would use for landscape generation, in preference order:
-      1. Explicit landscape URL from source-2 `lp`
-      2. Derived from poster URL
-      3. Empty (fallback)
-    """
     explicit = movie.get("landscapeUrl") or ""
     if explicit:
         return explicit
@@ -311,24 +271,20 @@ def download_json(url: str, label: str) -> dict[str, Any]:
     raw = response.content
     if not raw:
         raise ValueError(f"{label} returned empty response")
-
     logger.info(
         "  %s: %.2f MB (HTTP %s)",
         label, len(raw) / (1024 * 1024), response.status_code,
     )
-
     try:
         text = raw.decode("utf-8-sig").strip()
     except UnicodeDecodeError as exc:
         raise ValueError(f"{label} is not UTF-8") from exc
-
     try:
         data = json.loads(text)
     except json.JSONDecodeError as exc:
         logger.error("%s JSON parse failed. Preview:", label)
         logger.error("%s", text[:500].replace("\n", "\\n"))
         raise ValueError(f"{label} is not valid JSON") from exc
-
     if not isinstance(data, dict):
         raise ValueError(f"{label} root must be an object")
     logger.info("  %s: %d entries", label, len(data))
@@ -345,16 +301,10 @@ def normalize_source_1(data: dict) -> list[dict]:
             continue
         poster = str(movie.get("poster") or "").strip()
         out.append({
-            "source":       "moviesdb",
-            "code":         str(code),
-            "name":         name,
-            "posterUrl":    poster if poster.startswith(("http://", "https://")) else "",
-            "landscapeUrl": "",
-            "releaseDate":  movie.get("releaseDate"),
-            "rating":       None,
-            "duration":     None,
-            "genres":       [],
-            "languages":    [],
+            "source": "moviesdb", "code": str(code), "name": name,
+            "posterUrl": poster if poster.startswith(("http://", "https://")) else "",
+            "landscapeUrl": "", "releaseDate": movie.get("releaseDate"),
+            "rating": None, "duration": None, "genres": [], "languages": [],
         })
     return out
 
@@ -370,9 +320,7 @@ def normalize_source_2(data: dict) -> list[dict]:
         portrait  = str(movie.get("p") or "").strip()
         landscape = str(movie.get("lp") or "").strip()
         out.append({
-            "source":       "bms",
-            "code":         str(code),
-            "name":         name,
+            "source": "bms", "code": str(code), "name": name,
             "posterUrl":    portrait  if portrait.startswith(("http://", "https://")) else "",
             "landscapeUrl": landscape if landscape.startswith(("http://", "https://")) else "",
             "releaseDate":  movie.get("e"),
@@ -390,34 +338,26 @@ def normalize_source_2(data: dict) -> list[dict]:
 
 def _merge_pair(m1: dict, m2: dict) -> dict:
     return {
-        "name":         m1["name"],
-        "slug":         slugify(m1["name"]),
-        "moviesdbCode": m1["code"],
-        "bmsCode":      m2["code"],
+        "name": m1["name"], "slug": slugify(m1["name"]),
+        "moviesdbCode": m1["code"], "bmsCode": m2["code"],
         "posterUrl":    m1["posterUrl"] or m2["posterUrl"],
         "landscapeUrl": m2["landscapeUrl"],
         "releaseDate":  m1["releaseDate"] or m2["releaseDate"],
-        "rating":       m2["rating"],
-        "duration":     m2["duration"],
-        "genres":       m2["genres"],
-        "languages":    m2["languages"],
+        "rating":       m2["rating"], "duration": m2["duration"],
+        "genres":       m2["genres"], "languages": m2["languages"],
     }
 
 
 def _standalone(m: dict) -> dict:
     is_s1 = m["source"] == "moviesdb"
     return {
-        "name":         m["name"],
-        "slug":         slugify(m["name"]),
+        "name": m["name"], "slug": slugify(m["name"]),
         "moviesdbCode": m["code"] if is_s1 else None,
         "bmsCode":      m["code"] if not is_s1 else None,
-        "posterUrl":    m["posterUrl"],
-        "landscapeUrl": m["landscapeUrl"],
-        "releaseDate":  m["releaseDate"],
-        "rating":       m["rating"],
-        "duration":     m["duration"],
-        "genres":       m["genres"],
-        "languages":    m["languages"],
+        "posterUrl": m["posterUrl"], "landscapeUrl": m["landscapeUrl"],
+        "releaseDate": m["releaseDate"], "rating": m["rating"],
+        "duration": m["duration"], "genres": m["genres"],
+        "languages": m["languages"],
     }
 
 
@@ -432,10 +372,8 @@ def merge_sources(s1: list[dict], s2: list[dict]) -> list[dict]:
     for m1 in s1:
         key = match_key(m1["name"])
         candidates = index.get(key, [])
-
         if not candidates:
-            merged.append(_standalone(m1))
-            continue
+            merged.append(_standalone(m1)); continue
 
         if len(candidates) == 1:
             chosen = candidates[0]
@@ -448,7 +386,6 @@ def merge_sources(s1: list[dict], s2: list[dict]) -> list[dict]:
                 "Multiple source-2 candidates for %r (%d) -> picked %r",
                 m1["name"], len(candidates), chosen["name"],
             )
-
         used_keys.add(key)
         merged.append(_merge_pair(m1, chosen))
 
@@ -469,13 +406,11 @@ def _dedupe_slugs(movies: list[dict]) -> None:
         base = m["slug"]
         code = m.get("moviesdbCode") or m.get("bmsCode") or "x"
         if base not in seen:
-            seen[base] = code
-            continue
+            seen[base] = code; continue
         candidate = f"{base}-{slugify(code)}"
         i = 2
         while candidate in seen:
-            candidate = f"{base}-{slugify(code)}-{i}"
-            i += 1
+            candidate = f"{base}-{slugify(code)}-{i}"; i += 1
         logger.warning("Slug collision %r -> %r", base, candidate)
         m["slug"] = candidate
         seen[candidate] = code
@@ -522,7 +457,6 @@ def open_image(raw: bytes) -> Image.Image:
     if image.width * image.height > MAX_PIXELS:
         raise ValueError("image exceeds pixel limit")
     image = ImageOps.exif_transpose(image)
-
     if image.mode != "RGB":
         if "A" in image.getbands():
             bg = Image.new("RGB", image.size, "white")
@@ -546,35 +480,29 @@ def best_quality(image: Image.Image) -> tuple[bytes, int]:
     encoded = encode_jpeg(image, MAX_QUALITY)
     if len(encoded) <= MAX_FILE_SIZE:
         return encoded, MAX_QUALITY
-
     encoded = encode_jpeg(image, MIN_QUALITY)
     if len(encoded) > MAX_FILE_SIZE:
         return encoded, MIN_QUALITY
-
     low, high = MIN_QUALITY, MAX_QUALITY
     best_data, best_q = encoded, MIN_QUALITY
     while low <= high:
         q = (low + high) // 2
         encoded = encode_jpeg(image, q)
         if len(encoded) <= MAX_FILE_SIZE:
-            best_data, best_q = encoded, q
-            low = q + 1
+            best_data, best_q = encoded, q; low = q + 1
         else:
             high = q - 1
     return best_data, best_q
 
 
 def fit_to_canvas(image: Image.Image, target_w: int, target_h: int, mode: str) -> Image.Image:
-    """mode: 'letterbox' (fit) or 'cover' (fill & crop)."""
     if mode == "cover":
         scale = max(target_w / image.width, target_h / image.height)
     else:
         scale = min(target_w / image.width, target_h / image.height)
-
     nw = max(1, int(image.width  * scale))
     nh = max(1, int(image.height * scale))
     scaled = image.resize((nw, nh), Image.Resampling.LANCZOS)
-
     canvas = Image.new("RGB", (target_w, target_h), "black")
     canvas.paste(scaled, ((target_w - nw) // 2, (target_h - nh) // 2))
     return canvas
@@ -641,9 +569,7 @@ def wrap_text(draw, text: str, font, max_width: int) -> list[str]:
 def download_logo() -> Optional[Image.Image]:
     try:
         logger.info("Downloading BFILMY logo ...")
-        resp = get_session().get(
-            LOGO_URL, timeout=(CONNECT_TIMEOUT, READ_TIMEOUT)
-        )
+        resp = get_session().get(LOGO_URL, timeout=(CONNECT_TIMEOUT, READ_TIMEOUT))
         resp.raise_for_status()
         img = Image.open(io.BytesIO(resp.content))
         img.load()
@@ -673,14 +599,10 @@ def create_portrait_fallback(movie_name: str, logo: Optional[Image.Image]):
     W, H = POSTER_WIDTH, POSTER_HEIGHT
     image = Image.new("RGB", (W, H), "#090909")
     draw = ImageDraw.Draw(image)
-
     for y in range(H):
         v = int(8 + 22 * y / H)
         draw.line([(0, y), (W, y)], fill=(v, v, v + 8))
-
-    draw.rounded_rectangle(
-        (12, 12, W - 12, H - 12), radius=18, outline="#D92BFF", width=3,
-    )
+    draw.rounded_rectangle((12, 12, W - 12, H - 12), radius=18, outline="#D92BFF", width=3)
 
     if logo is not None:
         image = _blit_logo(image, logo, 230, 170, W // 2, 45)
@@ -690,12 +612,10 @@ def create_portrait_fallback(movie_name: str, logo: Optional[Image.Image]):
     if len(movie_name) > 35: size = 34
     if len(movie_name) > 55: size = 28
     if len(movie_name) > 75: size = 24
-
     font = get_font(size, bold=True)
     lines = wrap_text(draw, movie_name, font, 330)[:5]
     line_h = size + 10
     start_y = 300 - (len(lines) * line_h) // 2
-
     for i, line in enumerate(lines):
         w = draw.textbbox((0, 0), line, font=font)[2]
         x, y = (W - w) // 2, start_y + i * line_h
@@ -720,21 +640,17 @@ def create_portrait_fallback(movie_name: str, logo: Optional[Image.Image]):
 
 
 # ============================================================
-# FALLBACK — LANDSCAPE
+# FALLBACK — LANDSCAPE (logo card)
 # ============================================================
 
 def create_landscape_fallback(movie_name: str, logo: Optional[Image.Image]):
     W, H = LANDSCAPE_WIDTH, LANDSCAPE_HEIGHT
     image = Image.new("RGB", (W, H), "#090909")
     draw = ImageDraw.Draw(image)
-
     for y in range(H):
         v = int(10 + 26 * y / H)
         draw.line([(0, y), (W, y)], fill=(v, v - 2, v + 12))
-
-    draw.rounded_rectangle(
-        (10, 10, W - 10, H - 10), radius=16, outline="#D92BFF", width=3,
-    )
+    draw.rounded_rectangle((10, 10, W - 10, H - 10), radius=16, outline="#D92BFF", width=3)
 
     if logo is not None:
         image = _blit_logo(image, logo, 180, 78, W // 2, 28)
@@ -744,12 +660,10 @@ def create_landscape_fallback(movie_name: str, logo: Optional[Image.Image]):
     if len(movie_name) > 30: size = 38
     if len(movie_name) > 45: size = 32
     if len(movie_name) > 60: size = 26
-
     font = get_font(size, bold=True)
     lines = wrap_text(draw, movie_name, font, W - 100)[:3]
     line_h = size + 8
     start_y = 180 - (len(lines) * line_h) // 2
-
     for i, line in enumerate(lines):
         w = draw.textbbox((0, 0), line, font=font)[2]
         x, y = (W - w) // 2, start_y + i * line_h
@@ -764,6 +678,24 @@ def create_landscape_fallback(movie_name: str, logo: Optional[Image.Image]):
 
 
 # ============================================================
+# POSTER-BARS LANDSCAPE
+# Place the poster centered on a white 640x360 canvas.
+# ============================================================
+
+def create_landscape_from_poster(poster_image: Image.Image):
+    W, H = LANDSCAPE_WIDTH, LANDSCAPE_HEIGHT
+    canvas = Image.new("RGB", (W, H), "white")
+
+    scale = min(W / poster_image.width, H / poster_image.height)
+    nw = max(1, int(poster_image.width * scale))
+    nh = max(1, int(poster_image.height * scale))
+    scaled = poster_image.resize((nw, nh), Image.Resampling.LANCZOS)
+
+    canvas.paste(scaled, ((W - nw) // 2, (H - nh) // 2))
+    return compress_to_target(canvas, MIN_LANDSCAPE_W, MIN_LANDSCAPE_H)
+
+
+# ============================================================
 # ATOMIC WRITE
 # ============================================================
 
@@ -772,15 +704,11 @@ def atomic_write_bytes(path: Path, data: bytes) -> None:
     fd, name = tempfile.mkstemp(prefix=f".{path.stem}.", suffix=".tmp", dir=path.parent)
     try:
         with os.fdopen(fd, "wb") as f:
-            f.write(data)
-            f.flush()
-            os.fsync(f.fileno())
+            f.write(data); f.flush(); os.fsync(f.fileno())
         os.replace(name, path)
     finally:
-        try:
-            os.unlink(name)
-        except FileNotFoundError:
-            pass
+        try: os.unlink(name)
+        except FileNotFoundError: pass
 
 
 def atomic_write_text(path: Path, text: str) -> None:
@@ -788,15 +716,11 @@ def atomic_write_text(path: Path, text: str) -> None:
     fd, name = tempfile.mkstemp(prefix=f".{path.stem}.", suffix=".tmp", dir=path.parent)
     try:
         with os.fdopen(fd, "w", encoding="utf-8") as f:
-            f.write(text)
-            f.flush()
-            os.fsync(f.fileno())
+            f.write(text); f.flush(); os.fsync(f.fileno())
         os.replace(name, path)
     finally:
-        try:
-            os.unlink(name)
-        except FileNotFoundError:
-            pass
+        try: os.unlink(name)
+        except FileNotFoundError: pass
 
 
 # ============================================================
@@ -804,21 +728,43 @@ def atomic_write_text(path: Path, text: str) -> None:
 # ============================================================
 
 def needs_regen(path: Path, effective_url: str, prev: Optional[dict]) -> bool:
-    """True if this asset must be (re)fetched."""
     if not is_valid_existing_file(path):
         return True
     if not prev:
-        return False  # adopt existing, no HTTP
+        return False
     if (prev.get("sourceUrl") or "") != (effective_url or ""):
         return True
     return False
 
 
+def landscape_needs_regen(
+    movie: dict, prev_landscape: Optional[dict], path: Path,
+) -> bool:
+    """Landscape-aware regen decision (tracks poster-bars dependency)."""
+    if not is_valid_existing_file(path):
+        return True
+    if not prev_landscape:
+        return False
+
+    effective = effective_landscape_url(movie)
+    if (prev_landscape.get("sourceUrl") or "") != effective:
+        return True
+
+    if prev_landscape.get("type") == "poster-bars":
+        prev_poster = prev_landscape.get("posterSourceUrl") or ""
+        curr_poster = movie.get("posterUrl") or ""
+        if prev_poster != curr_poster:
+            return True
+    return False
+
+
 # ============================================================
-# GENERATE — PORTRAIT
+# GENERATE — PORTRAIT (returns info + raw image for reuse)
 # ============================================================
 
-def generate_portrait(movie: dict, path: Path, logo: Optional[Image.Image]) -> dict:
+def generate_portrait(
+    movie: dict, path: Path, logo: Optional[Image.Image],
+) -> tuple[dict, Optional[Image.Image]]:
     url = movie.get("posterUrl") or ""
     reason = "no-poster-url"
 
@@ -827,41 +773,47 @@ def generate_portrait(movie: dict, path: Path, logo: Optional[Image.Image]) -> d
             raw = download_image(url)
             source_hash = hashlib.sha256(raw).hexdigest()
             image = open_image(raw)
+            source_image = image  # fit_to_canvas does not mutate it
+
             canvas = fit_to_canvas(image, POSTER_WIDTH, POSTER_HEIGHT, "letterbox")
             data, q, w, h = compress_to_target(canvas, MIN_PORTRAIT_W, MIN_PORTRAIT_H)
             atomic_write_bytes(path, data)
-            return {
+
+            return ({
                 "file": POSTER_FILE, "size": len(data),
                 "sizeKB": round(len(data) / 1024, 2),
                 "quality": q, "width": w, "height": h,
                 "type": "original", "sourceUrl": url,
                 "sourceHash": source_hash,
-            }
+            }, source_image)
         except Exception as exc:
             logger.warning("Portrait download failed | %s | %s", movie["name"], exc)
             reason = str(exc)[:160]
 
     data, q, w, h = create_portrait_fallback(movie["name"], logo)
     atomic_write_bytes(path, data)
-    return {
+    return ({
         "file": POSTER_FILE, "size": len(data),
         "sizeKB": round(len(data) / 1024, 2),
         "quality": q, "width": w, "height": h,
         "type": "fallback", "sourceUrl": url,
         "fallbackReason": reason,
-    }
+    }, None)
 
 
 # ============================================================
-# GENERATE — LANDSCAPE  (explicit -> derived -> fallback)
+# GENERATE — LANDSCAPE
+# explicit -> derived -> poster-bars -> fallback
 # ============================================================
 
-def generate_landscape(movie: dict, path: Path, logo: Optional[Image.Image]) -> dict:
+def generate_landscape(
+    movie: dict, path: Path, logo: Optional[Image.Image],
+    poster_image_provider: Optional[Callable[[], Optional[Image.Image]]] = None,
+) -> dict:
     explicit_url = movie.get("landscapeUrl") or ""
     derived_url  = derive_landscape_url(movie.get("posterUrl") or "") if not explicit_url else ""
     effective    = explicit_url or derived_url
 
-    # Ordered attempts: explicit lp first, then derived from poster.
     attempts: list[tuple[str, str]] = []
     if explicit_url:
         attempts.append(("explicit", explicit_url))
@@ -875,19 +827,16 @@ def generate_landscape(movie: dict, path: Path, logo: Optional[Image.Image]) -> 
             raw = download_image(url)
             image = open_image(raw)
 
-            # Derived must actually be landscape-oriented.
-            # BMS can return a portrait placeholder for bad filenames.
+            # Reject derived if not actually landscape-oriented
             if kind == "derived" and image.width <= image.height:
                 raise ValueError(
-                    f"derived image is {image.width}x{image.height} "
-                    "(not landscape)"
+                    f"derived image is {image.width}x{image.height} (not landscape)"
                 )
 
             source_hash = hashlib.sha256(raw).hexdigest()
             canvas = fit_to_canvas(image, LANDSCAPE_WIDTH, LANDSCAPE_HEIGHT, "cover")
             data, q, w, h = compress_to_target(canvas, MIN_LANDSCAPE_W, MIN_LANDSCAPE_H)
             atomic_write_bytes(path, data)
-
             return {
                 "file": LANDSCAPE_FILE, "size": len(data),
                 "sizeKB": round(len(data) / 1024, 2),
@@ -898,13 +847,32 @@ def generate_landscape(movie: dict, path: Path, logo: Optional[Image.Image]) -> 
                 "sourceHash": source_hash,
             }
         except Exception as exc:
-            logger.warning(
-                "Landscape %s URL failed | %s | %s",
-                kind, movie["name"], exc,
-            )
+            logger.warning("Landscape %s URL failed | %s | %s",
+                           kind, movie["name"], exc)
             last_reason = f"{kind}-failed: {str(exc)[:120]}"
 
-    # Branded fallback.
+    # ---- Level 3: poster on white bars ----
+    if poster_image_provider is not None:
+        try:
+            poster_img = poster_image_provider()
+            if poster_img is not None:
+                data, q, w, h = create_landscape_from_poster(poster_img)
+                atomic_write_bytes(path, data)
+                return {
+                    "file": LANDSCAPE_FILE, "size": len(data),
+                    "sizeKB": round(len(data) / 1024, 2),
+                    "quality": q, "width": w, "height": h,
+                    "type": "poster-bars",
+                    "sourceUrl": effective,
+                    "posterSourceUrl": movie.get("posterUrl") or "",
+                    "fallbackReason": last_reason,
+                }
+        except Exception as exc:
+            logger.warning("Poster-bars landscape failed | %s | %s",
+                           movie["name"], exc)
+            last_reason = f"poster-bars-failed: {str(exc)[:120]}"
+
+    # ---- Level 4: branded logo fallback ----
     data, q, w, h = create_landscape_fallback(movie["name"], logo)
     atomic_write_bytes(path, data)
     return {
@@ -917,7 +885,7 @@ def generate_landscape(movie: dict, path: Path, logo: Optional[Image.Image]) -> 
 
 
 # ============================================================
-# ADOPTION (existing file, no history)
+# ADOPTION (existing file, no manifest history)
 # ============================================================
 
 def adopt_existing(path: Path, url: str, filename: str) -> dict:
@@ -943,6 +911,7 @@ def build_metadata(movie: dict, poster: dict, landscape: dict) -> dict:
     if movie.get("bmsCode"):
         codes["bms"] = movie["bmsCode"]
 
+    landscape_type = landscape.get("type", "fallback")
     return {
         "version": 1,
         "slug": movie["slug"],
@@ -965,8 +934,8 @@ def build_metadata(movie: dict, poster: dict, landscape: dict) -> dict:
                 "file": LANDSCAPE_FILE,
                 "width": landscape["width"],
                 "height": landscape["height"],
-                "type": landscape["type"],
-                "derived": landscape["type"] == "derived",
+                "type": landscape_type,
+                "derived": landscape_type in ("derived", "poster-bars"),
                 "sourceUrl": landscape.get("sourceUrl") or None,
             },
         },
@@ -998,8 +967,9 @@ def migrate_legacy(slug: str) -> None:
 # PER-MOVIE PROCESSING
 # ============================================================
 
-def process_movie(movie: dict, prev_entry: Optional[dict],
-                  logo: Optional[Image.Image]) -> dict:
+def process_movie(
+    movie: dict, prev_entry: Optional[dict], logo: Optional[Image.Image],
+) -> dict:
     slug = movie["slug"]
     folder = DATABASE_DIR / slug
     folder.mkdir(parents=True, exist_ok=True)
@@ -1008,28 +978,59 @@ def process_movie(movie: dict, prev_entry: Optional[dict],
     landscape_path = folder / LANDSCAPE_FILE
     metadata_path  = folder / METADATA_FILE
 
-    prev_entry = prev_entry or {}
+    prev_entry     = prev_entry or {}
     prev_poster    = prev_entry.get("poster")
     prev_landscape = prev_entry.get("landscape")
 
-    effective_landscape = effective_landscape_url(movie)
+    poster_needs = needs_regen(poster_path, movie.get("posterUrl") or "", prev_poster)
 
     # ---- Portrait ----
-    if needs_regen(poster_path, movie.get("posterUrl") or "", prev_poster):
-        poster_info = generate_portrait(movie, poster_path, logo)
+    poster_image: Optional[Image.Image] = None
+    if poster_needs:
+        poster_info, poster_image = generate_portrait(movie, poster_path, logo)
     elif prev_poster:
         poster_info = prev_poster
     else:
-        poster_info = adopt_existing(poster_path, movie.get("posterUrl") or "", POSTER_FILE)
+        poster_info = adopt_existing(
+            poster_path, movie.get("posterUrl") or "", POSTER_FILE,
+        )
 
     # ---- Landscape ----
-    if needs_regen(landscape_path, effective_landscape, prev_landscape):
-        landscape_info = generate_landscape(movie, landscape_path, logo)
+    landscape_needs = landscape_needs_regen(movie, prev_landscape, landscape_path)
+
+    # Force regen when a poster-bars landscape's source poster just changed
+    if (poster_needs
+            and prev_landscape
+            and prev_landscape.get("type") == "poster-bars"):
+        landscape_needs = True
+
+    if landscape_needs:
+        # Lazy provider — only fetches poster image if levels 1 & 2 fail
+        def poster_provider() -> Optional[Image.Image]:
+            if poster_image is not None:
+                return poster_image
+            # Only use real posters, never the branded fallback
+            if poster_info.get("type") not in ("original", "cached"):
+                return None
+            poster_url = movie.get("posterUrl") or ""
+            if not poster_url:
+                return None
+            try:
+                raw = download_image(poster_url)
+                return open_image(raw)
+            except Exception:
+                return None
+
+        landscape_info = generate_landscape(
+            movie, landscape_path, logo, poster_provider,
+        )
     elif prev_landscape:
         landscape_info = prev_landscape
     else:
         landscape_info = adopt_existing(
-            landscape_path, effective_landscape, LANDSCAPE_FILE,
+            landscape_path,
+            effective_landscape_url(movie),
+            LANDSCAPE_FILE,
         )
 
     # ---- Metadata ----
@@ -1071,7 +1072,6 @@ def main() -> int:
     manifest_movies = manifest["movies"]
     logger.info("Previous manifest entries: %d", len(manifest_movies))
 
-    # ---- Load sources ----
     try:
         db1 = download_json(SOURCE_1_URL, "moviesdb.json")
         db2 = download_json(SOURCE_2_URL, "moviedata.json")
@@ -1089,70 +1089,80 @@ def main() -> int:
         return 1
     logger.info("Merged movies: %d", len(movies))
 
-    # ---- Logo (once) ----
     logo = download_logo()
 
-    # ---- Plan delta ----
+    # ---- Delta planning ----
     to_process: list[dict] = []
     cached = 0
     derived_candidates = 0
+    bars_candidates = 0
+
     for movie in movies:
         migrate_legacy(movie["slug"])
         prev = manifest_movies.get(movie["slug"])
         folder = DATABASE_DIR / movie["slug"]
 
-        effective_landscape = effective_landscape_url(movie)
-        if (not (movie.get("landscapeUrl") or "")) and effective_landscape:
-            derived_candidates += 1
-
-        needs_work = (
-            needs_regen(folder / POSTER_FILE,
-                        movie.get("posterUrl") or "",
-                        (prev or {}).get("poster"))
-            or
-            needs_regen(folder / LANDSCAPE_FILE,
-                        effective_landscape,
-                        (prev or {}).get("landscape"))
+        poster_needs = needs_regen(
+            folder / POSTER_FILE, movie.get("posterUrl") or "",
+            (prev or {}).get("poster"),
+        )
+        landscape_needs = landscape_needs_regen(
+            movie, (prev or {}).get("landscape"), folder / LANDSCAPE_FILE,
         )
 
-        if needs_work:
+        if (poster_needs
+                and prev
+                and prev.get("landscape")
+                and prev["landscape"].get("type") == "poster-bars"):
+            landscape_needs = True
+
+        effective = effective_landscape_url(movie)
+        if (not (movie.get("landscapeUrl") or "")) and effective:
+            derived_candidates += 1
+        if (not effective) and (movie.get("posterUrl") or ""):
+            bars_candidates += 1
+
+        if poster_needs or landscape_needs:
             to_process.append(movie)
         else:
             cached += 1
 
     logger.info("Cached         : %d", cached)
     logger.info("To process     : %d", len(to_process))
-    logger.info("Landscape derivable (no lp but poster present): %d", derived_candidates)
+    logger.info("Landscape via derivation (no lp): %d", derived_candidates)
+    logger.info("Landscape via poster-bars       : %d", bars_candidates)
 
     # ============================================================
-    # FAST PATH — nothing to download, just refresh metadata
+    # FAST PATH — nothing to download, refresh metadata only
     # ============================================================
     if not to_process:
         logger.info("Nothing to download. Refreshing metadata for stale entries.")
-
         refreshed = 0
+
         for movie in movies:
             prev = manifest_movies.get(movie["slug"], {})
             folder = DATABASE_DIR / movie["slug"]
             if not (folder / POSTER_FILE).exists():
                 continue
 
-            effective_landscape = effective_landscape_url(movie)
+            effective = effective_landscape_url(movie)
 
             poster_info = prev.get("poster") or adopt_existing(
                 folder / POSTER_FILE, movie.get("posterUrl") or "", POSTER_FILE,
             )
             landscape_info = prev.get("landscape") or adopt_existing(
-                folder / LANDSCAPE_FILE, effective_landscape, LANDSCAPE_FILE,
+                folder / LANDSCAPE_FILE, effective, LANDSCAPE_FILE,
             )
 
             metadata = build_metadata(movie, poster_info, landscape_info)
             mhash = metadata_fingerprint(metadata)
 
-            if (prev.get("metadataHash") != mhash) or not (folder / METADATA_FILE).exists():
+            if (prev.get("metadataHash") != mhash
+                    or not (folder / METADATA_FILE).exists()):
                 atomic_write_text(
                     folder / METADATA_FILE,
-                    json.dumps(metadata, indent=2, ensure_ascii=False, sort_keys=True) + "\n",
+                    json.dumps(metadata, indent=2, ensure_ascii=False,
+                               sort_keys=True) + "\n",
                 )
                 refreshed += 1
 
@@ -1181,7 +1191,7 @@ def main() -> int:
     # ============================================================
     logger.info("Starting %d workers ...", WORKERS)
     orig_portrait = fb_portrait = 0
-    orig_landscape = derived_landscape = fb_landscape = 0
+    orig_landscape = derived_landscape = bars_landscape = fb_landscape = 0
 
     with ThreadPoolExecutor(max_workers=WORKERS) as pool:
         futures = {
@@ -1199,18 +1209,22 @@ def main() -> int:
 
             p, l = result["poster"], result["landscape"]
 
-            if p["type"] == "original":     orig_portrait += 1
-            else:                           fb_portrait   += 1
+            if p["type"] == "original":
+                orig_portrait += 1
+            else:
+                fb_portrait += 1
 
-            if l["type"] == "original":     orig_landscape    += 1
-            elif l["type"] == "derived":    derived_landscape += 1
-            else:                           fb_landscape      += 1
+            lt = l["type"]
+            if   lt == "original":    orig_landscape    += 1
+            elif lt == "derived":     derived_landscape += 1
+            elif lt == "poster-bars": bars_landscape    += 1
+            else:                     fb_landscape      += 1
 
             logger.info(
-                "OK | %-50s | P %5.1fKB(%-7s) | L %5.1fKB(%-7s)",
+                "OK | %-50s | P %5.1fKB(%-9s) | L %5.1fKB(%-11s)",
                 movie["name"][:50],
-                p["sizeKB"], p["type"][:7],
-                l["sizeKB"], l["type"][:7],
+                p["sizeKB"], p["type"][:9],
+                l["sizeKB"], l["type"][:11],
             )
 
             manifest_movies[movie["slug"]] = result
@@ -1227,7 +1241,8 @@ def main() -> int:
     logger.info("Portrait   original    : %d    fallback: %d",
                 orig_portrait, fb_portrait)
     logger.info("Landscape  original    : %d", orig_landscape)
-    logger.info("Landscape  derived     : %d  (from poster)", derived_landscape)
+    logger.info("Landscape  derived     : %d  (from poster URL)", derived_landscape)
+    logger.info("Landscape  poster-bars : %d  (poster on white canvas)", bars_landscape)
     logger.info("Landscape  fallback    : %d", fb_landscape)
     logger.info("Elapsed                : %.2f s", elapsed)
     logger.info("=" * 60)
