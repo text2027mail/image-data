@@ -1,13 +1,9 @@
-name: Update Movie Posters
+name: Update Movie Assets
 
 on:
-
   workflow_dispatch:
-
   schedule:
-    # Every 12 hours
     - cron: "0 */12 * * *"
-
   push:
     paths:
       - "main.py"
@@ -18,23 +14,18 @@ permissions:
   contents: write
 
 concurrency:
-  group: bfilmy-movie-posters
+  group: bfilmy-movie-assets
   cancel-in-progress: true
 
 jobs:
-
   posters:
-
     runs-on: ubuntu-latest
-
-    timeout-minutes: 25
+    timeout-minutes: 35
 
     steps:
-
       # ======================================================
       # CHECKOUT
       # ======================================================
-
       - name: Checkout repository
         uses: actions/checkout@v4
         with:
@@ -43,7 +34,6 @@ jobs:
       # ======================================================
       # PYTHON
       # ======================================================
-
       - name: Setup Python
         uses: actions/setup-python@v5
         with:
@@ -53,7 +43,6 @@ jobs:
       # ======================================================
       # INSTALL
       # ======================================================
-
       - name: Install dependencies
         run: |
           python -m pip install --upgrade pip
@@ -62,163 +51,129 @@ jobs:
       # ======================================================
       # RUN PIPELINE
       # ======================================================
-
-      - name: Download and generate posters
+      - name: Download and generate assets
         run: |
           python main.py
 
       # ======================================================
-      # VERIFY
+      # VERIFY (portrait + landscape + metadata)
       # ======================================================
-
-      - name: Verify poster files
+      - name: Verify asset files
         shell: bash
         run: |
-
           set -e
 
           echo "======================================"
-          echo "VERIFYING POSTER FILES"
+          echo "VERIFYING ASSET FILES"
           echo "======================================"
 
-          COUNT=0
+          IMG_COUNT=0
+          META_COUNT=0
           FAILED=0
 
-          while IFS= read -r -d '' FILE
-          do
-
+          # ---------- JPEGs must be 1..20480 bytes ----------
+          while IFS= read -r -d '' FILE; do
             SIZE=$(stat -c%s "$FILE")
-
-            if [ "$SIZE" -gt 20480 ]
-            then
-
-              echo "ERROR:"
-              echo "$FILE = $SIZE bytes"
-
+            if [ "$SIZE" -gt 20480 ]; then
+              echo "ERROR (oversized): $FILE = $SIZE bytes"
               FAILED=1
-
             fi
-
-            if [ "$SIZE" -le 0 ]
-            then
-
-              echo "ERROR:"
-              echo "$FILE is empty"
-
+            if [ "$SIZE" -le 0 ]; then
+              echo "ERROR (empty):     $FILE"
               FAILED=1
-
             fi
+            IMG_COUNT=$((IMG_COUNT + 1))
+          done < <(find database -type f -name "*.jpg" -print0)
 
-            COUNT=$((COUNT + 1))
-
-          done < <(
-            find images \
-              -type f \
-              -name "*.jpg" \
-              -print0
-          )
+          # ---------- Every slug folder must have metadata.json ----------
+          while IFS= read -r -d '' DIR; do
+            if [ ! -s "$DIR/metadata.json" ]; then
+              echo "ERROR (missing metadata): $DIR/metadata.json"
+              FAILED=1
+            else
+              META_COUNT=$((META_COUNT + 1))
+            fi
+          done < <(find database -mindepth 1 -maxdepth 1 -type d -print0)
 
           echo ""
-          echo "Verified posters: $COUNT"
+          echo "Verified images   : $IMG_COUNT"
+          echo "Verified metadata : $META_COUNT"
 
-          if [ "$FAILED" -ne 0 ]
-          then
+          if [ "$FAILED" -ne 0 ]; then
             echo ""
-            echo "Poster validation failed."
+            echo "Asset validation failed."
             exit 1
           fi
 
           echo ""
-          echo "All posters are <= 20 KB."
+          echo "All JPEGs are 1..20480 bytes."
+          echo "All slug folders have metadata.json."
 
       # ======================================================
       # SHOW GIT STATUS
       # ======================================================
-
       - name: Show Git status
         run: |
           echo "======================================"
           echo "GIT STATUS"
           echo "======================================"
-
           git status --short
 
       # ======================================================
-      # STAGE EVERYTHING
-      #
-      # IMPORTANT:
-      #
-      # git diff does not see untracked files.
-      # git add does.
+      # STAGE
       # ======================================================
-
-      - name: Stage poster changes
+      - name: Stage asset changes
         run: |
+          git add database/
+          git add database-manifest.json
 
-          git add images/
-          git add poster-manifest.json
+          # One-time legacy cleanup — safe to leave in permanently.
+          # After the first successful run these paths no longer exist.
+          if [ -d images ]; then
+            git add -A images/ || true
+          fi
+          if [ -f poster-manifest.json ]; then
+            git add -A poster-manifest.json || true
+          fi
 
       # ======================================================
-      # CHECK STAGED CHANGES
+      # DETECT CHANGES
       # ======================================================
-
       - name: Check staged changes
         id: changes
         shell: bash
         run: |
-
-          if git diff --cached --quiet
-          then
-
+          if git diff --cached --quiet; then
             echo "changed=false" >> "$GITHUB_OUTPUT"
-
             echo "No staged changes."
-
           else
-
             echo "changed=true" >> "$GITHUB_OUTPUT"
-
             echo "Changes detected."
-
-            echo ""
-            echo "Staged files:"
             git diff --cached --stat
-
           fi
 
       # ======================================================
       # COMMIT
       # ======================================================
-
-      - name: Commit poster updates
+      - name: Commit asset updates
         if: steps.changes.outputs.changed == 'true'
         run: |
-
-          git config user.name \
-            "github-actions[bot]"
-
-          git config user.email \
-            "41898282+github-actions[bot]@users.noreply.github.com"
-
-          git commit \
-            -m "chore: update movie posters"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: update movie assets (database/)"
 
       # ======================================================
       # PUSH
       # ======================================================
-
-      - name: Push poster updates
+      - name: Push asset updates
         if: steps.changes.outputs.changed == 'true'
         run: |
-
           git push
 
       # ======================================================
       # NO CHANGES
       # ======================================================
-
       - name: Nothing to push
         if: steps.changes.outputs.changed == 'false'
         run: |
-
           echo "No changes to push."
