@@ -1,45 +1,38 @@
 #!/usr/bin/env python3
-
 """
-BFILMY Production Movie Poster Pipeline
-=======================================
+BFILMY Multi-Source Movie Asset Pipeline
+=========================================
 
-SOURCE:
-moviesdb.json
+SOURCES
+-------
+  1. moviesdb.json   -> portrait poster, name, releaseDate (sparse)
+  2. moviedata.json  -> portrait (p) + landscape (lp) + rich metadata
 
-OUTPUT:
-images/<movie-slug>.jpg
+MATCHING
+--------
+  Movies matched across sources by NORMALIZED NAME (aggressive):
+    - lowercase, ASCII-folded
+    - parentheticals stripped   ("Border 2 (Hindi)" -> "border 2")
+    - all non-alphanumerics removed ("Spider-Man" == "Spiderman")
+  Year (from releaseDate) used as tiebreaker when >1 candidate.
 
-IMAGE:
-400x600 portrait (40:60 / 2:3)
+OUTPUT
+------
+  database/<slug>/poster.jpg              (400x600 letterboxed)
+  database/<slug>/landscape-poster.jpg    (640x360 cover-cropped)
+  database/<slug>/metadata.json
+  database-manifest.json
 
-MAX SIZE:
-20 KB
-
-BEHAVIOUR:
-
-1. Fetch moviesdb.json once.
-2. Check local manifest/files.
-3. Existing valid poster:
-      -> SKIP
-      -> NO BMS REQUEST
-
-4. New movie:
-      -> Download BMS poster
-
-5. BMS poster download fails:
-      -> Generate BFILMY fallback poster
-      -> Save it
-      -> Do NOT retry every run
-
-6. Poster URL changes:
-      -> Download new poster
-
-7. Existing fallback:
-      -> SKIP
-      -> NO BMS REQUEST
-
-8. GitHub Actions stages ALL files and pushes them.
+BEHAVIOUR
+---------
+  - Existing valid asset + unchanged URL -> SKIP (no HTTP)
+  - URL changed / file invalid           -> regenerate that asset only
+  - Portrait download fails              -> branded fallback
+  - Landscape URL absent or fails        -> branded landscape fallback
+  - Legacy images/<slug>.jpg             -> migrated once, no re-download
+  - Every generated file hard-capped at 20 KB
+  - Atomic writes everywhere (crash-safe)
+  - Idempotent: re-runs with no source change do ZERO HTTP for assets
 """
 
 from __future__ import annotations
@@ -50,14 +43,16 @@ import json
 import logging
 import os
 import re
+import shutil
 import sys
 import tempfile
+import threading
 import time
 import unicodedata
 
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
-from typing import Any
+from typing import Any, Optional
 
 import requests
 from PIL import Image, ImageDraw, ImageFont, ImageOps
@@ -69,81 +64,50 @@ from urllib3.util.retry import Retry
 # CONFIG
 # ============================================================
 
-SOURCE_URL = (
-    "https://raw.githubusercontent.com/"
-    "unknownman2024/"
-    "bms-interest-track/"
-    "main/"
-    "Bookmyshow%20Data/"
-    "moviesdb.json"
+SOURCE_1_URL = (
+    "https://raw.githubusercontent.com/unknownman2024/"
+    "bms-interest-track/main/Bookmyshow%20Data/moviesdb.json"
 )
 
-LOGO_URL = (
-    "https://bfilmy.pages.dev/newlogo.png"
+SOURCE_2_URL = (
+    "https://raw.githubusercontent.com/unknownman2024/"
+    "bms-movies/refs/heads/main/moviedata.json"
 )
 
-OUTPUT_DIR = Path("images")
+LOGO_URL = "https://bfilmy.pages.dev/newlogo.png"
 
-MANIFEST_FILE = Path(
-    "poster-manifest.json"
-)
+DATABASE_DIR       = Path("database")
+MANIFEST_FILE      = Path("database-manifest.json")
+LEGACY_IMAGES_DIR  = Path("images")
 
-# ------------------------------------------------------------
-# Image size
-# 40:60 = 2:3
-# ------------------------------------------------------------
-
-POSTER_WIDTH = 400
-POSTER_HEIGHT = 600
-
-# ------------------------------------------------------------
-# Maximum output size
-# ------------------------------------------------------------
+# Portrait poster canvas
+POSTER_WIDTH, POSTER_HEIGHT          = 400, 600
+# Landscape banner canvas (16:9)
+LANDSCAPE_WIDTH, LANDSCAPE_HEIGHT    = 640, 360
 
 MAX_FILE_SIZE = 20 * 1024
 
-# ------------------------------------------------------------
-# Concurrent downloads
-# ------------------------------------------------------------
-
-WORKERS = 32
-
-# ------------------------------------------------------------
-# HTTP
-# ------------------------------------------------------------
-
-CONNECT_TIMEOUT = 10
-READ_TIMEOUT = 30
-
-MAX_RETRIES = 4
-BACKOFF_FACTOR = 0.5
-
-# ------------------------------------------------------------
-# JPEG quality
-# ------------------------------------------------------------
+WORKERS           = 32
+CONNECT_TIMEOUT   = 10
+READ_TIMEOUT      = 30
+MAX_RETRIES       = 4
+BACKOFF_FACTOR    = 0.5
 
 MIN_QUALITY = 25
 MAX_QUALITY = 95
 
-# ------------------------------------------------------------
-# Resize
-# ------------------------------------------------------------
-
 RESIZE_FACTOR = 0.90
-
-MIN_WIDTH = 120
-MIN_HEIGHT = 180
+MIN_PORTRAIT_W, MIN_PORTRAIT_H     = 120, 180
+MIN_LANDSCAPE_W, MIN_LANDSCAPE_H   = 320, 180
 
 MAX_PIXELS = 20_000_000
+MAX_SOURCE_BYTES = 15 * 1024 * 1024
 
-# ------------------------------------------------------------
-# User agent
-# ------------------------------------------------------------
+USER_AGENT = "BFILMY-Asset-Pipeline/5.0 (production)"
 
-USER_AGENT = (
-    "BFILMY-Poster-Downloader/4.0 "
-    "(production)"
-)
+POSTER_FILE    = "poster.jpg"
+LANDSCAPE_FILE = "landscape-poster.jpg"
+METADATA_FILE  = "metadata.json"
 
 
 # ============================================================
@@ -152,139 +116,85 @@ USER_AGENT = (
 
 logging.basicConfig(
     level=logging.INFO,
-    format=(
-        "%(asctime)s | "
-        "%(levelname)s | "
-        "%(message)s"
-    ),
+    format="%(asctime)s | %(levelname)-7s | %(message)s",
 )
-
-logger = logging.getLogger(
-    "bfilmy-posters"
-)
+logger = logging.getLogger("bfilmy-pipeline")
 
 
 # ============================================================
-# HTTP SESSION
+# HTTP / SESSION
 # ============================================================
 
 def create_session() -> requests.Session:
-
     session = requests.Session()
-
     retry = Retry(
-        total=MAX_RETRIES,
-        connect=MAX_RETRIES,
-        read=MAX_RETRIES,
-        status=MAX_RETRIES,
-
+        total=MAX_RETRIES, connect=MAX_RETRIES,
+        read=MAX_RETRIES, status=MAX_RETRIES,
         backoff_factor=BACKOFF_FACTOR,
-
-        status_forcelist=(
-            429,
-            500,
-            502,
-            503,
-            504,
-        ),
-
-        allowed_methods=frozenset(
-            ["GET"]
-        ),
-
+        status_forcelist=(429, 500, 502, 503, 504),
+        allowed_methods=frozenset(["GET"]),
         respect_retry_after_header=True,
-
         raise_on_status=False,
     )
-
     adapter = HTTPAdapter(
         max_retries=retry,
         pool_connections=WORKERS,
         pool_maxsize=WORKERS,
     )
-
-    session.mount(
-        "https://",
-        adapter,
-    )
-
-    session.mount(
-        "http://",
-        adapter,
-    )
-
+    session.mount("https://", adapter)
+    session.mount("http://", adapter)
     session.headers.update({
         "User-Agent": USER_AGENT,
-
-        "Accept": (
-            "application/json,"
-            "image/avif,image/webp,"
-            "image/apng,image/*,"
-            "*/*;q=0.8"
-        ),
-
-        "Accept-Encoding": (
-            "gzip, deflate, br"
-        ),
-
+        "Accept": "application/json,image/avif,image/webp,image/*,*/*;q=0.8",
+        "Accept-Encoding": "gzip, deflate, br",
         "Connection": "keep-alive",
     })
-
     return session
 
 
+_thread_state = threading.local()
+
+def get_session() -> requests.Session:
+    s = getattr(_thread_state, "session", None)
+    if s is None:
+        s = create_session()
+        _thread_state.session = s
+    return s
+
+
 # ============================================================
-# SLUGIFY
+# SLUG / MATCH HELPERS
 # ============================================================
 
-def slugify(
-    value: str,
-) -> str:
+def slugify(value: str) -> str:
+    value = str(value or "").strip()
+    value = unicodedata.normalize("NFKD", value)
+    value = value.encode("ascii", "ignore").decode("ascii").lower()
+    value = value.replace("&", " and ").replace("'", "")
+    value = re.sub(r"[^a-z0-9]+", "-", value)
+    value = re.sub(r"-+", "-", value)
+    return value.strip("-") or "movie"
 
-    value = str(
-        value or ""
-    ).strip()
 
-    value = unicodedata.normalize(
-        "NFKD",
-        value,
-    )
+def match_key(name: str) -> str:
+    """
+    Aggressive normalization used ONLY for cross-source matching.
+    Produces the same key for:
+        "Border 2"  "Border-2"  "Border 2 (Hindi)"  "border 2"
+    """
+    name = str(name or "").strip().lower()
+    name = unicodedata.normalize("NFKD", name)
+    name = name.encode("ascii", "ignore").decode("ascii")
+    name = re.sub(r"\([^)]*\)", " ", name)   # drop (2026) / (Hindi) etc.
+    name = re.sub(r"[^a-z0-9]+", "", name)
+    return name
 
-    value = value.encode(
-        "ascii",
-        "ignore",
-    ).decode(
-        "ascii"
-    )
 
-    value = value.lower()
-
-    value = value.replace(
-        "&",
-        " and ",
-    )
-
-    value = value.replace(
-        "'",
-        "",
-    )
-
-    value = re.sub(
-        r"[^a-z0-9]+",
-        "-",
-        value,
-    )
-
-    value = re.sub(
-        r"-+",
-        "-",
-        value,
-    )
-
-    return (
-        value.strip("-")
-        or "movie"
-    )
+def _extract_year(value: Any) -> Optional[int]:
+    if not value:
+        return None
+    match = re.search(r"(\d{4})", str(value))
+    return int(match.group(1)) if match else None
 
 
 # ============================================================
@@ -292,1488 +202,761 @@ def slugify(
 # ============================================================
 
 def load_manifest() -> dict[str, Any]:
-
     if not MANIFEST_FILE.exists():
-        return {}
-
+        return {"__version__": 2, "movies": {}}
     try:
-
-        with MANIFEST_FILE.open(
-            "r",
-            encoding="utf-8",
-        ) as f:
-
-            data = json.load(f)
-
-        if not isinstance(
-            data,
-            dict,
-        ):
-            return {}
-
+        data = json.loads(MANIFEST_FILE.read_text(encoding="utf-8"))
+        if not isinstance(data, dict) or data.get("__version__") != 2:
+            logger.warning("Manifest schema mismatch - starting fresh")
+            return {"__version__": 2, "movies": {}}
+        data.setdefault("movies", {})
         return data
-
     except Exception as exc:
-
-        logger.warning(
-            "Manifest load failed: %s",
-            exc,
-        )
-
-        return {}
+        logger.warning("Manifest load failed (%s) - starting fresh", exc)
+        return {"__version__": 2, "movies": {}}
 
 
-def save_manifest(
-    manifest: dict[str, Any],
-) -> None:
-
-    temp = MANIFEST_FILE.with_suffix(
-        ".tmp"
-    )
-
-    temp.write_text(
-        json.dumps(
-            manifest,
-            ensure_ascii=False,
-            indent=2,
-        ),
+def save_manifest(manifest: dict[str, Any]) -> None:
+    tmp = MANIFEST_FILE.with_suffix(".tmp")
+    tmp.write_text(
+        json.dumps(manifest, ensure_ascii=False, indent=2, sort_keys=True),
         encoding="utf-8",
     )
-
-    os.replace(
-        temp,
-        MANIFEST_FILE,
-    )
+    os.replace(tmp, MANIFEST_FILE)
 
 
 # ============================================================
-# DATABASE
+# SOURCE DOWNLOAD / PARSE
 # ============================================================
 
-def download_database(
-    session: requests.Session,
-) -> dict[str, Any]:
-
-    logger.info(
-        "Fetching moviesdb.json..."
+def download_json(url: str, label: str) -> dict[str, Any]:
+    logger.info("Fetching %s ...", label)
+    response = get_session().get(
+        url, timeout=(CONNECT_TIMEOUT, READ_TIMEOUT), allow_redirects=True
     )
-
-    response = session.get(
-        SOURCE_URL,
-        timeout=(
-            CONNECT_TIMEOUT,
-            READ_TIMEOUT,
-        ),
-        allow_redirects=True,
-    )
-
     response.raise_for_status()
-
     raw = response.content
-
     if not raw:
-
-        raise ValueError(
-            "moviesdb.json returned empty response"
-        )
+        raise ValueError(f"{label} returned empty response")
 
     logger.info(
-        "Source HTTP status : %s",
-        response.status_code,
-    )
-
-    logger.info(
-        "Source content-type: %s",
-        response.headers.get(
-            "content-type",
-            "unknown",
-        ),
-    )
-
-    logger.info(
-        "Source size        : %.2f MB",
-        len(raw) / (1024 * 1024),
+        "  %s: %.2f MB (HTTP %s)",
+        label, len(raw) / (1024 * 1024), response.status_code,
     )
 
     try:
-
-        text = raw.decode(
-            "utf-8-sig"
-        )
-
+        text = raw.decode("utf-8-sig").strip()
     except UnicodeDecodeError as exc:
-
-        raise ValueError(
-            "moviesdb.json is not UTF-8"
-        ) from exc
-
-    text = text.strip()
-
-    if not text:
-
-        raise ValueError(
-            "moviesdb.json is empty"
-        )
+        raise ValueError(f"{label} is not UTF-8") from exc
 
     try:
-
-        data = json.loads(
-            text
-        )
-
+        data = json.loads(text)
     except json.JSONDecodeError as exc:
+        logger.error("%s JSON parse failed. Preview:", label)
+        logger.error("%s", text[:500].replace("\n", "\\n"))
+        raise ValueError(f"{label} is not valid JSON") from exc
 
-        logger.error(
-            "JSON parsing failed."
-        )
-
-        logger.error(
-            "Response preview:"
-        )
-
-        logger.error(
-            "%s",
-            text[:1000].replace(
-                "\n",
-                "\\n",
-            ),
-        )
-
-        raise ValueError(
-            "moviesdb.json is not valid JSON"
-        ) from exc
-
-    if not isinstance(
-        data,
-        dict,
-    ):
-
-        raise ValueError(
-            "moviesdb.json root must be an object"
-        )
-
-    logger.info(
-        "JSON parsed successfully: %d movies",
-        len(data),
-    )
-
+    if not isinstance(data, dict):
+        raise ValueError(f"{label} root must be an object")
+    logger.info("  %s: %d entries", label, len(data))
     return data
 
 
-# ============================================================
-# NORMALIZE MOVIES
-# ============================================================
-
-def normalize_movies(
-    data: dict[str, Any],
-) -> list[dict[str, Any]]:
-
-    movies = []
-
-    for movie_code, movie in data.items():
-
-        if not isinstance(
-            movie,
-            dict,
-        ):
+def normalize_source_1(data: dict) -> list[dict]:
+    """moviesdb.json -> normalized rows."""
+    out = []
+    for code, movie in data.items():
+        if not isinstance(movie, dict):
             continue
-
-        name = str(
-            movie.get(
-                "movieName"
-            ) or ""
-        ).strip()
-
-        poster = str(
-            movie.get(
-                "poster"
-            ) or ""
-        ).strip()
-
+        name = str(movie.get("movieName") or "").strip()
         if not name:
             continue
-
-        if not poster.startswith(
-            (
-                "http://",
-                "https://",
-            )
-        ):
-            continue
-
-        movies.append({
-            "movieCode": str(
-                movie_code
-            ),
-
-            "movieName": name,
-
-            "poster": poster,
-
-            "slug": slugify(
-                name
-            ),
-
-            "releaseDate": movie.get(
-                "releaseDate"
-            ),
+        poster = str(movie.get("poster") or "").strip()
+        out.append({
+            "source":       "moviesdb",
+            "code":         str(code),
+            "name":         name,
+            "posterUrl":    poster if poster.startswith(("http://", "https://")) else "",
+            "landscapeUrl": "",
+            "releaseDate":  movie.get("releaseDate"),
+            "rating":       None,
+            "duration":     None,
+            "genres":       [],
+            "languages":    [],
         })
+    return out
 
-    movies.sort(
-        key=lambda x: (
-            x["slug"],
-            x["movieCode"],
-        )
-    )
 
-    # --------------------------------------------------------
-    # Duplicate slug protection
-    # --------------------------------------------------------
+def normalize_source_2(data: dict) -> list[dict]:
+    """moviedata.json -> normalized rows."""
+    out = []
+    for code, movie in data.items():
+        if not isinstance(movie, dict):
+            continue
+        name = str(movie.get("n") or "").strip()
+        if not name:
+            continue
+        portrait  = str(movie.get("p") or "").strip()
+        landscape = str(movie.get("lp") or "").strip()
+        out.append({
+            "source":       "bms",
+            "code":         str(code),
+            "name":         name,
+            "posterUrl":    portrait  if portrait.startswith(("http://", "https://")) else "",
+            "landscapeUrl": landscape if landscape.startswith(("http://", "https://")) else "",
+            "releaseDate":  movie.get("e"),
+            "rating":       movie.get("r"),
+            "duration":     movie.get("d"),
+            "genres":       list(movie.get("g") or []),
+            "languages":    list(movie.get("l") or []),
+        })
+    return out
 
-    used = {}
 
-    for movie in movies:
+# ============================================================
+# MERGE / DEDUPE
+# ============================================================
 
-        slug = movie[
-            "slug"
-        ]
+def _merge_pair(m1: dict, m2: dict) -> dict:
+    return {
+        "name":         m1["name"],  # prefer moviesdb spelling
+        "slug":         slugify(m1["name"]),
+        "moviesdbCode": m1["code"],
+        "bmsCode":      m2["code"],
+        "posterUrl":    m1["posterUrl"] or m2["posterUrl"],
+        "landscapeUrl": m2["landscapeUrl"],
+        "releaseDate":  m1["releaseDate"] or m2["releaseDate"],
+        "rating":       m2["rating"],
+        "duration":     m2["duration"],
+        "genres":       m2["genres"],
+        "languages":    m2["languages"],
+    }
 
-        if slug not in used:
 
-            used[
-                slug
-            ] = movie[
-                "movieCode"
-            ]
+def _standalone(m: dict) -> dict:
+    is_s1 = m["source"] == "moviesdb"
+    return {
+        "name":         m["name"],
+        "slug":         slugify(m["name"]),
+        "moviesdbCode": m["code"] if is_s1 else None,
+        "bmsCode":      m["code"] if not is_s1 else None,
+        "posterUrl":    m["posterUrl"],
+        "landscapeUrl": m["landscapeUrl"],
+        "releaseDate":  m["releaseDate"],
+        "rating":       m["rating"],
+        "duration":     m["duration"],
+        "genres":       m["genres"],
+        "languages":    m["languages"],
+    }
 
+
+def merge_sources(s1: list[dict], s2: list[dict]) -> list[dict]:
+    """Match by match_key; use year as tiebreaker on collisions."""
+    index: dict[str, list[dict]] = {}
+    for m in s2:
+        index.setdefault(match_key(m["name"]), []).append(m)
+
+    used_keys: set[str] = set()
+    merged: list[dict] = []
+
+    for m1 in s1:
+        key = match_key(m1["name"])
+        candidates = index.get(key, [])
+
+        if not candidates:
+            merged.append(_standalone(m1))
             continue
 
-        movie[
-            "slug"
-        ] = (
-            f"{slug}-"
-            f"{slugify(movie['movieCode'])}"
-        )
+        if len(candidates) == 1:
+            chosen = candidates[0]
+        else:
+            y1 = _extract_year(m1["releaseDate"])
+            year_match = [c for c in candidates
+                          if y1 is not None and _extract_year(c["releaseDate"]) == y1]
+            chosen = year_match[0] if year_match else candidates[0]
+            logger.warning(
+                "Multiple source-2 candidates for %r (%d) -> picked %r",
+                m1["name"], len(candidates), chosen["name"],
+            )
 
-    return movies
+        used_keys.add(key)
+        merged.append(_merge_pair(m1, chosen))
+
+    # Source-2-only movies
+    for m2 in s2:
+        if match_key(m2["name"]) not in used_keys:
+            merged.append(_standalone(m2))
+
+    # Deterministic ordering + slug dedupe
+    merged.sort(key=lambda x: (
+        x["slug"], x.get("moviesdbCode") or "", x.get("bmsCode") or "",
+    ))
+    _dedupe_slugs(merged)
+    return merged
+
+
+def _dedupe_slugs(movies: list[dict]) -> None:
+    seen: dict[str, str] = {}
+    for m in movies:
+        base = m["slug"]
+        code = m.get("moviesdbCode") or m.get("bmsCode") or "x"
+        if base not in seen:
+            seen[base] = code
+            continue
+        candidate = f"{base}-{slugify(code)}"
+        i = 2
+        while candidate in seen:
+            candidate = f"{base}-{slugify(code)}-{i}"
+            i += 1
+        logger.warning("Slug collision %r -> %r", base, candidate)
+        m["slug"] = candidate
+        seen[candidate] = code
 
 
 # ============================================================
-# VALIDATE LOCAL IMAGE
+# FILE VALIDATION
 # ============================================================
 
-def is_valid_existing_file(
-    path: Path,
-) -> bool:
-
+def is_valid_existing_file(path: Path) -> bool:
     try:
-
-        if not path.exists():
+        if not path.exists() or not path.is_file():
             return False
-
-        if not path.is_file():
-            return False
-
         size = path.stat().st_size
-
-        if size <= 0:
+        if size <= 0 or size > MAX_FILE_SIZE:
             return False
-
-        if size > MAX_FILE_SIZE:
-            return False
-
-        with Image.open(
-            path
-        ) as image:
-
+        with Image.open(path) as image:
             image.verify()
-
         return True
-
     except Exception:
-
         return False
 
 
 # ============================================================
-# CACHE DECISION
+# IMAGE PRIMITIVES
 # ============================================================
 
-def should_download(
-    movie: dict[str, Any],
-    manifest: dict[str, Any],
-) -> tuple[
-    bool,
-    str,
-]:
-
-    movie_code = movie[
-        "movieCode"
-    ]
-
-    slug = movie[
-        "slug"
-    ]
-
-    output_path = (
-        OUTPUT_DIR /
-        f"{slug}.jpg"
+def download_image(url: str) -> bytes:
+    response = get_session().get(
+        url, timeout=(CONNECT_TIMEOUT, READ_TIMEOUT), allow_redirects=True
     )
-
-    previous = manifest.get(
-        movie_code
-    )
-
-    # --------------------------------------------------------
-    # Existing valid file
-    # --------------------------------------------------------
-
-    if (
-        previous
-        and previous.get(
-            "poster"
-        ) == movie["poster"]
-
-        and previous.get(
-            "slug"
-        ) == slug
-
-        and is_valid_existing_file(
-            output_path
-        )
-    ):
-
-        return (
-            False,
-            "cached",
-        )
-
-    # --------------------------------------------------------
-    # Existing file with no manifest
-    # --------------------------------------------------------
-
-    if (
-        not previous
-        and is_valid_existing_file(
-            output_path
-        )
-    ):
-
-        return (
-            False,
-            "existing-file",
-        )
-
-    # --------------------------------------------------------
-    # Missing
-    # --------------------------------------------------------
-
-    if not output_path.exists():
-
-        return (
-            True,
-            "missing",
-        )
-
-    # --------------------------------------------------------
-    # Poster URL changed
-    # --------------------------------------------------------
-
-    if previous:
-
-        if previous.get(
-            "poster"
-        ) != movie["poster"]:
-
-            return (
-                True,
-                "url-changed",
-            )
-
-        if previous.get(
-            "slug"
-        ) != slug:
-
-            return (
-                True,
-                "slug-changed",
-            )
-
-    # --------------------------------------------------------
-    # Invalid file
-    # --------------------------------------------------------
-
-    return (
-        True,
-        "invalid",
-    )
-
-
-# ============================================================
-# DOWNLOAD IMAGE
-# ============================================================
-
-def download_image(
-    session: requests.Session,
-    url: str,
-) -> bytes:
-
-    response = session.get(
-        url,
-        timeout=(
-            CONNECT_TIMEOUT,
-            READ_TIMEOUT,
-        ),
-        allow_redirects=True,
-    )
-
     response.raise_for_status()
-
     data = response.content
-
     if not data:
-
-        raise ValueError(
-            "Empty poster response"
-        )
-
+        raise ValueError("empty response")
     return data
 
 
-# ============================================================
-# OPEN IMAGE
-# ============================================================
-
-def open_image(
-    raw: bytes,
-) -> Image.Image:
-
-    if len(raw) > (
-        15 * 1024 * 1024
-    ):
-
-        raise ValueError(
-            "Source image exceeds 15 MB"
-        )
-
-    image = Image.open(
-        io.BytesIO(raw)
-    )
-
+def open_image(raw: bytes) -> Image.Image:
+    if len(raw) > MAX_SOURCE_BYTES:
+        raise ValueError("source image > 15 MB")
+    image = Image.open(io.BytesIO(raw))
     image.load()
-
-    if (
-        image.width *
-        image.height
-    ) > MAX_PIXELS:
-
-        raise ValueError(
-            "Image exceeds pixel limit"
-        )
-
-    image = ImageOps.exif_transpose(
-        image
-    )
+    if image.width * image.height > MAX_PIXELS:
+        raise ValueError("image exceeds pixel limit")
+    image = ImageOps.exif_transpose(image)
 
     if image.mode != "RGB":
-
         if "A" in image.getbands():
-
-            background = Image.new(
-                "RGB",
-                image.size,
-                "white",
-            )
-
-            background.paste(
-                image,
-                mask=image.getchannel(
-                    "A"
-                ),
-            )
-
-            image = background
-
+            bg = Image.new("RGB", image.size, "white")
+            bg.paste(image, mask=image.getchannel("A"))
+            image = bg
         else:
-
-            image = image.convert(
-                "RGB"
-            )
-
+            image = image.convert("RGB")
     return image
 
 
-# ============================================================
-# JPEG ENCODING
-# ============================================================
-
-def encode_jpeg(
-    image: Image.Image,
-    quality: int,
-) -> bytes:
-
-    buffer = io.BytesIO()
-
+def encode_jpeg(image: Image.Image, quality: int) -> bytes:
+    buf = io.BytesIO()
     image.save(
-        buffer,
-        format="JPEG",
-        quality=quality,
-        optimize=True,
-        progressive=True,
-        subsampling="4:2:0",
+        buf, format="JPEG", quality=quality,
+        optimize=True, progressive=True, subsampling="4:2:0",
     )
+    return buf.getvalue()
 
-    return buffer.getvalue()
 
-
-# ============================================================
-# BEST QUALITY UNDER 20 KB
-# ============================================================
-
-def best_quality(
-    image: Image.Image,
-) -> tuple[
-    bytes,
-    int,
-]:
-
-    encoded = encode_jpeg(
-        image,
-        MAX_QUALITY,
-    )
-
+def best_quality(image: Image.Image) -> tuple[bytes, int]:
+    encoded = encode_jpeg(image, MAX_QUALITY)
     if len(encoded) <= MAX_FILE_SIZE:
+        return encoded, MAX_QUALITY
 
-        return (
-            encoded,
-            MAX_QUALITY,
-        )
-
-    encoded = encode_jpeg(
-        image,
-        MIN_QUALITY,
-    )
-
+    encoded = encode_jpeg(image, MIN_QUALITY)
     if len(encoded) > MAX_FILE_SIZE:
+        return encoded, MIN_QUALITY
 
-        return (
-            encoded,
-            MIN_QUALITY,
-        )
-
-    low = MIN_QUALITY
-    high = MAX_QUALITY
-
-    best_data = encoded
-    best_quality = MIN_QUALITY
-
+    low, high = MIN_QUALITY, MAX_QUALITY
+    best_data, best_q = encoded, MIN_QUALITY
     while low <= high:
-
-        quality = (
-            low + high
-        ) // 2
-
-        encoded = encode_jpeg(
-            image,
-            quality,
-        )
-
+        q = (low + high) // 2
+        encoded = encode_jpeg(image, q)
         if len(encoded) <= MAX_FILE_SIZE:
-
-            best_data = encoded
-            best_quality = quality
-
-            low = quality + 1
-
+            best_data, best_q = encoded, q
+            low = q + 1
         else:
-
-            high = quality - 1
-
-    return (
-        best_data,
-        best_quality,
-    )
+            high = q - 1
+    return best_data, best_q
 
 
-# ============================================================
-# COMPRESS REAL POSTER
-# ============================================================
-
-def compress_image(
-    image: Image.Image,
-) -> tuple[
-    bytes,
-    int,
-    int,
-    int,
-]:
-
-    # --------------------------------------------------------
-    # IMPORTANT:
-    #
-    # We first resize to a reasonable portrait size.
-    #
-    # 400x600 is enough for your website while giving
-    # JPEG compression a much better chance to stay under
-    # 20 KB.
-    # --------------------------------------------------------
-
-    current = image.copy()
-
-    # Preserve aspect ratio.
-    ratio = min(
-        POSTER_WIDTH / current.width,
-        POSTER_HEIGHT / current.height,
-    )
-
-    new_width = max(
-        1,
-        int(current.width * ratio),
-    )
-
-    new_height = max(
-        1,
-        int(current.height * ratio),
-    )
-
-    current = current.resize(
-        (
-            new_width,
-            new_height,
-        ),
-        Image.Resampling.LANCZOS,
-    )
-
-    # Put into exact 400x600 canvas.
-    canvas = Image.new(
-        "RGB",
-        (
-            POSTER_WIDTH,
-            POSTER_HEIGHT,
-        ),
-        "black",
-    )
-
-    x = (
-        POSTER_WIDTH -
-        current.width
-    ) // 2
-
-    y = (
-        POSTER_HEIGHT -
-        current.height
-    ) // 2
-
-    canvas.paste(
-        current,
-        (
-            x,
-            y,
-        ),
-    )
-
-    current = canvas
-
-    # --------------------------------------------------------
-    # Find best quality.
-    # --------------------------------------------------------
-
-    while True:
-
-        encoded, quality = (
-            best_quality(
-                current
-            )
-        )
-
-        if len(encoded) <= MAX_FILE_SIZE:
-
-            return (
-                encoded,
-                quality,
-                current.width,
-                current.height,
-            )
-
-        # ----------------------------------------------------
-        # Still too large -> resize.
-        # ----------------------------------------------------
-
-        new_width = int(
-            current.width *
-            RESIZE_FACTOR
-        )
-
-        new_height = int(
-            current.height *
-            RESIZE_FACTOR
-        )
-
-        if (
-            new_width < MIN_WIDTH
-            or new_height < MIN_HEIGHT
-        ):
-
-            raise ValueError(
-                "Unable to compress "
-                "poster below 20 KB"
-            )
-
-        current = current.resize(
-            (
-                new_width,
-                new_height,
-            ),
-            Image.Resampling.LANCZOS,
-        )
-
-
-# ============================================================
-# FONT
-# ============================================================
-
-def get_font(
-    size: int,
-    bold: bool = False,
-):
-
-    candidates = []
-
-    if bold:
-
-        candidates.extend([
-            "/usr/share/fonts/truetype/dejavu/"
-            "DejaVuSans-Bold.ttf",
-
-            "/usr/share/fonts/truetype/liberation2/"
-            "LiberationSans-Bold.ttf",
-        ])
-
+def fit_to_canvas(image: Image.Image, target_w: int, target_h: int, mode: str) -> Image.Image:
+    """mode: 'letterbox' (fit inside) or 'cover' (fill & crop)."""
+    if mode == "cover":
+        scale = max(target_w / image.width, target_h / image.height)
     else:
+        scale = min(target_w / image.width, target_h / image.height)
 
-        candidates.extend([
-            "/usr/share/fonts/truetype/dejavu/"
-            "DejaVuSans.ttf",
+    nw = max(1, int(image.width  * scale))
+    nh = max(1, int(image.height * scale))
+    scaled = image.resize((nw, nh), Image.Resampling.LANCZOS)
 
-            "/usr/share/fonts/truetype/liberation2/"
-            "LiberationSans-Regular.ttf",
-        ])
+    canvas = Image.new("RGB", (target_w, target_h), "black")
+    x = (target_w - nw) // 2
+    y = (target_h - nh) // 2
+    canvas.paste(scaled, (x, y))
+    return canvas
 
+
+def compress_to_target(
+    canvas: Image.Image, min_w: int, min_h: int,
+) -> tuple[bytes, int, int, int]:
+    """Binary-search quality, then downscale canvas until under MAX_FILE_SIZE."""
+    current = canvas
+    while True:
+        encoded, q = best_quality(current)
+        if len(encoded) <= MAX_FILE_SIZE:
+            return encoded, q, current.width, current.height
+        nw = int(current.width  * RESIZE_FACTOR)
+        nh = int(current.height * RESIZE_FACTOR)
+        if nw < min_w or nh < min_h:
+            raise ValueError("cannot compress below size limit")
+        current = current.resize((nw, nh), Image.Resampling.LANCZOS)
+
+
+# ============================================================
+# FONT / TEXT
+# ============================================================
+
+def get_font(size: int, bold: bool = False):
+    candidates = (
+        [
+            "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
+            "/usr/share/fonts/truetype/liberation2/LiberationSans-Bold.ttf",
+        ] if bold else [
+            "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+            "/usr/share/fonts/truetype/liberation2/LiberationSans-Regular.ttf",
+        ]
+    )
     for path in candidates:
-
         if Path(path).exists():
-
-            return ImageFont.truetype(
-                path,
-                size,
-            )
-
+            return ImageFont.truetype(path, size)
     return ImageFont.load_default()
 
 
-# ============================================================
-# TEXT WRAPPING
-# ============================================================
-
-def wrap_text(
-    draw: ImageDraw.ImageDraw,
-    text: str,
-    font,
-    max_width: int,
-) -> list[str]:
-
+def wrap_text(draw, text: str, font, max_width: int) -> list[str]:
     words = text.split()
-
     if not words:
         return ["Movie"]
-
-    lines = []
-    current = ""
-
+    lines, current = [], ""
     for word in words:
-
-        test = (
-            word
-            if not current
-            else f"{current} {word}"
-        )
-
-        bbox = draw.textbbox(
-            (0, 0),
-            test,
-            font=font,
-        )
-
-        width = (
-            bbox[2] -
-            bbox[0]
-        )
-
-        if width <= max_width:
-
-            current = test
-
+        trial = word if not current else f"{current} {word}"
+        w = draw.textbbox((0, 0), trial, font=font)[2]
+        if w <= max_width:
+            current = trial
         else:
-
             if current:
-                lines.append(
-                    current
-                )
-
+                lines.append(current)
             current = word
-
     if current:
-        lines.append(
-            current
-        )
-
+        lines.append(current)
     return lines
 
 
 # ============================================================
-# DOWNLOAD LOGO
+# LOGO
 # ============================================================
 
-def download_logo(
-    session: requests.Session,
-) -> Image.Image | None:
-
+def download_logo() -> Optional[Image.Image]:
     try:
-
-        logger.info(
-            "Downloading BFILMY logo..."
+        logger.info("Downloading BFILMY logo ...")
+        resp = get_session().get(
+            LOGO_URL, timeout=(CONNECT_TIMEOUT, READ_TIMEOUT)
         )
-
-        response = session.get(
-            LOGO_URL,
-            timeout=(
-                CONNECT_TIMEOUT,
-                READ_TIMEOUT,
-            ),
-        )
-
-        response.raise_for_status()
-
-        image = Image.open(
-            io.BytesIO(
-                response.content
-            )
-        )
-
-        image.load()
-
-        image = ImageOps.exif_transpose(
-            image
-        )
-
-        if image.mode != "RGBA":
-
-            image = image.convert(
-                "RGBA"
-            )
-
-        return image
-
+        resp.raise_for_status()
+        img = Image.open(io.BytesIO(resp.content))
+        img.load()
+        img = ImageOps.exif_transpose(img)
+        return img.convert("RGBA")
     except Exception as exc:
-
-        logger.warning(
-            "Logo download failed: %s",
-            exc,
-        )
-
+        logger.warning("Logo download failed (%s) - using text branding", exc)
         return None
 
 
+def _blit_logo(canvas: Image.Image, logo: Image.Image, max_w: int, max_h: int,
+               center_x: int, top_y: int) -> Image.Image:
+    ratio = min(max_w / logo.width, max_h / logo.height)
+    lw, lh = max(1, int(logo.width * ratio)), max(1, int(logo.height * ratio))
+    scaled = logo.resize((lw, lh), Image.Resampling.LANCZOS)
+    x = center_x - lw // 2
+    rgba = canvas.convert("RGBA")
+    rgba.alpha_composite(scaled, (x, top_y))
+    return rgba.convert("RGB")
+
+
 # ============================================================
-# FALLBACK POSTER
+# FALLBACK — PORTRAIT
 # ============================================================
 
-def create_fallback_poster(
-    movie_name: str,
-    logo: Image.Image | None,
-) -> tuple[
-    bytes,
-    int,
-    int,
-    int,
-]:
+def create_portrait_fallback(movie_name: str, logo: Optional[Image.Image]):
+    W, H = POSTER_WIDTH, POSTER_HEIGHT
+    image = Image.new("RGB", (W, H), "#090909")
+    draw = ImageDraw.Draw(image)
 
-    width = POSTER_WIDTH
-    height = POSTER_HEIGHT
-
-    image = Image.new(
-        "RGB",
-        (
-            width,
-            height,
-        ),
-        "#090909",
-    )
-
-    draw = ImageDraw.Draw(
-        image
-    )
-
-    # --------------------------------------------------------
-    # Background
-    # --------------------------------------------------------
-
-    # Subtle vertical gradient.
-    for y in range(height):
-
-        value = int(
-            8 +
-            (
-                22 *
-                y /
-                height
-            )
-        )
-
-        draw.line(
-            [
-                (0, y),
-                (width, y),
-            ],
-            fill=(
-                value,
-                value,
-                value + 8,
-            ),
-        )
-
-    # --------------------------------------------------------
-    # Accent border
-    # --------------------------------------------------------
+    # Vertical gradient
+    for y in range(H):
+        v = int(8 + 22 * y / H)
+        draw.line([(0, y), (W, y)], fill=(v, v, v + 8))
 
     draw.rounded_rectangle(
-        (
-            12,
-            12,
-            width - 12,
-            height - 12,
-        ),
-        radius=18,
-        outline="#D92BFF",
-        width=3,
+        (12, 12, W - 12, H - 12), radius=18,
+        outline="#D92BFF", width=3,
     )
-
-    # --------------------------------------------------------
-    # Logo
-    # --------------------------------------------------------
 
     if logo is not None:
+        image = _blit_logo(image, logo, 230, 170, W // 2, 45)
+        draw = ImageDraw.Draw(image)
 
-        logo_copy = logo.copy()
+    size = 42
+    if len(movie_name) > 35: size = 34
+    if len(movie_name) > 55: size = 28
+    if len(movie_name) > 75: size = 24
 
-        max_logo_width = 230
-        max_logo_height = 170
+    font = get_font(size, bold=True)
+    lines = wrap_text(draw, movie_name, font, 330)[:5]
+    line_h = size + 10
+    start_y = 300 - (len(lines) * line_h) // 2
 
-        ratio = min(
-            max_logo_width /
-            logo_copy.width,
+    for i, line in enumerate(lines):
+        w = draw.textbbox((0, 0), line, font=font)[2]
+        x, y = (W - w) // 2, start_y + i * line_h
+        draw.text((x + 2, y + 2), line, font=font, fill="#000")
+        draw.text((x, y), line, font=font, fill="#FFF")
 
-            max_logo_height /
-            logo_copy.height,
-        )
-
-        logo_width = max(
-            1,
-            int(
-                logo_copy.width *
-                ratio
-            ),
-        )
-
-        logo_height = max(
-            1,
-            int(
-                logo_copy.height *
-                ratio
-            ),
-        )
-
-        logo_copy = logo_copy.resize(
-            (
-                logo_width,
-                logo_height,
-            ),
-            Image.Resampling.LANCZOS,
-        )
-
-        logo_x = (
-            width -
-            logo_width
-        ) // 2
-
-        logo_y = 45
-
-        image_rgba = image.convert(
-            "RGBA"
-        )
-
-        image_rgba.alpha_composite(
-            logo_copy,
-            (
-                logo_x,
-                logo_y,
-            ),
-        )
-
-        image = image_rgba.convert(
-            "RGB"
-        )
-
-        draw = ImageDraw.Draw(
-            image
-        )
-
-    # --------------------------------------------------------
-    # Movie name
-    # --------------------------------------------------------
-
-    name_font_size = 42
-
-    if len(movie_name) > 35:
-        name_font_size = 34
-
-    if len(movie_name) > 55:
-        name_font_size = 28
-
-    if len(movie_name) > 75:
-        name_font_size = 24
-
-    name_font = get_font(
-        name_font_size,
-        bold=True,
-    )
-
-    lines = wrap_text(
-        draw,
-        movie_name,
-        name_font,
-        330,
-    )
-
-    # Limit lines.
-    lines = lines[:5]
-
-    line_height = (
-        name_font_size + 10
-    )
-
-    total_height = (
-        len(lines) *
-        line_height
-    )
-
-    start_y = 300 - (
-        total_height // 2
-    )
-
-    for index, line in enumerate(
-        lines
-    ):
-
-        bbox = draw.textbbox(
-            (0, 0),
-            line,
-            font=name_font,
-        )
-
-        text_width = (
-            bbox[2] -
-            bbox[0]
-        )
-
-        x = (
-            width -
-            text_width
-        ) // 2
-
-        y = (
-            start_y +
-            index *
-            line_height
-        )
-
-        # Shadow.
-        draw.text(
-            (
-                x + 2,
-                y + 2,
-            ),
-            line,
-            font=name_font,
-            fill="#000000",
-        )
-
-        # Text.
-        draw.text(
-            (
-                x,
-                y,
-            ),
-            line,
-            font=name_font,
-            fill="#FFFFFF",
-        )
-
-    # --------------------------------------------------------
-    # Unavailable label
-    # --------------------------------------------------------
-
-    label_font = get_font(
-        19,
-        bold=True,
-    )
-
+    # Unavailable badge
+    label_font = get_font(19, bold=True)
     label = "POSTER UNAVAILABLE"
-
-    bbox = draw.textbbox(
-        (0, 0),
-        label,
-        font=label_font,
+    lw = draw.textbbox((0, 0), label, font=label_font)[2]
+    lx, ly = (W - lw) // 2, 470
+    draw.rounded_rectangle(
+        (lx - 18, ly - 10, lx + lw + 18, ly + 34),
+        radius=10, fill="#161616", outline="#555", width=1,
     )
+    draw.text((lx, ly), label, font=label_font, fill="#CCC")
 
-    label_width = (
-        bbox[2] -
-        bbox[0]
-    )
+    brand_font = get_font(17, bold=True)
+    bw = draw.textbbox((0, 0), "BFILMY", font=brand_font)[2]
+    draw.text(((W - bw) // 2, 545), "BFILMY", font=brand_font, fill="#FFF")
 
-    label_x = (
-        width -
-        label_width
-    ) // 2
+    return compress_to_target(image, MIN_PORTRAIT_W, MIN_PORTRAIT_H)
 
-    label_y = 470
+
+# ============================================================
+# FALLBACK — LANDSCAPE
+# ============================================================
+
+def create_landscape_fallback(movie_name: str, logo: Optional[Image.Image]):
+    W, H = LANDSCAPE_WIDTH, LANDSCAPE_HEIGHT
+    image = Image.new("RGB", (W, H), "#090909")
+    draw = ImageDraw.Draw(image)
+
+    # Horizontal gradient (subtle violet)
+    for y in range(H):
+        v = int(10 + 26 * y / H)
+        draw.line([(0, y), (W, y)], fill=(v, v - 2, v + 12))
 
     draw.rounded_rectangle(
-        (
-            label_x - 18,
-            label_y - 10,
-            label_x +
-            label_width +
-            18,
-            label_y + 34,
-        ),
-        radius=10,
-        fill="#161616",
-        outline="#555555",
-        width=1,
+        (10, 10, W - 10, H - 10), radius=16,
+        outline="#D92BFF", width=3,
     )
 
-    draw.text(
-        (
-            label_x,
-            label_y,
-        ),
-        label,
-        font=label_font,
-        fill="#CCCCCC",
-    )
+    if logo is not None:
+        image = _blit_logo(image, logo, 180, 78, W // 2, 28)
+        draw = ImageDraw.Draw(image)
 
-    # --------------------------------------------------------
-    # BFILMY branding
-    # --------------------------------------------------------
+    size = 46
+    if len(movie_name) > 30: size = 38
+    if len(movie_name) > 45: size = 32
+    if len(movie_name) > 60: size = 26
 
-    brand_font = get_font(
-        17,
-        bold=True,
-    )
+    font = get_font(size, bold=True)
+    lines = wrap_text(draw, movie_name, font, W - 100)[:3]
+    line_h = size + 8
+    start_y = 180 - (len(lines) * line_h) // 2
 
-    brand = "BFILMY"
+    for i, line in enumerate(lines):
+        w = draw.textbbox((0, 0), line, font=font)[2]
+        x, y = (W - w) // 2, start_y + i * line_h
+        draw.text((x + 2, y + 2), line, font=font, fill="#000")
+        draw.text((x, y), line, font=font, fill="#FFF")
 
-    bbox = draw.textbbox(
-        (0, 0),
-        brand,
-        font=brand_font,
-    )
+    brand_font = get_font(15, bold=True)
+    bw = draw.textbbox((0, 0), "BFILMY", font=brand_font)[2]
+    draw.text(((W - bw) // 2, H - 38), "BFILMY", font=brand_font, fill="#FFF")
 
-    brand_width = (
-        bbox[2] -
-        bbox[0]
-    )
-
-    draw.text(
-        (
-            (
-                width -
-                brand_width
-            ) // 2,
-            545,
-        ),
-        brand,
-        font=brand_font,
-        fill="#FFFFFF",
-    )
-
-    # --------------------------------------------------------
-    # Compress fallback
-    # --------------------------------------------------------
-
-    return compress_image(
-        image
-    )
+    return compress_to_target(image, MIN_LANDSCAPE_W, MIN_LANDSCAPE_H)
 
 
 # ============================================================
 # ATOMIC WRITE
 # ============================================================
 
-def atomic_write(
-    path: Path,
-    data: bytes,
-) -> None:
-
-    path.parent.mkdir(
-        parents=True,
-        exist_ok=True,
-    )
-
-    fd, temp_name = (
-        tempfile.mkstemp(
-            prefix=f".{path.stem}.",
-            suffix=".tmp",
-            dir=path.parent,
-        )
-    )
-
+def atomic_write_bytes(path: Path, data: bytes) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    fd, name = tempfile.mkstemp(prefix=f".{path.stem}.", suffix=".tmp", dir=path.parent)
     try:
-
-        with os.fdopen(
-            fd,
-            "wb",
-        ) as f:
-
+        with os.fdopen(fd, "wb") as f:
             f.write(data)
             f.flush()
-            os.fsync(
-                f.fileno()
-            )
-
-        os.replace(
-            temp_name,
-            path,
-        )
-
+            os.fsync(f.fileno())
+        os.replace(name, path)
     finally:
-
         try:
-            os.unlink(
-                temp_name
-            )
+            os.unlink(name)
+        except FileNotFoundError:
+            pass
+
+
+def atomic_write_text(path: Path, text: str) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    fd, name = tempfile.mkstemp(prefix=f".{path.stem}.", suffix=".tmp", dir=path.parent)
+    try:
+        with os.fdopen(fd, "w", encoding="utf-8") as f:
+            f.write(text)
+            f.flush()
+            os.fsync(f.fileno())
+        os.replace(name, path)
+    finally:
+        try:
+            os.unlink(name)
         except FileNotFoundError:
             pass
 
 
 # ============================================================
-# PROCESS MOVIE
+# PER-ASSET REGENERATION DECISION
 # ============================================================
 
-def process_movie(
-    movie: dict[str, Any],
-    logo: Image.Image | None,
-) -> dict[str, Any]:
+def needs_regen(path: Path, url: str, prev: Optional[dict]) -> bool:
+    """True if this asset must be (re)fetched."""
+    if not is_valid_existing_file(path):
+        return True
+    if not prev:
+        return False  # adopt existing file, no HTTP
+    if (prev.get("sourceUrl") or "") != (url or ""):
+        return True
+    return False
 
-    output_path = (
-        OUTPUT_DIR /
-        f"{movie['slug']}.jpg"
-    )
 
-    session = create_session()
+# ============================================================
+# ASSET GENERATION — PORTRAIT
+# ============================================================
 
-    started = time.perf_counter()
+def generate_portrait(movie: dict, path: Path, logo: Optional[Image.Image]) -> dict:
+    url = movie.get("posterUrl") or ""
 
-    try:
-
-        # ----------------------------------------------------
-        # Try real BMS poster
-        # ----------------------------------------------------
-
+    if url:
         try:
-
-            raw = download_image(
-                session,
-                movie["poster"],
-            )
-
-            source_hash = hashlib.sha256(
-                raw
-            ).hexdigest()
-
-            image = open_image(
-                raw
-            )
-
-            (
-                encoded,
-                quality,
-                width,
-                height,
-            ) = compress_image(
-                image
-            )
-
-            if len(encoded) > MAX_FILE_SIZE:
-
-                raise ValueError(
-                    "Generated poster exceeds 20 KB"
-                )
-
-            atomic_write(
-                output_path,
-                encoded,
-            )
-
-            elapsed = (
-                time.perf_counter()
-                - started
-            )
-
+            raw = download_image(url)
+            source_hash = hashlib.sha256(raw).hexdigest()
+            image = open_image(raw)
+            canvas = fit_to_canvas(image, POSTER_WIDTH, POSTER_HEIGHT, "letterbox")
+            data, q, w, h = compress_to_target(canvas, MIN_PORTRAIT_W, MIN_PORTRAIT_H)
+            atomic_write_bytes(path, data)
             return {
-                "movieCode": movie[
-                    "movieCode"
-                ],
-
-                "movieName": movie[
-                    "movieName"
-                ],
-
-                "slug": movie[
-                    "slug"
-                ],
-
-                "poster": movie[
-                    "poster"
-                ],
-
-                "file": (
-                    f"/images/"
-                    f"{movie['slug']}.jpg"
-                ),
-
-                "size": len(encoded),
-
-                "sizeKB": round(
-                    len(encoded) / 1024,
-                    2,
-                ),
-
-                "quality": quality,
-
-                "width": width,
-
-                "height": height,
-
+                "file": POSTER_FILE, "size": len(data),
+                "sizeKB": round(len(data) / 1024, 2),
+                "quality": q, "width": w, "height": h,
+                "type": "original", "sourceUrl": url,
                 "sourceHash": source_hash,
-
-                "type": "original",
-
-                "status": "downloaded",
-
-                "seconds": round(
-                    elapsed,
-                    3,
-                ),
             }
+        except Exception as exc:
+            logger.warning("Portrait download failed | %s | %s",
+                           movie["name"], exc)
+            reason = str(exc)[:160]
 
-        except Exception as poster_error:
+    data, q, w, h = create_portrait_fallback(movie["name"], logo)
+    atomic_write_bytes(path, data)
+    return {
+        "file": POSTER_FILE, "size": len(data),
+        "sizeKB": round(len(data) / 1024, 2),
+        "quality": q, "width": w, "height": h,
+        "type": "fallback", "sourceUrl": url,
+        "fallbackReason": reason if url else "no-poster-url",
+    }
 
-            # ------------------------------------------------
-            # BMS poster failed.
-            #
-            # Generate local fallback.
-            # ------------------------------------------------
 
-            logger.warning(
-                "BMS poster failed | %s | %s",
-                movie[
-                    "movieName"
-                ],
-                poster_error,
-            )
+# ============================================================
+# ASSET GENERATION — LANDSCAPE
+# ============================================================
 
-            (
-                fallback,
-                quality,
-                width,
-                height,
-            ) = create_fallback_poster(
-                movie[
-                    "movieName"
-                ],
-                logo,
-            )
+def generate_landscape(movie: dict, path: Path, logo: Optional[Image.Image]) -> dict:
+    url = movie.get("landscapeUrl") or ""
 
-            if len(fallback) > MAX_FILE_SIZE:
-
-                raise ValueError(
-                    "Fallback poster exceeds 20 KB"
-                )
-
-            atomic_write(
-                output_path,
-                fallback,
-            )
-
-            elapsed = (
-                time.perf_counter()
-                - started
-            )
-
+    if url:
+        try:
+            raw = download_image(url)
+            source_hash = hashlib.sha256(raw).hexdigest()
+            image = open_image(raw)
+            canvas = fit_to_canvas(image, LANDSCAPE_WIDTH, LANDSCAPE_HEIGHT, "cover")
+            data, q, w, h = compress_to_target(canvas, MIN_LANDSCAPE_W, MIN_LANDSCAPE_H)
+            atomic_write_bytes(path, data)
             return {
-                "movieCode": movie[
-                    "movieCode"
-                ],
-
-                "movieName": movie[
-                    "movieName"
-                ],
-
-                "slug": movie[
-                    "slug"
-                ],
-
-                "poster": movie[
-                    "poster"
-                ],
-
-                "file": (
-                    f"/images/"
-                    f"{movie['slug']}.jpg"
-                ),
-
-                "size": len(fallback),
-
-                "sizeKB": round(
-                    len(fallback) / 1024,
-                    2,
-                ),
-
-                "quality": quality,
-
-                "width": width,
-
-                "height": height,
-
-                "type": "fallback",
-
-                "fallbackReason": str(
-                    poster_error
-                ),
-
-                "status": "fallback",
-
-                "seconds": round(
-                    elapsed,
-                    3,
-                ),
+                "file": LANDSCAPE_FILE, "size": len(data),
+                "sizeKB": round(len(data) / 1024, 2),
+                "quality": q, "width": w, "height": h,
+                "type": "original", "sourceUrl": url,
+                "sourceHash": source_hash,
             }
+        except Exception as exc:
+            logger.warning("Landscape download failed | %s | %s",
+                           movie["name"], exc)
+            reason = str(exc)[:160]
 
-    finally:
+    data, q, w, h = create_landscape_fallback(movie["name"], logo)
+    atomic_write_bytes(path, data)
+    return {
+        "file": LANDSCAPE_FILE, "size": len(data),
+        "sizeKB": round(len(data) / 1024, 2),
+        "quality": q, "width": w, "height": h,
+        "type": "fallback", "sourceUrl": url,
+        "fallbackReason": reason if url else "no-landscape-url",
+    }
 
-        session.close()
+
+# ============================================================
+# ADOPTION (existing file, no history)
+# ============================================================
+
+def adopt_existing(path: Path, url: str, filename: str) -> dict:
+    with Image.open(path) as img:
+        w, h = img.size
+    size = path.stat().st_size
+    return {
+        "file": filename, "size": size,
+        "sizeKB": round(size / 1024, 2),
+        "width": w, "height": h,
+        "type": "cached", "sourceUrl": url,
+    }
+
+
+# ============================================================
+# METADATA BUILDER
+# ============================================================
+
+def build_metadata(movie: dict, poster: dict, landscape: dict) -> dict:
+    codes = {}
+    if movie.get("moviesdbCode"):
+        codes["moviesdb"] = movie["moviesdbCode"]
+    if movie.get("bmsCode"):
+        codes["bms"] = movie["bmsCode"]
+
+    return {
+        "version": 1,
+        "slug": movie["slug"],
+        "name": movie["name"],
+        "releaseDate": movie.get("releaseDate"),
+        "rating": movie.get("rating"),
+        "duration": movie.get("duration"),
+        "genres": movie.get("genres") or [],
+        "languages": movie.get("languages") or [],
+        "codes": codes,
+        "images": {
+            "poster": {
+                "file": poster["file"],
+                "width": poster["width"],
+                "height": poster["height"],
+                "type": poster["type"],
+                "sourceUrl": movie.get("posterUrl") or None,
+            },
+            "landscape": {
+                "file": landscape["file"],
+                "width": landscape["width"],
+                "height": landscape["height"],
+                "type": landscape["type"],
+                "sourceUrl": movie.get("landscapeUrl") or None,
+            },
+        },
+    }
+
+
+# ============================================================
+# LEGACY MIGRATION
+# ============================================================
+
+def migrate_legacy(slug: str) -> None:
+    old = LEGACY_IMAGES_DIR / f"{slug}.jpg"
+    new = DATABASE_DIR / slug / POSTER_FILE
+    if not old.exists() or new.exists():
+        return
+    if not is_valid_existing_file(old):
+        return
+    new.parent.mkdir(parents=True, exist_ok=True)
+    shutil.copy2(old, new)
+    logger.info("Migrated %s -> %s", old, new)
+
+
+# ============================================================
+# PER-MOVIE PROCESSING
+# ============================================================
+
+def process_movie(movie: dict, prev_entry: Optional[dict],
+                  logo: Optional[Image.Image]) -> dict:
+    slug = movie["slug"]
+    folder = DATABASE_DIR / slug
+    folder.mkdir(parents=True, exist_ok=True)
+
+    poster_path    = folder / POSTER_FILE
+    landscape_path = folder / LANDSCAPE_FILE
+    metadata_path  = folder / METADATA_FILE
+
+    prev_entry = prev_entry or {}
+    prev_poster    = prev_entry.get("poster")
+    prev_landscape = prev_entry.get("landscape")
+
+    # ---- Portrait ----
+    if needs_regen(poster_path, movie.get("posterUrl") or "", prev_poster):
+        poster_info = generate_portrait(movie, poster_path, logo)
+    elif prev_poster:
+        poster_info = prev_poster
+    else:
+        poster_info = adopt_existing(poster_path, movie.get("posterUrl") or "", POSTER_FILE)
+
+    # ---- Landscape ----
+    if needs_regen(landscape_path, movie.get("landscapeUrl") or "", prev_landscape):
+        landscape_info = generate_landscape(movie, landscape_path, logo)
+    elif prev_landscape:
+        landscape_info = prev_landscape
+    else:
+        landscape_info = adopt_existing(landscape_path,
+                                        movie.get("landscapeUrl") or "",
+                                        LANDSCAPE_FILE)
+
+    # ---- Metadata ----
+    metadata = build_metadata(movie, poster_info, landscape_info)
+    payload = json.dumps(metadata, indent=2, ensure_ascii=False, sort_keys=True)
+    mhash = hashlib.sha256(payload.encode("utf-8")).hexdigest()
+
+    if prev_entry.get("metadataHash") != mhash or not metadata_path.exists():
+        atomic_write_text(metadata_path, payload + "\n")
+
+    return {
+        "slug": slug,
+        "name": movie["name"],
+        "moviesdbCode": movie.get("moviesdbCode"),
+        "bmsCode": movie.get("bmsCode"),
+        "posterUrl": movie.get("posterUrl") or "",
+        "landscapeUrl": movie.get("landscapeUrl") or "",
+        "poster": poster_info,
+        "landscape": landscape_info,
+        "metadataHash": mhash,
+    }
 
 
 # ============================================================
@@ -1781,488 +964,126 @@ def process_movie(
 # ============================================================
 
 def main() -> int:
-
     started = time.perf_counter()
+    logger.info("=" * 60)
+    logger.info("BFILMY MULTI-SOURCE ASSET PIPELINE")
+    logger.info("=" * 60)
 
-    logger.info(
-        "=========================================="
-    )
-
-    logger.info(
-        "BFILMY POSTER PIPELINE"
-    )
-
-    logger.info(
-        "=========================================="
-    )
-
-    OUTPUT_DIR.mkdir(
-        parents=True,
-        exist_ok=True,
-    )
-
-    # --------------------------------------------------------
-    # Load manifest
-    # --------------------------------------------------------
+    DATABASE_DIR.mkdir(parents=True, exist_ok=True)
 
     manifest = load_manifest()
+    manifest_movies = manifest["movies"]
+    logger.info("Previous manifest entries: %d", len(manifest_movies))
 
-    logger.info(
-        "Previous manifest entries: %d",
-        len(manifest),
-    )
-
-    # --------------------------------------------------------
-    # Database
-    # --------------------------------------------------------
-
-    session = create_session()
-
+    # ---- Load sources ----
     try:
-
-        database = download_database(
-            session
-        )
-
+        db1 = download_json(SOURCE_1_URL, "moviesdb.json")
+        db2 = download_json(SOURCE_2_URL, "moviedata.json")
     except Exception as exc:
-
-        logger.error(
-            "Failed to fetch database: %s",
-            exc,
-        )
-
+        logger.error("Source fetch failed: %s", exc)
         return 1
 
-    finally:
+    s1 = normalize_source_1(db1)
+    s2 = normalize_source_2(db2)
+    logger.info("Normalized: source1=%d | source2=%d", len(s1), len(s2))
 
-        session.close()
-
-    # --------------------------------------------------------
-    # Normalize
-    # --------------------------------------------------------
-
-    movies = normalize_movies(
-        database
-    )
-
+    movies = merge_sources(s1, s2)
     if not movies:
-
-        logger.error(
-            "No valid movies found."
-        )
-
+        logger.error("No valid movies after merge.")
         return 1
+    logger.info("Merged movies: %d", len(movies))
 
-    logger.info(
-        "Movies in source: %d",
-        len(movies),
-    )
+    # ---- Logo (once) ----
+    logo = download_logo()
 
-    # --------------------------------------------------------
-    # Download logo ONCE
-    # --------------------------------------------------------
-
-    session = create_session()
-
-    try:
-
-        logo = download_logo(
-            session
-        )
-
-    finally:
-
-        session.close()
-
-    if logo is None:
-
-        logger.warning(
-            "BFILMY logo unavailable. "
-            "Fallback posters will use text branding."
-        )
-
-    # --------------------------------------------------------
-    # Determine delta
-    # --------------------------------------------------------
-
-    to_process = []
-
+    # ---- Plan delta ----
+    to_process: list[dict] = []
     cached = 0
-
-    reasons = {}
-
     for movie in movies:
+        migrate_legacy(movie["slug"])
+        prev = manifest_movies.get(movie["slug"])
+        folder = DATABASE_DIR / movie["slug"]
 
-        needs_download, reason = (
-            should_download(
-                movie,
-                manifest,
-            )
+        needs_work = (
+            needs_regen(folder / POSTER_FILE,    movie.get("posterUrl") or "",    (prev or {}).get("poster")) or
+            needs_regen(folder / LANDSCAPE_FILE, movie.get("landscapeUrl") or "", (prev or {}).get("landscape"))
         )
 
-        if needs_download:
-
-            movie[
-                "_reason"
-            ] = reason
-
-            to_process.append(
-                movie
-            )
-
-            reasons[
-                reason
-            ] = (
-                reasons.get(
-                    reason,
-                    0,
-                ) + 1
-            )
-
+        if needs_work:
+            to_process.append(movie)
         else:
-
             cached += 1
 
-    logger.info(
-        "Already cached : %d",
-        cached,
-    )
-
-    logger.info(
-        "Need process   : %d",
-        len(to_process),
-    )
-
-    if reasons:
-
-        for reason, count in sorted(
-            reasons.items()
-        ):
-
-            logger.info(
-                "  %-15s %d",
-                reason,
-                count,
-            )
-
-    # --------------------------------------------------------
-    # Nothing to do
-    # --------------------------------------------------------
+    logger.info("Cached       : %d", cached)
+    logger.info("To process   : %d", len(to_process))
 
     if not to_process:
-
-        logger.info(
-            "Everything is already up to date."
-        )
-
-        logger.info(
-            "ZERO poster requests."
-        )
-
-        # Refresh manifest metadata.
+        logger.info("Nothing to do. Saving refreshed manifest.")
         for movie in movies:
-
-            output_path = (
-                OUTPUT_DIR /
-                f"{movie['slug']}.jpg"
-            )
-
-            if not is_valid_existing_file(
-                output_path
-            ):
+            prev = manifest_movies.get(movie["slug"], {})
+            folder = DATABASE_DIR / movie["slug"]
+            if not (folder / POSTER_FILE).exists():
                 continue
-
-            previous = manifest.get(
-                movie[
-                    "movieCode"
-                ],
-                {},
-            )
-
-            manifest[
-                movie[
-                    "movieCode"
-                ]
-            ] = {
-                **previous,
-
-                "movieCode": movie[
-                    "movieCode"
-                ],
-
-                "movieName": movie[
-                    "movieName"
-                ],
-
-                "slug": movie[
-                    "slug"
-                ],
-
-                "poster": movie[
-                    "poster"
-                ],
-
-                "file": (
-                    f"/images/"
-                    f"{movie['slug']}.jpg"
-                ),
-
-                "size": output_path.stat().st_size,
-
-                "sizeKB": round(
-                    output_path.stat().st_size
-                    / 1024,
-                    2,
-                ),
+            manifest_movies[movie["slug"]] = {
+                **prev,
+                "slug": movie["slug"],
+                "name": movie["name"],
+                "moviesdbCode": movie.get("moviesdbCode"),
+                "bmsCode": movie.get("bmsCode"),
+                "posterUrl": movie.get("posterUrl") or "",
+                "landscapeUrl": movie.get("landscapeUrl") or "",
             }
-
-        save_manifest(
-            manifest
-        )
-
-        logger.info(
-            "Completed in %.2f seconds.",
-            time.perf_counter()
-            - started,
-        )
-
+        save_manifest(manifest)
+        logger.info("Completed in %.2f s", time.perf_counter() - started)
         return 0
 
-    # --------------------------------------------------------
-    # Process only delta
-    # --------------------------------------------------------
+    # ---- Process delta ----
+    logger.info("Starting %d workers ...", WORKERS)
+    orig_portrait = orig_landscape = fb_portrait = fb_landscape = 0
 
-    logger.info(
-        "Starting %d workers...",
-        WORKERS,
-    )
-
-    original_count = 0
-    fallback_count = 0
-
-    with ThreadPoolExecutor(
-        max_workers=WORKERS
-    ) as executor:
-
+    with ThreadPoolExecutor(max_workers=WORKERS) as pool:
         futures = {
-            executor.submit(
-                process_movie,
-                movie,
-                logo,
-            ): movie
+            pool.submit(process_movie, movie, manifest_movies.get(movie["slug"]), logo): movie
             for movie in to_process
         }
-
-        for future in as_completed(
-            futures
-        ):
-
-            movie = futures[
-                future
-            ]
-
+        for future in as_completed(futures):
+            movie = futures[future]
             try:
-
                 result = future.result()
-
             except Exception as exc:
-
-                logger.error(
-                    "Worker failed | %s | %s",
-                    movie[
-                        "movieName"
-                    ],
-                    exc,
-                )
-
+                logger.error("Worker failed | %s | %s", movie["name"], exc)
                 continue
 
-            # ------------------------------------------------
-            # ORIGINAL
-            # ------------------------------------------------
+            p, l = result["poster"], result["landscape"]
+            if p["type"] == "original":  orig_portrait  += 1
+            else:                        fb_portrait    += 1
+            if l["type"] == "original":  orig_landscape += 1
+            else:                        fb_landscape   += 1
 
-            if result[
-                "type"
-            ] == "original":
+            logger.info(
+                "OK | %-55s | P %5.1fKB(%s) | L %5.1fKB(%s)",
+                movie["name"][:55],
+                p["sizeKB"], p["type"][:4],
+                l["sizeKB"], l["type"][:4],
+            )
 
-                original_count += 1
+            manifest_movies[movie["slug"]] = result
 
-                logger.info(
-                    "ORIGINAL | "
-                    "%6.2f KB | "
-                    "Q%-2d | "
-                    "%s",
+    save_manifest(manifest)
 
-                    result[
-                        "sizeKB"
-                    ],
-
-                    result[
-                        "quality"
-                    ],
-
-                    movie[
-                        "movieName"
-                    ][:60],
-                )
-
-            # ------------------------------------------------
-            # FALLBACK
-            # ------------------------------------------------
-
-            else:
-
-                fallback_count += 1
-
-                logger.warning(
-                    "FALLBACK | "
-                    "%6.2f KB | "
-                    "%s",
-
-                    result[
-                        "sizeKB"
-                    ],
-
-                    movie[
-                        "movieName"
-                    ][:60],
-                )
-
-            # ------------------------------------------------
-            # Save result
-            # ------------------------------------------------
-
-            manifest[
-                movie[
-                    "movieCode"
-                ]
-            ] = result
-
-    # --------------------------------------------------------
-    # Refresh manifest
-    # --------------------------------------------------------
-
-    for movie in movies:
-
-        output_path = (
-            OUTPUT_DIR /
-            f"{movie['slug']}.jpg"
-        )
-
-        if not is_valid_existing_file(
-            output_path
-        ):
-
-            continue
-
-        previous = manifest.get(
-            movie[
-                "movieCode"
-            ],
-            {},
-        )
-
-        manifest[
-            movie[
-                "movieCode"
-            ]
-        ] = {
-            **previous,
-
-            "movieCode": movie[
-                "movieCode"
-            ],
-
-            "movieName": movie[
-                "movieName"
-            ],
-
-            "slug": movie[
-                "slug"
-            ],
-
-            "poster": movie[
-                "poster"
-            ],
-
-            "file": (
-                f"/images/"
-                f"{movie['slug']}.jpg"
-            ),
-
-            "size": output_path.stat().st_size,
-
-            "sizeKB": round(
-                output_path.stat().st_size
-                / 1024,
-                2,
-            ),
-        }
-
-    # --------------------------------------------------------
-    # Save
-    # --------------------------------------------------------
-
-    save_manifest(
-        manifest
-    )
-
-    elapsed = (
-        time.perf_counter()
-        - started
-    )
-
+    elapsed = time.perf_counter() - started
     logger.info("")
-    logger.info(
-        "=========================================="
-    )
-
-    logger.info(
-        "BFILMY POSTER PIPELINE COMPLETE"
-    )
-
-    logger.info(
-        "=========================================="
-    )
-
-    logger.info(
-        "Source movies  : %d",
-        len(movies),
-    )
-
-    logger.info(
-        "Cached/skipped : %d",
-        cached,
-    )
-
-    logger.info(
-        "Original       : %d",
-        original_count,
-    )
-
-    logger.info(
-        "Fallback       : %d",
-        fallback_count,
-    )
-
-    logger.info(
-        "Total time     : %.2f sec",
-        elapsed,
-    )
-
-    logger.info(
-        "=========================================="
-    )
-
+    logger.info("=" * 60)
+    logger.info("PIPELINE COMPLETE")
+    logger.info("=" * 60)
+    logger.info("Movies total      : %d", len(movies))
+    logger.info("Cached/skipped    : %d", cached)
+    logger.info("Portrait  original: %d  fallback: %d", orig_portrait,  fb_portrait)
+    logger.info("Landscape original: %d  fallback: %d", orig_landscape, fb_landscape)
+    logger.info("Elapsed           : %.2f s", elapsed)
+    logger.info("=" * 60)
     return 0
 
 
-# ============================================================
-# ENTRY
-# ============================================================
-
 if __name__ == "__main__":
-
-    sys.exit(
-        main()
-    )
+    sys.exit(main())
