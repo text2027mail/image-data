@@ -1,0 +1,29 @@
+{
+  "codes": {
+    "moviesdb": "ET00480377"
+  },
+  "duration": null,
+  "genres": [],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": null,
+      "type": "fallback",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00480377-zftlermsbr-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [],
+  "name": "Veer Murarbaji",
+  "rating": null,
+  "releaseDate": null,
+  "slug": "veer-murarbaji",
+  "version": 1
+}

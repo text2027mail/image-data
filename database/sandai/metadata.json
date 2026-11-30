@@ -1,0 +1,33 @@
+{
+  "codes": {
+    "bms": "_t_sandai"
+  },
+  "duration": "2 hrs 37 mins",
+  "genres": [
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 324,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/sandai-et00001071-1761630837.jpg",
+      "type": "original",
+      "width": 576
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/sandai-et00001071-1761630837.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Tamil"
+  ],
+  "name": "Sandai",
+  "rating": "U",
+  "releaseDate": "2008-03-21",
+  "slug": "sandai",
+  "version": 1
+}

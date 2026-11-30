@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_byochakhape"
+  },
+  "duration": "2 hrs 19 mins",
+  "genres": [
+    "Comedy",
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/byo-cha-khape-et00459492-1756103868.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/byo-cha-khape-et00459492-1756103868.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Sindhi"
+  ],
+  "name": "Byo Cha Khape",
+  "rating": "UA13",
+  "releaseDate": "2025-09-12",
+  "slug": "byo-cha-khape",
+  "version": 1
+}

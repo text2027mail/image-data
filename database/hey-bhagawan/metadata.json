@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_heybhagawan",
+    "moviesdb": "ET00484702"
+  },
+  "duration": "-",
+  "genres": [
+    "Comedy",
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/hey-bhagawan-et00484702-1770094058.jpg",
+      "type": "fallback",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 486,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00484702-gvklkjyykc-portrait.jpg",
+      "type": "original",
+      "width": 324
+    }
+  },
+  "languages": [
+    "Telugu"
+  ],
+  "name": "Hey Bhagawan",
+  "rating": null,
+  "releaseDate": "2026-02-20",
+  "slug": "hey-bhagawan",
+  "version": 1
+}

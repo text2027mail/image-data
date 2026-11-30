@@ -1,0 +1,33 @@
+{
+  "codes": {
+    "bms": "_t_latchiyavaadhi"
+  },
+  "duration": "2 hrs 1 min",
+  "genres": [
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/latchiyavaadhi-et00517905-1789715808.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/latchiyavaadhi-et00517905-1789715808.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Tamil"
+  ],
+  "name": "Latchiyavaadhi",
+  "rating": "UA13",
+  "releaseDate": "2026-09-18",
+  "slug": "latchiyavaadhi",
+  "version": 1
+}

@@ -1,0 +1,38 @@
+{
+  "codes": {
+    "bms": "_t_pallichattambi",
+    "moviesdb": "ET00482729"
+  },
+  "duration": "2 hrs 11 mins",
+  "genres": [
+    "Action",
+    "Drama",
+    "Period"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/pallichattambi-et00482729-1775553855.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00482729-jnlcngvxlp-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Kannada",
+    "Malayalam",
+    "Telugu"
+  ],
+  "name": "Pallichattambi",
+  "rating": "UA16",
+  "releaseDate": "2026-04-15",
+  "slug": "pallichattambi",
+  "version": 1
+}

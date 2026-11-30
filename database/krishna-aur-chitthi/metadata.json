@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_krishnaaurchitthi",
+    "moviesdb": "ET00498385"
+  },
+  "duration": "2 hrs 1 min",
+  "genres": [
+    "Drama",
+    "Sports"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/krishna-aur-chitthi-et00498385-1778058007.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00498385-rfclcluxly-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "Krishna aur Chitthi",
+  "rating": "U",
+  "releaseDate": "2026-05-29",
+  "slug": "krishna-aur-chitthi",
+  "version": 1
+}

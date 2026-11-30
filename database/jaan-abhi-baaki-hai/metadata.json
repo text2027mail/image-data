@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_jaanabhibaakihai",
+    "moviesdb": "ET00453328"
+  },
+  "duration": "2 hrs 29 mins",
+  "genres": [
+    "Drama",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/jaan-abhi-baaki-hai-et00453328-1752473166.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 540,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00453328-hhgmbvjrqx-portrait.jpg",
+      "type": "original",
+      "width": 360
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "Jaan Abhi Baaki Hai",
+  "rating": "UA13",
+  "releaseDate": "2026-05-01",
+  "slug": "jaan-abhi-baaki-hai",
+  "version": 1
+}

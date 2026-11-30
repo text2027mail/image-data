@@ -1,0 +1,29 @@
+{
+  "codes": {
+    "moviesdb": "ET00302387"
+  },
+  "duration": null,
+  "genres": [],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": null,
+      "type": "fallback",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 540,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00302387-drgnhjymxc-portrait.jpg",
+      "type": "original",
+      "width": 360
+    }
+  },
+  "languages": [],
+  "name": "The Battle Of Bhima Koregaon",
+  "rating": null,
+  "releaseDate": null,
+  "slug": "the-battle-of-bhima-koregaon",
+  "version": 1
+}

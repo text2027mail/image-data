@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_shubhyatra"
+  },
+  "duration": "2 hrs 12 mins",
+  "genres": [
+    "Comedy",
+    "Drama",
+    "Family"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/shubh-yatra-et00356500-1680596945.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/shubh-yatra-et00356500-1680596945.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Gujarati"
+  ],
+  "name": "Shubh Yatra",
+  "rating": "UA",
+  "releaseDate": "2023-04-28",
+  "slug": "shubh-yatra",
+  "version": 1
+}

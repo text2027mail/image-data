@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_khatarnaaksafarhardride"
+  },
+  "duration": "1 hr 37 mins",
+  "genres": [
+    "Action",
+    "Family",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 324,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/khatarnaak-safar-hard-ride-et00489765-1772433945.jpg",
+      "type": "original",
+      "width": 576
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/khatarnaak-safar-hard-ride-et00489765-1772433945.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "Khatarnaak Safar Hard Ride",
+  "rating": "A",
+  "releaseDate": "2026-08-21",
+  "slug": "khatarnaak-safar-hard-ride",
+  "version": 1
+}

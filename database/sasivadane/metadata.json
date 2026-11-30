@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_sasivadane"
+  },
+  "duration": "2 hrs 12 mins",
+  "genres": [
+    "Action",
+    "Drama",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/sasivadane-et00391868-1710848514.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/sasivadane-et00391868-1710848514.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Telugu"
+  ],
+  "name": "Sasivadane",
+  "rating": "UA16",
+  "releaseDate": "2025-10-10",
+  "slug": "sasivadane",
+  "version": 1
+}

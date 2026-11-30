@@ -1,0 +1,38 @@
+{
+  "codes": {
+    "bms": "_t_manashankaravaraprasadgaru",
+    "moviesdb": "ET00457184"
+  },
+  "duration": "2 hrs 44 mins",
+  "genres": [
+    "Action",
+    "Comedy",
+    "Drama",
+    "Family",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/mana-shankara-vara-prasad-garu-et00457184-1768291623.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00457184-lauqnbqmrb-portrait.jpg",
+      "type": "fallback",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Telugu"
+  ],
+  "name": "Mana Shankara Vara Prasad Garu",
+  "rating": "UA13",
+  "releaseDate": "2026-01-12",
+  "slug": "mana-shankara-vara-prasad-garu",
+  "version": 1
+}

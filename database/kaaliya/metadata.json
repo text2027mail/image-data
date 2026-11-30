@@ -1,0 +1,29 @@
+{
+  "codes": {
+    "moviesdb": "ET00526407"
+  },
+  "duration": null,
+  "genres": [],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": null,
+      "type": "fallback",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526407-gsjdkfgsxm-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [],
+  "name": "Kaaliya",
+  "rating": null,
+  "releaseDate": "2028-05-05",
+  "slug": "kaaliya",
+  "version": 1
+}

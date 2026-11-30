@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_licence",
+    "moviesdb": "ET00493563"
+  },
+  "duration": "1 hr 58 mins",
+  "genres": [
+    "Crime",
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/licence-et00493563-1774951749.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00493563-bsxwugerkc-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Haryanavi"
+  ],
+  "name": "Licence",
+  "rating": "UA16",
+  "releaseDate": "2026-04-24",
+  "slug": "licence",
+  "version": 1
+}

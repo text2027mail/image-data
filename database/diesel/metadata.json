@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_diesel"
+  },
+  "duration": "2 hrs 24 mins",
+  "genres": [
+    "Action",
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/diesel-et00332753-1759923549.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/diesel-et00332753-1759923549.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Tamil"
+  ],
+  "name": "Diesel",
+  "rating": "UA16",
+  "releaseDate": "2025-10-17",
+  "slug": "diesel",
+  "version": 1
+}

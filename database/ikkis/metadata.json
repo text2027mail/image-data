@@ -1,0 +1,37 @@
+{
+  "codes": {
+    "bms": "_t_ikkis",
+    "moviesdb": "ET00388415"
+  },
+  "duration": "2 hrs 27 mins",
+  "genres": [
+    "Action",
+    "Drama",
+    "Historical",
+    "War"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/ikkis-et00388415-1765283297.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00388415-wuexytzqpr-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "Ikkis",
+  "rating": "UA13",
+  "releaseDate": "2026-01-01",
+  "slug": "ikkis",
+  "version": 1
+}

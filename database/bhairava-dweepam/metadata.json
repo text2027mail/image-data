@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_bhairavadweepam"
+  },
+  "duration": "2 hrs 42 mins",
+  "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/bhairava-dweepam-et00365611-1693206594.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/bhairava-dweepam-et00365611-1693206594.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Telugu"
+  ],
+  "name": "Bhairava Dweepam",
+  "rating": "U",
+  "releaseDate": "1994-04-14",
+  "slug": "bhairava-dweepam",
+  "version": 1
+}

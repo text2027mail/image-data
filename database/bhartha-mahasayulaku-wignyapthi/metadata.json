@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_bharthamahasayulakuwignyapthi",
+    "moviesdb": "ET00472594"
+  },
+  "duration": "2 hrs 22 mins",
+  "genres": [
+    "Comedy",
+    "Family",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/bhartha-mahasayulaku-wignyapthi-et00472594-1768195821.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00472594-smbbhamlsz-portrait.jpg",
+      "type": "fallback",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Telugu"
+  ],
+  "name": "Bhartha Mahasayulaku Wignyapthi",
+  "rating": "UA16",
+  "releaseDate": "2026-01-13",
+  "slug": "bhartha-mahasayulaku-wignyapthi",
+  "version": 1
+}

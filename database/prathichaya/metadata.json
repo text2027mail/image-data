@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_prathichaya",
+    "moviesdb": "ET00491497"
+  },
+  "duration": "2 hrs 42 mins",
+  "genres": [
+    "Drama",
+    "Political",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/prathichaya-et00491497-1773643630.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00491497-bqvesvtjjk-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Malayalam"
+  ],
+  "name": "Prathichaya",
+  "rating": "U",
+  "releaseDate": "2026-03-26",
+  "slug": "prathichaya",
+  "version": 1
+}

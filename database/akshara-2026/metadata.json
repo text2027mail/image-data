@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_akshara"
+  },
+  "duration": "2 hrs 9 mins",
+  "genres": [
+    "Mystery",
+    "Romantic",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/akshara-2026-et00510125-1785562528.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/akshara-2026-et00510125-1785562528.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Kannada"
+  ],
+  "name": "Akshara (2026)",
+  "rating": "A",
+  "releaseDate": "2026-08-07",
+  "slug": "akshara-2026",
+  "version": 1
+}

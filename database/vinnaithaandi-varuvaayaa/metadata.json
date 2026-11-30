@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "ET00038721"
+  },
+  "duration": "2 hrs 45 mins",
+  "genres": [
+    "Drama",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/vinnaithaandi-varuvaayaa-et00038721-06-11-2020-11-54-16.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/vinnaithaandi-varuvaayaa-et00038721-06-11-2020-11-54-16.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Tamil"
+  ],
+  "name": "Vinnaithaandi Varuvaayaa",
+  "rating": "UA",
+  "releaseDate": "2010-02-26",
+  "slug": "vinnaithaandi-varuvaayaa",
+  "version": 1
+}

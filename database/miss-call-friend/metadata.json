@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_misscallfriend",
+    "moviesdb": "ET00473555"
+  },
+  "duration": "2 hrs 12 mins",
+  "genres": [
+    "Drama",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/miss-call-friend-et00473555-1764663155.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00473555-dhssdatdma-portrait.jpg",
+      "type": "fallback",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Odia"
+  ],
+  "name": "Miss Call Friend",
+  "rating": "U",
+  "releaseDate": "2025-12-12",
+  "slug": "miss-call-friend",
+  "version": 1
+}

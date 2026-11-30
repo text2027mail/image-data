@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_lee"
+  },
+  "duration": "1 hr 56 mins",
+  "genres": [
+    "Biography",
+    "Drama",
+    "War"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/lee-et00504052-1781876924.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/lee-et00504052-1781876924.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "English"
+  ],
+  "name": "Lee",
+  "rating": "UA16",
+  "releaseDate": "2025-12-31",
+  "slug": "lee",
+  "version": 1
+}

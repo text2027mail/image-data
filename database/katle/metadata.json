@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_katle",
+    "moviesdb": "ET00482986"
+  },
+  "duration": "2 hrs 16 mins",
+  "genres": [
+    "Comedy",
+    "Suspense",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/katle-et00482986-1769570929.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00482986-sdqtnrzwcn-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Kannada"
+  ],
+  "name": "Katle",
+  "rating": "UA16",
+  "releaseDate": "2026-02-06",
+  "slug": "katle",
+  "version": 1
+}

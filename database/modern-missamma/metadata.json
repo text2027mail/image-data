@@ -1,0 +1,32 @@
+{
+  "codes": {
+    "bms": "_t_modernmissamma"
+  },
+  "duration": "2 hrs 2 mins",
+  "genres": [
+    "Comedy",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/modern-missamma-et00526423-1795590664.jpg",
+      "type": "fallback",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/modern-missamma-et00526423-1795590664.jpg",
+      "type": "fallback",
+      "width": 400
+    }
+  },
+  "languages": [],
+  "name": "Modern Missamma",
+  "rating": "UA13",
+  "releaseDate": "2026-11-27",
+  "slug": "modern-missamma",
+  "version": 1
+}

@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_itlluarjuna"
+  },
+  "duration": "2 hrs 23 mins",
+  "genres": [
+    "Action",
+    "Drama",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/itllu-arjuna-et00514068-1787658136.jpg",
+      "type": "fallback",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/itllu-arjuna-et00514068-1787658136.jpg",
+      "type": "fallback",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Telugu"
+  ],
+  "name": "Itllu Arjuna",
+  "rating": "UA16",
+  "releaseDate": "2026-11-13",
+  "slug": "itllu-arjuna",
+  "version": 1
+}

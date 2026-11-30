@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_bomb"
+  },
+  "duration": "2 hrs 19 mins",
+  "genres": [
+    "Comedy",
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 324,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/bomb-et00461309-1757070384.jpg",
+      "type": "original",
+      "width": 576
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/bomb-et00461309-1757070384.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Tamil"
+  ],
+  "name": "Bomb",
+  "rating": "U",
+  "releaseDate": "2025-09-12",
+  "slug": "bomb",
+  "version": 1
+}

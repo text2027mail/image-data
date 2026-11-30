@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_rakthakashmira",
+    "moviesdb": "ET00475621"
+  },
+  "duration": "-",
+  "genres": [
+    "Action",
+    "Adventure",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 261,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/raktha-kashmira-et00475621-1765450914.jpg",
+      "type": "original",
+      "width": 466
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 540,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00475621-phcpabvcmy-portrait.jpg",
+      "type": "original",
+      "width": 360
+    }
+  },
+  "languages": [
+    "Kannada"
+  ],
+  "name": "Raktha Kashmira",
+  "rating": null,
+  "releaseDate": "2026-01-30",
+  "slug": "raktha-kashmira",
+  "version": 1
+}

@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_uutbhavananchaudrek",
+    "moviesdb": "ET00467167"
+  },
+  "duration": "2 hrs ",
+  "genres": [
+    "Action",
+    "Drama",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/uut-bhavanancha-udrek-et00467167-1760615045.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00467167-nbpxfsntmg-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Marathi"
+  ],
+  "name": "Uut: Bhavanancha Udrek",
+  "rating": "UA",
+  "releaseDate": "2025-11-21",
+  "slug": "uut-bhavanancha-udrek",
+  "version": 1
+}

@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_spidermanintothespiderverse"
+  },
+  "duration": "1 hr 56 mins",
+  "genres": [
+    "Action",
+    "Adventure",
+    "Animation"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/spider-man-into-the-spider-verse-et00066988-1683702663.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/spider-man-into-the-spider-verse-et00066988-1683702663.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "English"
+  ],
+  "name": "Spider-Man: Into The Spider-Verse",
+  "rating": "13+",
+  "releaseDate": "2018-12-14",
+  "slug": "spider-man-into-the-spider-verse",
+  "version": 1
+}

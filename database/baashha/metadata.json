@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_baashha"
+  },
+  "duration": "2 hrs 25 mins",
+  "genres": [
+    "Action",
+    "Crime",
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/baashha-et00054047-1745222237.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/baashha-et00054047-1745222237.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Tamil"
+  ],
+  "name": "Baashha",
+  "rating": "UA",
+  "releaseDate": "1995-01-12",
+  "slug": "baashha",
+  "version": 1
+}

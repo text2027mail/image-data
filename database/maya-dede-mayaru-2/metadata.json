@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_mayadedemayaru2",
+    "moviesdb": "ET00493475"
+  },
+  "duration": "2 hrs 23 mins",
+  "genres": [
+    "Drama",
+    "Family"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/maya-dede-mayaru-2-et00493475-1774945780.jpg",
+      "type": "fallback",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 437,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00493475-jwlubreqxh-portrait.jpg",
+      "type": "original",
+      "width": 291
+    }
+  },
+  "languages": [
+    "Chattisgarhi"
+  ],
+  "name": "Maya Dede Mayaru 2",
+  "rating": "UA13",
+  "releaseDate": "2026-04-10",
+  "slug": "maya-dede-mayaru-2",
+  "version": 1
+}

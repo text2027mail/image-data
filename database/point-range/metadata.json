@@ -1,0 +1,29 @@
+{
+  "codes": {
+    "moviesdb": "ET00366804"
+  },
+  "duration": null,
+  "genres": [],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": null,
+      "type": "fallback",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00366804-pznprsuhwu-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [],
+  "name": "Point Range",
+  "rating": null,
+  "releaseDate": null,
+  "slug": "point-range",
+  "version": 1
+}

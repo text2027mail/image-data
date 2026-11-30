@@ -1,0 +1,33 @@
+{
+  "codes": {
+    "bms": "_t_igdurgaprasad"
+  },
+  "duration": "1 hr 55 mins",
+  "genres": [
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/ig-durga-prasad-et00064577-1670134494.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/ig-durga-prasad-et00064577-1670134494.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Telugu"
+  ],
+  "name": "IG Durga Prasad",
+  "rating": "U",
+  "releaseDate": "2015-02-20",
+  "slug": "ig-durga-prasad",
+  "version": 1
+}

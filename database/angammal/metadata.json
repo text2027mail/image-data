@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_angammal",
+    "moviesdb": "ET00473783"
+  },
+  "duration": "2 hrs 4 mins",
+  "genres": [
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/angammal-et00473783-1764756503.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00473783-dwlyemkdwg-portrait.jpg",
+      "type": "fallback",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Tamil"
+  ],
+  "name": "Angammal",
+  "rating": "UA16",
+  "releaseDate": "2025-12-05",
+  "slug": "angammal",
+  "version": 1
+}

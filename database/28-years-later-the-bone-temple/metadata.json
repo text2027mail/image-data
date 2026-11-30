@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_28yearslaterthebonetemple",
+    "moviesdb": "ET00461264"
+  },
+  "duration": "1 hr 49 mins",
+  "genres": [
+    "Horror",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/28-years-later-the-bone-temple-et00461264-1757058065.jpg",
+      "type": "fallback",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00461264-mpvkyzylef-portrait.jpg",
+      "type": "fallback",
+      "width": 400
+    }
+  },
+  "languages": [
+    "English",
+    "Hindi"
+  ],
+  "name": "28 Years Later: The Bone Temple",
+  "rating": "A",
+  "releaseDate": "2026-01-16",
+  "slug": "28-years-later-the-bone-temple",
+  "version": 1
+}

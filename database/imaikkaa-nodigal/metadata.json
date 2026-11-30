@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_imaikkaanodigal"
+  },
+  "duration": "2 hrs 50 mins",
+  "genres": [
+    "Romantic",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/imaikkaa-nodigal-et00047631-11-10-2016-04-36-46.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/imaikkaa-nodigal-et00047631-11-10-2016-04-36-46.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Tamil"
+  ],
+  "name": "Imaikkaa Nodigal",
+  "rating": "UA",
+  "releaseDate": "2018-08-30",
+  "slug": "imaikkaa-nodigal",
+  "version": 1
+}

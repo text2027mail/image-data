@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_auronmeinkahandumtha"
+  },
+  "duration": "2 hrs 25 mins",
+  "genres": [
+    "Drama",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/auron-mein-kahan-dum-tha-et00378240-1722408422.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/auron-mein-kahan-dum-tha-et00378240-1722408422.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "Auron Mein Kahan Dum Tha",
+  "rating": "UA",
+  "releaseDate": "2024-08-02",
+  "slug": "auron-mein-kahan-dum-tha",
+  "version": 1
+}

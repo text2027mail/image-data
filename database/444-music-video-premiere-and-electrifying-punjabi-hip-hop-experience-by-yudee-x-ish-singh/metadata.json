@@ -1,0 +1,33 @@
+{
+  "codes": {
+    "bms": "_t_444musicvideopremiereandelectrifyingpunjabihiphopexperiencebyyudeexishsingh"
+  },
+  "duration": "2 hrs ",
+  "genres": [
+    "Musical"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/electrifying-punjabi-hip-hop-performance-hindi-and-an-exclusive-music-video-premiere-et00509393-1785233075.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/electrifying-punjabi-hip-hop-performance-hindi-and-an-exclusive-music-video-premiere-et00509393-1785233075.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "444 Music Video Premiere and Electrifying Punjabi Hip Hop Experience by Yudee x Ish Singh",
+  "rating": "UA13",
+  "releaseDate": "2026-08-06",
+  "slug": "444-music-video-premiere-and-electrifying-punjabi-hip-hop-experience-by-yudee-x-ish-singh",
+  "version": 1
+}

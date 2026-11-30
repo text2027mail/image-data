@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_sabarbonda"
+  },
+  "duration": "1 hr 56 mins",
+  "genres": [
+    "Drama",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/sabar-bonda-et00461143-1758191088.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/sabar-bonda-et00461143-1758191088.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Marathi"
+  ],
+  "name": "Sabar Bonda",
+  "rating": "A",
+  "releaseDate": "2025-09-19",
+  "slug": "sabar-bonda",
+  "version": 1
+}

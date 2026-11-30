@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_phoolpishioedward",
+    "moviesdb": "ET00487672"
+  },
+  "duration": "2 hrs 19 mins",
+  "genres": [
+    "Drama",
+    "Mystery"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/phool-pishi-o-edward-et00487672-1771321206.jpg",
+      "type": "fallback",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00487672-mqjrjlygnl-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Bengali"
+  ],
+  "name": "Phool Pishi O Edward",
+  "rating": "16+",
+  "releaseDate": "2026-05-29",
+  "slug": "phool-pishi-o-edward",
+  "version": 1
+}

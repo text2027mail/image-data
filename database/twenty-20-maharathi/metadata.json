@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_twenty20maharathi"
+  },
+  "duration": "2 hrs 26 mins",
+  "genres": [
+    "Action",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 291,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/twenty-20-maharathi-et00451216-1750925000.jpg",
+      "type": "original",
+      "width": 518
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/twenty-20-maharathi-et00451216-1750925000.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "Twenty 20 Maharathi",
+  "rating": "UA13",
+  "releaseDate": "2008-11-05",
+  "slug": "twenty-20-maharathi",
+  "version": 1
+}

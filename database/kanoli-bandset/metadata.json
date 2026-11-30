@@ -1,0 +1,33 @@
+{
+  "codes": {
+    "bms": "_t_kanolibandset"
+  },
+  "duration": "2 hrs 13 mins",
+  "genres": [
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/kanoli-bandset-et00467739-1761134403.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/kanoli-bandset-et00467739-1761134403.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Malayalam"
+  ],
+  "name": "Kanoli Bandset",
+  "rating": "U",
+  "releaseDate": "2025-10-24",
+  "slug": "kanoli-bandset",
+  "version": 1
+}

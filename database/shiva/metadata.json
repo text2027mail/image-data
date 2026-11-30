@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_shiva"
+  },
+  "duration": "2 hrs 25 mins",
+  "genres": [
+    "Action",
+    "Crime",
+    "Drama",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/shiva-1990-et00409103-1758521412.jpg",
+      "type": "fallback",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/shiva-1990-et00409103-1758521412.jpg",
+      "type": "fallback",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Telugu"
+  ],
+  "name": "Shiva",
+  "rating": "A",
+  "releaseDate": "1989-10-05",
+  "slug": "shiva",
+  "version": 1
+}

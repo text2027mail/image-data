@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_rakkasapuradol",
+    "moviesdb": "ET00483029"
+  },
+  "duration": "2 hrs 7 mins",
+  "genres": [
+    "Mystery",
+    "Psychological",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/rakkasapuradol-et00483029-1769148612.jpg",
+      "type": "fallback",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00483029-tqexgngwwd-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Kannada"
+  ],
+  "name": "Rakkasapuradol",
+  "rating": "UA16",
+  "releaseDate": "2026-02-06",
+  "slug": "rakkasapuradol",
+  "version": 1
+}

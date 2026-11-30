@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_eethaniniram",
+    "moviesdb": "ET00486455"
+  },
+  "duration": "2 hrs 4 mins",
+  "genres": [
+    "Crime",
+    "Mystery",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/ee-thaniniram-et00486455-1770740940.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00486455-cllecqdnpq-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Malayalam"
+  ],
+  "name": "Ee Thaniniram",
+  "rating": "UA13",
+  "releaseDate": "2026-02-13",
+  "slug": "ee-thaniniram",
+  "version": 1
+}

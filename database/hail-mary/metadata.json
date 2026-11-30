@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "ET00526356"
+  },
+  "duration": "2 hrs 32 mins",
+  "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/hail-mary-et00526356-1795003073.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/hail-mary-et00526356-1795003073.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Malayalam"
+  ],
+  "name": "Hail Mary",
+  "rating": "UA16",
+  "releaseDate": "2026-11-26",
+  "slug": "hail-mary",
+  "version": 1
+}

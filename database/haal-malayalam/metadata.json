@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_haal",
+    "moviesdb": "ET00478128"
+  },
+  "duration": "2 hrs 10 mins",
+  "genres": [
+    "Musical",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/haal-malayalam-et00478128-1766478666.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00478128-zzsuzzblge-portrait.jpg",
+      "type": "fallback",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Malayalam"
+  ],
+  "name": "Haal (Malayalam)",
+  "rating": "UA16",
+  "releaseDate": "2025-12-25",
+  "slug": "haal-malayalam",
+  "version": 1
+}

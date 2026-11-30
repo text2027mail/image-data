@@ -1,0 +1,29 @@
+{
+  "codes": {
+    "moviesdb": "ET00506674"
+  },
+  "duration": null,
+  "genres": [],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": null,
+      "type": "fallback",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00506674-nblgdkbsxn-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [],
+  "name": "Dada - The Sourav Ganguly Story",
+  "rating": null,
+  "releaseDate": "2027-05-14",
+  "slug": "dada-the-sourav-ganguly-story",
+  "version": 1
+}

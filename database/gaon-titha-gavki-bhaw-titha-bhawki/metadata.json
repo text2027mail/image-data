@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_gaontithagavkibhawtithabhawki"
+  },
+  "duration": "2 hrs 14 mins",
+  "genres": [
+    "Drama",
+    "Social"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 291,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/gaon-titha-gavki-bhaw-titha-bhawki-et00523400-1792588313.jpg",
+      "type": "original",
+      "width": 518
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/gaon-titha-gavki-bhaw-titha-bhawki-et00523400-1792588313.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Marathi"
+  ],
+  "name": "Gaon Titha Gavki Bhaw Titha Bhawki",
+  "rating": "UA13",
+  "releaseDate": "2026-10-23",
+  "slug": "gaon-titha-gavki-bhaw-titha-bhawki",
+  "version": 1
+}

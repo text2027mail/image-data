@@ -1,0 +1,33 @@
+{
+  "codes": {
+    "bms": "_t_happyhappyfamily"
+  },
+  "duration": "1 hr 31 mins",
+  "genres": [
+    "Comedy",
+    "Drama",
+    "Family"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 291,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/happy-happy-family-et00517825-1789710659.jpg",
+      "type": "original",
+      "width": 518
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/happy-happy-family-et00517825-1789710659.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [],
+  "name": "Happy Happy Family",
+  "rating": "UA13",
+  "releaseDate": "2026-11-20",
+  "slug": "happy-happy-family",
+  "version": 1
+}

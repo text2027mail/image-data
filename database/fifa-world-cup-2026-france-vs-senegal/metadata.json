@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_fifaworldcup2026francevssenegal",
+    "moviesdb": "ET00503443"
+  },
+  "duration": "2 hrs ",
+  "genres": [
+    "Sports"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/fifa-world-cup-2026--france-vs-senegal-et00503443-1781593826.jpg",
+      "type": "fallback",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00503443-dumebndxcc-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "English"
+  ],
+  "name": "FIFA World Cup 2026 - France VS Senegal",
+  "rating": "U",
+  "releaseDate": "2026-06-17",
+  "slug": "fifa-world-cup-2026-france-vs-senegal",
+  "version": 1
+}

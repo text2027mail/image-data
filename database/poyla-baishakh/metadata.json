@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_poylabaishakh",
+    "moviesdb": "ET00488037"
+  },
+  "duration": "2 hrs 39 mins",
+  "genres": [
+    "Action",
+    "Romantic",
+    "Sci-Fi"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/poyla-baishakh-et00488037-1771484911.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00488037-mkxkrfwkud-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Bengali"
+  ],
+  "name": "Poyla Baishakh",
+  "rating": "UA13",
+  "releaseDate": "2026-02-27",
+  "slug": "poyla-baishakh",
+  "version": 1
+}

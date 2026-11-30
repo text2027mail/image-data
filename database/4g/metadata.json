@@ -1,0 +1,29 @@
+{
+  "codes": {
+    "moviesdb": "ET00053815"
+  },
+  "duration": null,
+  "genres": [],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": null,
+      "type": "fallback",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00053815-mrymluntcm-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [],
+  "name": "4G",
+  "rating": null,
+  "releaseDate": null,
+  "slug": "4g",
+  "version": 1
+}

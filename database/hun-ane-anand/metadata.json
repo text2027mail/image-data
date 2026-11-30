@@ -1,0 +1,29 @@
+{
+  "codes": {
+    "moviesdb": "ET00516171"
+  },
+  "duration": null,
+  "genres": [],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": null,
+      "type": "fallback",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 540,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00516171-bcnplphhte-portrait.jpg",
+      "type": "original",
+      "width": 360
+    }
+  },
+  "languages": [],
+  "name": "Hun Ane Anand",
+  "rating": null,
+  "releaseDate": "2026-12-25",
+  "slug": "hun-ane-anand",
+  "version": 1
+}

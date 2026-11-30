@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_aarpar"
+  },
+  "duration": "2 hrs 8 mins",
+  "genres": [
+    "Drama",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/aarpar-et00457811-1763102939.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/aarpar-et00457811-1763102939.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Marathi"
+  ],
+  "name": "Aarpar",
+  "rating": "UA16",
+  "releaseDate": "2025-09-12",
+  "slug": "aarpar",
+  "version": 1
+}

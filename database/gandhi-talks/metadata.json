@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_gandhitalks",
+    "moviesdb": "ET00341682"
+  },
+  "duration": "2 hrs 13 mins",
+  "genres": [
+    "Comedy"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/gandhi-talks-et00341682-1769601131.jpg",
+      "type": "fallback",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00341682-abpzhaqwhj-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Silent"
+  ],
+  "name": "Gandhi Talks",
+  "rating": "UA13",
+  "releaseDate": "2026-01-30",
+  "slug": "gandhi-talks",
+  "version": 1
+}

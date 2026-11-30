@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_fightmaha"
+  },
+  "duration": "1 hr 57 mins",
+  "genres": [
+    "Mystery",
+    "Psychological",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/fight-maha-et00513182-1787131052.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/fight-maha-et00513182-1787131052.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Telugu"
+  ],
+  "name": "Fight Maha",
+  "rating": "A",
+  "releaseDate": "2026-08-21",
+  "slug": "fight-maha",
+  "version": 1
+}

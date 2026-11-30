@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_khaalidabba"
+  },
+  "duration": "2 hrs 17 mins",
+  "genres": [
+    "Drama",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/khaalidabba-et00462261-1757586592.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/khaalidabba-et00462261-1757586592.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Kannada"
+  ],
+  "name": "Khaali Dabba",
+  "rating": "UA",
+  "releaseDate": "2025-09-19",
+  "slug": "khaali-dabba",
+  "version": 1
+}

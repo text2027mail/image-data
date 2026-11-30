@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_tumerimainteramainteratumeri",
+    "moviesdb": "ET00426670"
+  },
+  "duration": "2 hrs 25 mins",
+  "genres": [
+    "Comedy",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 324,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/tu-meri-main-tera-main-tera-tu-meri-et00426670-1763801012.jpg",
+      "type": "original",
+      "width": 576
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00426670-gztekryfsp-portrait.jpg",
+      "type": "fallback",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "Tu Meri Main Tera Main Tera Tu Meri",
+  "rating": "UA16",
+  "releaseDate": "2025-12-25",
+  "slug": "tu-meri-main-tera-main-tera-tu-meri",
+  "version": 1
+}

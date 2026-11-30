@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_others"
+  },
+  "duration": "2 hrs 13 mins",
+  "genres": [
+    "Crime",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/others-2025-et00457956-1761287470.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/others-2025-et00457956-1761287470.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Tamil"
+  ],
+  "name": "Others (2025)",
+  "rating": "UA16",
+  "releaseDate": "2025-11-07",
+  "slug": "others-2025",
+  "version": 1
+}

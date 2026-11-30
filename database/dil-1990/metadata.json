@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_dil"
+  },
+  "duration": "2 hrs 45 mins",
+  "genres": [
+    "Comedy",
+    "Drama",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/dil-1990-et00070824-29-01-2021-10-06-21.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/dil-1990-et00070824-29-01-2021-10-06-21.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "Dil (1990)",
+  "rating": "U",
+  "releaseDate": "1990-06-22",
+  "slug": "dil-1990",
+  "version": 1
+}

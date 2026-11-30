@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_maitreyaa"
+  },
+  "duration": "2 hrs 41 mins",
+  "genres": [
+    "Drama",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/maitreyaa-et00518790-1790162431.jpg",
+      "type": "fallback",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/maitreyaa-et00518790-1790162431.jpg",
+      "type": "fallback",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Marathi"
+  ],
+  "name": "Maitreyaa",
+  "rating": "UA13",
+  "releaseDate": "2026-11-20",
+  "slug": "maitreyaa",
+  "version": 1
+}

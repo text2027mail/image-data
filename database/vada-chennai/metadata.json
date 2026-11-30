@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_vadachennai"
+  },
+  "duration": "2 hrs 46 mins",
+  "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/vada-chennai-et00042453-17-04-2017-17-56-55.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/vada-chennai-et00042453-17-04-2017-17-56-55.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Tamil"
+  ],
+  "name": "Vada Chennai",
+  "rating": "A",
+  "releaseDate": "2018-10-17",
+  "slug": "vada-chennai",
+  "version": 1
+}

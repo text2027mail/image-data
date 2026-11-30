@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_nammarangerover",
+    "moviesdb": "ET00513400"
+  },
+  "duration": "2 hrs 9 mins",
+  "genres": [
+    "Crime",
+    "Suspense",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 324,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/namma-range-rover-et00513400-1787221331.jpg",
+      "type": "original",
+      "width": 576
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 486,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00513400-lkwsecjxjl-portrait.jpg",
+      "type": "original",
+      "width": 324
+    }
+  },
+  "languages": [
+    "Kannada"
+  ],
+  "name": "Namma Range Rover",
+  "rating": "UA16",
+  "releaseDate": "2026-09-11",
+  "slug": "namma-range-rover",
+  "version": 1
+}

@@ -1,0 +1,37 @@
+{
+  "codes": {
+    "bms": "_t_amaram"
+  },
+  "duration": "2 hrs 31 mins",
+  "genres": [
+    "Action",
+    "Drama",
+    "Romantic",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/amaram-1991-et00468141-1761544471.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/amaram-1991-et00468141-1761544471.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Malayalam",
+    "Tamil"
+  ],
+  "name": "Amaram",
+  "rating": "UA16",
+  "releaseDate": "2026-08-28",
+  "slug": "amaram",
+  "version": 1
+}

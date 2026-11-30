@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_asambhav",
+    "moviesdb": "ET00467711"
+  },
+  "duration": "2 hrs 20 mins",
+  "genres": [
+    "Mystery",
+    "Romantic",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/asambhav-et00467711-1762755288.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00467711-cqltypecwx-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Marathi"
+  ],
+  "name": "Asambhav",
+  "rating": "UA16",
+  "releaseDate": "2025-11-21",
+  "slug": "asambhav",
+  "version": 1
+}

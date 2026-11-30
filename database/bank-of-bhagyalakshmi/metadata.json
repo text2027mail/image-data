@@ -1,0 +1,37 @@
+{
+  "codes": {
+    "bms": "_t_bankofbhagyalakshmi",
+    "moviesdb": "ET00465417"
+  },
+  "duration": "2 hrs 32 mins",
+  "genres": [
+    "Action",
+    "Comedy",
+    "Crime",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 324,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/bank-of-bhagyalakshmi-et00465417-1759487411.jpg",
+      "type": "original",
+      "width": 576
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 486,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00465417-ctvlcwnxcr-portrait.jpg",
+      "type": "original",
+      "width": 324
+    }
+  },
+  "languages": [
+    "Kannada"
+  ],
+  "name": "Bank of Bhagyalakshmi",
+  "rating": "UA13",
+  "releaseDate": "2025-11-27",
+  "slug": "bank-of-bhagyalakshmi",
+  "version": 1
+}

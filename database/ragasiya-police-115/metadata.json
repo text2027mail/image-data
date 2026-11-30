@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_ragasiyapolice115"
+  },
+  "duration": "2 hrs 43 mins",
+  "genres": [
+    "Action",
+    "Classic",
+    "Crime"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/ragasiya-police-115-et00059327-22-12-2020-12-50-00.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/ragasiya-police-115-et00059327-22-12-2020-12-50-00.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Tamil"
+  ],
+  "name": "Ragasiya Police 115",
+  "rating": "U",
+  "releaseDate": "1968-01-11",
+  "slug": "ragasiya-police-115",
+  "version": 1
+}

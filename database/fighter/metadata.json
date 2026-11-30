@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_fighter"
+  },
+  "duration": "2 hrs 47 mins",
+  "genres": [
+    "Action",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/fighter-et00304730-1704191105.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/fighter-et00304730-1704191105.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "Fighter",
+  "rating": "UA",
+  "releaseDate": "2024-01-25",
+  "slug": "fighter",
+  "version": 1
+}

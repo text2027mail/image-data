@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_americaamerica2",
+    "moviesdb": "ET00511528"
+  },
+  "duration": "2 hrs 22 mins",
+  "genres": [
+    "Drama",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/america-america-2-et00511528-1786343063.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 540,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00511528-awqwsfueqf-portrait.jpg",
+      "type": "original",
+      "width": 360
+    }
+  },
+  "languages": [
+    "Kannada"
+  ],
+  "name": "America America 2",
+  "rating": "UA16",
+  "releaseDate": "2026-09-11",
+  "slug": "america-america-2",
+  "version": 1
+}

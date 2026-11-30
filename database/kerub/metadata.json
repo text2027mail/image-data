@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_kerub"
+  },
+  "duration": "2 hrs 4 mins",
+  "genres": [
+    "Drama",
+    "Fantasy"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/kerub-et00526074-1794560303.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/kerub-et00526074-1794560303.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Telugu"
+  ],
+  "name": "Kerub",
+  "rating": "UA16",
+  "releaseDate": "2026-11-20",
+  "slug": "kerub",
+  "version": 1
+}

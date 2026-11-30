@@ -1,0 +1,29 @@
+{
+  "codes": {
+    "moviesdb": "ET00450598"
+  },
+  "duration": null,
+  "genres": [],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": null,
+      "type": "fallback",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 486,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00450598-ypustddsmy-portrait.jpg",
+      "type": "original",
+      "width": 324
+    }
+  },
+  "languages": [],
+  "name": "Laikey Laikaa",
+  "rating": null,
+  "releaseDate": null,
+  "slug": "laikey-laikaa",
+  "version": 1
+}

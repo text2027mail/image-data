@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_gdn",
+    "moviesdb": "ET00501855"
+  },
+  "duration": "2 hrs 27 mins",
+  "genres": [
+    "Biography",
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/gdn-et00501855-1780650846.jpg",
+      "type": "fallback",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00501855-ulsbkkaqfs-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Tamil",
+    "Telugu"
+  ],
+  "name": "GDN",
+  "rating": "UA 7",
+  "releaseDate": "2026-07-17",
+  "slug": "gdn",
+  "version": 1
+}

@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_lonaveena",
+    "moviesdb": "ET00496937"
+  },
+  "duration": "2 hrs 3 mins",
+  "genres": [
+    "Comedy",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/lo-naveena-et00496937-1777273472.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 540,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00496937-xuukuybsby-portrait.jpg",
+      "type": "original",
+      "width": 360
+    }
+  },
+  "languages": [
+    "Kannada"
+  ],
+  "name": "Lo Naveena",
+  "rating": "UA13",
+  "releaseDate": "2026-05-15",
+  "slug": "lo-naveena",
+  "version": 1
+}

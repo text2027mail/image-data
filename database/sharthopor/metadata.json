@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_sharthopor"
+  },
+  "duration": "2 hrs 15 mins",
+  "genres": [
+    "Drama",
+    "Family"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/sharthopor-et00464543-1760696056.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/sharthopor-et00464543-1760696056.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Bengali"
+  ],
+  "name": "Sharthopor",
+  "rating": "UA13",
+  "releaseDate": "2025-10-21",
+  "slug": "sharthopor",
+  "version": 1
+}

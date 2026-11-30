@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_nilgirisasharedwilderness"
+  },
+  "duration": "1 hr 15 mins",
+  "genres": [
+    "Adventure",
+    "Documentary",
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/nilgiris-a-shared-wilderness-et00452219-1751616818.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/nilgiris-a-shared-wilderness-et00452219-1751616818.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "English"
+  ],
+  "name": "Nilgiris: A Shared Wilderness",
+  "rating": "U",
+  "releaseDate": "2025-07-18",
+  "slug": "nilgiris-a-shared-wilderness",
+  "version": 1
+}

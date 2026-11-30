@@ -1,0 +1,33 @@
+{
+  "codes": {
+    "bms": "_t_silanerangalilsilamanithargal"
+  },
+  "duration": "2 hrs 20 mins",
+  "genres": [
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/sila-nerangalil-sila-manithargal-et00320968-1758175525.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/sila-nerangalil-sila-manithargal-et00320968-1758175525.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Tamil"
+  ],
+  "name": "Sila Nerangalil Sila Manithargal",
+  "rating": "U",
+  "releaseDate": "2022-01-28",
+  "slug": "sila-nerangalil-sila-manithargal",
+  "version": 1
+}

@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_collectorviraj",
+    "moviesdb": "ET00476812"
+  },
+  "duration": "1 hr 48 mins",
+  "genres": [
+    "Action",
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/collector-viraj-et00476812-1765974369.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00476812-sgnhhqgncg-portrait.jpg",
+      "type": "fallback",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Gujarati"
+  ],
+  "name": "Collector Viraj",
+  "rating": "UA 7",
+  "releaseDate": "2025-12-19",
+  "slug": "collector-viraj",
+  "version": 1
+}

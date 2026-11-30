@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_asameeashimee",
+    "moviesdb": "ET00472652"
+  },
+  "duration": "1 hr 56 mins",
+  "genres": [
+    "Drama",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/asa-mee-ashi-mee-et00472652-1764141391.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00472652-pvpmsmpdtq-portrait.jpg",
+      "type": "fallback",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Marathi"
+  ],
+  "name": "Asa Mee Ashi Mee",
+  "rating": "UA16",
+  "releaseDate": "2025-11-28",
+  "slug": "asa-mee-ashi-mee",
+  "version": 1
+}

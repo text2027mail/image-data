@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_pvrinoxliveonstagepridespecialwithranikohenur",
+    "moviesdb": "ET00502069"
+  },
+  "duration": "1 hr ",
+  "genres": [
+    "Musical"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/pvr-inox-live-on-stage-pride-special-with-rani-kohenur-hindi-et00502069-1780738833.jpg",
+      "type": "fallback",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00502069-kxwjcftrvd-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "PVR INOX Live on Stage: Pride Special with Rani Kohenur (Hindi)",
+  "rating": "UA",
+  "releaseDate": "2026-06-17",
+  "slug": "pvr-inox-live-on-stage-pride-special-with-rani-kohenur-hindi",
+  "version": 1
+}

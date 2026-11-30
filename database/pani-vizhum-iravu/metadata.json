@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_panivizhumiravu"
+  },
+  "duration": "2 hrs 5 mins",
+  "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 324,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/pani-vizhum-iravu-et00524410-1793185999.jpg",
+      "type": "original",
+      "width": 576
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/pani-vizhum-iravu-et00524410-1793185999.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Tamil"
+  ],
+  "name": "Pani Vizhum Iravu",
+  "rating": "UA16",
+  "releaseDate": "2026-10-30",
+  "slug": "pani-vizhum-iravu",
+  "version": 1
+}

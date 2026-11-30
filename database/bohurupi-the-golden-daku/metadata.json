@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_bohurupithegoldendaku",
+    "moviesdb": "ET00487673"
+  },
+  "duration": "2 hrs 48 mins",
+  "genres": [
+    "Action",
+    "Drama",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/bohurupi-the-golden-daku-et00487673-1791464565.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00487673-ykcwlhyuhe-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Bengali"
+  ],
+  "name": "Bohurupi: The Golden Daku",
+  "rating": "UA16",
+  "releaseDate": "2026-10-15",
+  "slug": "bohurupi-the-golden-daku",
+  "version": 1
+}

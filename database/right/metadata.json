@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_right"
+  },
+  "duration": "2 hrs ",
+  "genres": [
+    "Drama",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/right-et00463791-1758521292.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/right-et00463791-1758521292.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Tamil"
+  ],
+  "name": "Right",
+  "rating": "UA13",
+  "releaseDate": "2025-09-26",
+  "slug": "right",
+  "version": 1
+}

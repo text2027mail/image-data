@@ -1,0 +1,33 @@
+{
+  "codes": {
+    "bms": "_t_bts2016hyyhonstageepilogueremastered"
+  },
+  "duration": "1 hr 42 mins",
+  "genres": [
+    "Musical"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 324,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/bts-2016-hyyh-on-stage-epilogue-remastered-et00464424-1758800051.jpg",
+      "type": "original",
+      "width": 576
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/bts-2016-hyyh-on-stage-epilogue-remastered-et00464424-1758800051.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Korean"
+  ],
+  "name": "BTS 2016 HYYH on Stage: Epilogue Remastered",
+  "rating": "U",
+  "releaseDate": "2025-09-26",
+  "slug": "bts-2016-hyyh-on-stage-epilogue-remastered",
+  "version": 1
+}

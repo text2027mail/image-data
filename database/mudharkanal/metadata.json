@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_mudharkanal",
+    "moviesdb": "ET00503702"
+  },
+  "duration": "2 hrs ",
+  "genres": [
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/mudharkanal-et00503702-1781776526.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00503702-ptqxydsues-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Tamil"
+  ],
+  "name": "Mudharkanal",
+  "rating": "UA16",
+  "releaseDate": "2026-07-10",
+  "slug": "mudharkanal",
+  "version": 1
+}

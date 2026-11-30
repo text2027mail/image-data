@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_soohevecheerewaleya"
+  },
+  "duration": "2 hrs 19 mins",
+  "genres": [
+    "Drama",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/soohe-ve-cheere-waleya-et00464911-1759144965.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/soohe-ve-cheere-waleya-et00464911-1759144965.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Punjabi"
+  ],
+  "name": "Soohe Ve Cheere Waleya",
+  "rating": "UA13",
+  "releaseDate": "2025-10-10",
+  "slug": "soohe-ve-cheere-waleya",
+  "version": 1
+}

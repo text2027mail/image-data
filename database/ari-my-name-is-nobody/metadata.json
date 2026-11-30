@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_arimynameisnobody"
+  },
+  "duration": "2 hrs 18 mins",
+  "genres": [
+    "Drama",
+    "Mystery",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/ari-my-name-is-nobody-et00405030-1760079165.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/ari-my-name-is-nobody-et00405030-1760079165.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Telugu"
+  ],
+  "name": "Ari: My Name is Nobody",
+  "rating": "UA",
+  "releaseDate": "2025-10-10",
+  "slug": "ari-my-name-is-nobody",
+  "version": 1
+}

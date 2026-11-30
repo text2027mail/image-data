@@ -1,0 +1,33 @@
+{
+  "codes": {
+    "bms": "_t_halahal"
+  },
+  "duration": "-",
+  "genres": [
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/halahal-et00504898-1782458967.jpg",
+      "type": "fallback",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/halahal-et00504898-1782458967.jpg",
+      "type": "fallback",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Marathi"
+  ],
+  "name": "Halahal",
+  "rating": null,
+  "releaseDate": "2020-09-21",
+  "slug": "halahal",
+  "version": 1
+}

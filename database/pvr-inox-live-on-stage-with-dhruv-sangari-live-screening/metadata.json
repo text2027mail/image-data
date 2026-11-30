@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_pvrinoxliveonstagewithdhruvsangari",
+    "moviesdb": "ET00486206"
+  },
+  "duration": "1 hr 30 mins",
+  "genres": [
+    "Musical"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/pvr-inox-live-on-stage-with-dhruv-sangari-live-screening-et00486206-1770704348.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00486206-vnuwyrsvqf-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Urdu"
+  ],
+  "name": "PVR INOX Live On Stage With Dhruv Sangari (Live Screening)",
+  "rating": "13+",
+  "releaseDate": "2026-02-27",
+  "slug": "pvr-inox-live-on-stage-with-dhruv-sangari-live-screening",
+  "version": 1
+}

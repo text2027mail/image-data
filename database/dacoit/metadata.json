@@ -1,0 +1,38 @@
+{
+  "codes": {
+    "bms": "_t_dacoit",
+    "moviesdb": "ET00380715"
+  },
+  "duration": "2 hrs 32 mins",
+  "genres": [
+    "Action",
+    "Drama",
+    "Romantic",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/dacoit-et00380715-1766128487.jpg",
+      "type": "fallback",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00380715-tsljjxsvax-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi",
+    "Telugu"
+  ],
+  "name": "Dacoit",
+  "rating": "UA13",
+  "releaseDate": "2026-04-10",
+  "slug": "dacoit",
+  "version": 1
+}

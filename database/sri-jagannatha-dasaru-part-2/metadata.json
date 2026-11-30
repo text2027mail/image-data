@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_srijagannathadasarupart2",
+    "moviesdb": "ET00482951"
+  },
+  "duration": "2 hrs 24 mins",
+  "genres": [
+    "Devotional",
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/sri-jagannatha-dasaru-part-2-et00482951-1769089024.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00482951-bnsckkabjf-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Kannada"
+  ],
+  "name": "Sri Jagannatha Dasaru: Part 2",
+  "rating": "U",
+  "releaseDate": "2026-01-30",
+  "slug": "sri-jagannatha-dasaru-part-2",
+  "version": 1
+}

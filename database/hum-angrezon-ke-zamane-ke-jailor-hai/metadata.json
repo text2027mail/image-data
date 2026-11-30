@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_humangrezonkezamanekejailorhai",
+    "moviesdb": "ET00500796"
+  },
+  "duration": "2 hrs 6 mins",
+  "genres": [
+    "Crime",
+    "Mystery",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 261,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/hum-angrezon-ke-zamane-ke-jailor-hai-et00500796-1779805061.jpg",
+      "type": "original",
+      "width": 466
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 437,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00500796-jcxyxbzfvn-portrait.jpg",
+      "type": "original",
+      "width": 291
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "Hum Angrezon Ke Zamane Ke Jailor Hai",
+  "rating": "A",
+  "releaseDate": "2026-06-19",
+  "slug": "hum-angrezon-ke-zamane-ke-jailor-hai",
+  "version": 1
+}

@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_siharan",
+    "moviesdb": "ET00474574"
+  },
+  "duration": "2 hrs 29 mins",
+  "genres": [
+    "Horror",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 324,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/siharan-et00474574-1765008400.jpg",
+      "type": "original",
+      "width": 576
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00474574-pugrjczksq-portrait.jpg",
+      "type": "fallback",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "Siharan",
+  "rating": "UA16",
+  "releaseDate": "2025-12-12",
+  "slug": "siharan",
+  "version": 1
+}

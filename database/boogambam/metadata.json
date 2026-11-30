@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_boogambam"
+  },
+  "duration": "2 hrs 9 mins",
+  "genres": [
+    "Action",
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/boogambam-et00466770-1760699708.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/boogambam-et00466770-1760699708.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Tamil"
+  ],
+  "name": "Boogambam",
+  "rating": "UA16",
+  "releaseDate": "2025-10-17",
+  "slug": "boogambam",
+  "version": 1
+}

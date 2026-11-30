@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_minnale"
+  },
+  "duration": "2 hrs 51 mins",
+  "genres": [
+    "Comedy",
+    "Drama",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/minnale-et00308966-1770524512.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/minnale-et00308966-1770524512.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Tamil"
+  ],
+  "name": "Minnale",
+  "rating": "U",
+  "releaseDate": "2001-02-02",
+  "slug": "minnale",
+  "version": 1
+}

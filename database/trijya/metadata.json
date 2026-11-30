@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_trijya",
+    "moviesdb": "ET00483935"
+  },
+  "duration": "1 hr 40 mins",
+  "genres": [
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/trijya-et00483935-1769667230.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00483935-wmspwzrjfx-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Marathi"
+  ],
+  "name": "Trijya",
+  "rating": "U",
+  "releaseDate": "2026-02-06",
+  "slug": "trijya",
+  "version": 1
+}

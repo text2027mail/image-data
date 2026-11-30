@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_kireedam"
+  },
+  "duration": "2 hrs 4 mins",
+  "genres": [
+    "Action",
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/kireedam-et00301515-05-02-2021-01-59-08.jpg",
+      "type": "fallback",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/kireedam-et00301515-05-02-2021-01-59-08.jpg",
+      "type": "fallback",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Malayalam"
+  ],
+  "name": "Kireedam",
+  "rating": "A",
+  "releaseDate": "1989-07-07",
+  "slug": "kireedam",
+  "version": 1
+}

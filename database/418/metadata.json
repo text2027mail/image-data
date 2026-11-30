@@ -1,0 +1,41 @@
+{
+  "codes": {
+    "bms": "_t_418"
+  },
+  "duration": "2 hrs 28 mins",
+  "genres": [
+    "Drama",
+    "Horror",
+    "Psychological",
+    "Supernatural",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/418-et00522878-1792217721.jpg",
+      "type": "fallback",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/418-et00522878-1792217721.jpg",
+      "type": "fallback",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi",
+    "Kannada",
+    "Malayalam",
+    "Tamil",
+    "Telugu"
+  ],
+  "name": "418",
+  "rating": "A",
+  "releaseDate": "2026-10-23",
+  "slug": "418",
+  "version": 1
+}

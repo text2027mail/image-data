@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_straykidsthedominateexperience",
+    "moviesdb": "ET00481098"
+  },
+  "duration": "2 hrs 26 mins",
+  "genres": [
+    "Documentary",
+    "Musical"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/stray-kids-the-dominate-experience-et00481098-1768202751.jpg",
+      "type": "fallback",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00481098-fbgjuzfvfj-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Korean"
+  ],
+  "name": "Stray Kids: The dominATE Experience",
+  "rating": "U",
+  "releaseDate": "2026-02-06",
+  "slug": "stray-kids-the-dominate-experience",
+  "version": 1
+}

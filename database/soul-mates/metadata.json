@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_soulmates"
+  },
+  "duration": "2 hrs 19 mins",
+  "genres": [
+    "Action",
+    "Drama",
+    "Mystery",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/soul-mates-et00462762-1757929673.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/soul-mates-et00462762-1757929673.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Kannada"
+  ],
+  "name": "Soul Mates",
+  "rating": "UA16",
+  "releaseDate": "2025-09-19",
+  "slug": "soul-mates",
+  "version": 1
+}

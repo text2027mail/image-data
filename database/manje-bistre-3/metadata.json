@@ -1,0 +1,29 @@
+{
+  "codes": {
+    "moviesdb": "ET00126500"
+  },
+  "duration": null,
+  "genres": [],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": null,
+      "type": "fallback",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00126500-rbblhzqgey-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [],
+  "name": "Manje Bistre 3",
+  "rating": null,
+  "releaseDate": null,
+  "slug": "manje-bistre-3",
+  "version": 1
+}

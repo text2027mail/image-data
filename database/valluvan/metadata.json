@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_valluvan",
+    "moviesdb": "ET00470800"
+  },
+  "duration": "2 hrs 9 mins",
+  "genres": [
+    "Action",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/valluvan-et00470800-1763013919.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00470800-ngljexjkxr-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Tamil"
+  ],
+  "name": "Valluvan",
+  "rating": "UA16",
+  "releaseDate": "2026-06-12",
+  "slug": "valluvan",
+  "version": 1
+}

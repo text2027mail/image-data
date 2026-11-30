@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_emperorvssaratchandra"
+  },
+  "duration": "2 hrs 15 mins",
+  "genres": [
+    "Drama",
+    "Historical",
+    "Political"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/emperor-vs-sarat-chandra-et00503931-1781863902.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/emperor-vs-sarat-chandra-et00503931-1781863902.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Bengali"
+  ],
+  "name": "Emperor vs Sarat Chandra",
+  "rating": "UA13",
+  "releaseDate": "2026-10-15",
+  "slug": "emperor-vs-sarat-chandra",
+  "version": 1
+}

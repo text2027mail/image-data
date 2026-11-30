@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_daiva",
+    "moviesdb": "ET00483917"
+  },
+  "duration": "2 hrs 12 mins",
+  "genres": [
+    "Adventure",
+    "Drama",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/daiva-et00483917-1769665468.jpg",
+      "type": "fallback",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00483917-gmptwhzmzy-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Kannada"
+  ],
+  "name": "Daiva",
+  "rating": "UA16",
+  "releaseDate": "2026-02-12",
+  "slug": "daiva",
+  "version": 1
+}

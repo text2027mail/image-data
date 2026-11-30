@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_karimanimalikaneenalla"
+  },
+  "duration": "1 hr 57 mins",
+  "genres": [
+    "Action",
+    "Drama",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/karimani-malika-neenalla-et00505963-1783175586.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/karimani-malika-neenalla-et00505963-1783175586.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Kannada"
+  ],
+  "name": "Karimani Malika Neenalla",
+  "rating": "UA13",
+  "releaseDate": "2026-10-02",
+  "slug": "karimani-malika-neenalla",
+  "version": 1
+}

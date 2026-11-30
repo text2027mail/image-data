@@ -1,0 +1,33 @@
+{
+  "codes": {
+    "bms": "_t_raibaar"
+  },
+  "duration": "2 hrs 14 mins",
+  "genres": [
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/raibaar-et00462208-1757575751.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/raibaar-et00462208-1757575751.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Garhwali"
+  ],
+  "name": "Raibaar",
+  "rating": "UA 7",
+  "releaseDate": "2025-09-19",
+  "slug": "raibaar",
+  "version": 1
+}

@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_psychic",
+    "moviesdb": "ET00370691"
+  },
+  "duration": "1 hr 58 mins",
+  "genres": [
+    "Crime",
+    "Mystery",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 324,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/psychic-et00370691-1772712521.jpg",
+      "type": "original",
+      "width": 576
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00370691-vghzqqparu-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Kannada"
+  ],
+  "name": "Psychic",
+  "rating": "UA",
+  "releaseDate": "2026-04-03",
+  "slug": "psychic",
+  "version": 1
+}

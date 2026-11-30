@@ -1,0 +1,38 @@
+{
+  "codes": {
+    "bms": "_t_thevoiceofhindrajab",
+    "moviesdb": "ET00502360"
+  },
+  "duration": "1 hr 35 mins",
+  "genres": [
+    "Biography",
+    "Drama",
+    "War"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/the-voice-of-hind-rajab-et00502360-1781001537.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00502360-upzdkljfkv-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Arabic",
+    "English",
+    "Hebrew"
+  ],
+  "name": "The Voice of Hind Rajab",
+  "rating": "A",
+  "releaseDate": "2026-06-19",
+  "slug": "the-voice-of-hind-rajab",
+  "version": 1
+}

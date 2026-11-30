@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_pithapuramloalamodalaindi"
+  },
+  "duration": "1 hr 59 mins",
+  "genres": [
+    "Action",
+    "Drama",
+    "Family"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/pithapuramlo-ala-modalaindi-et00516763-1789105812.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/pithapuramlo-ala-modalaindi-et00516763-1789105812.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Telugu"
+  ],
+  "name": "Pithapuramlo Ala Modalaindi",
+  "rating": "UA13",
+  "releaseDate": "2026-09-18",
+  "slug": "pithapuramlo-ala-modalaindi",
+  "version": 1
+}

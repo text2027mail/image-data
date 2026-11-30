@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_adinaasamvellapokkam",
+    "moviesdb": "ET00475053"
+  },
+  "duration": "2 hrs 6 mins",
+  "genres": [
+    "Comedy",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/adinasham-vellapokkam-et00475053-1765282662.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00475053-txxfcldada-portrait.jpg",
+      "type": "fallback",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Malayalam"
+  ],
+  "name": "Adinaasam Vellapokkam",
+  "rating": "UA13",
+  "releaseDate": "2025-12-12",
+  "slug": "adinaasam-vellapokkam",
+  "version": 1
+}

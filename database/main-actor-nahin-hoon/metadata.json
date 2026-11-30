@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_mainactornahinhoon",
+    "moviesdb": "ET00494113"
+  },
+  "duration": "2 hrs 4 mins",
+  "genres": [
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/main-actor-nahin-hoon-et00494113-1775384706.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00494113-hnkvjtermq-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "Main Actor Nahin Hoon",
+  "rating": "A",
+  "releaseDate": "2026-05-08",
+  "slug": "main-actor-nahin-hoon",
+  "version": 1
+}

@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "ET00526417"
+  },
+  "duration": "2 hrs 14 mins",
+  "genres": [
+    "Drama",
+    "Family"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/nanna-kutty-et00526417-1795529221.jpg",
+      "type": "fallback",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/nanna-kutty-et00526417-1795529221.jpg",
+      "type": "fallback",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Telugu"
+  ],
+  "name": "Nanna Kutty",
+  "rating": "UA16",
+  "releaseDate": "2026-11-27",
+  "slug": "nanna-kutty",
+  "version": 1
+}

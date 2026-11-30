@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_misskhiladitheperfectplayer"
+  },
+  "duration": "1 hr 52 mins",
+  "genres": [
+    "Crime",
+    "Musical",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/miss-khiladi-the-perfect-player-et00047693-13-10-2016-12-32-53.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/miss-khiladi-the-perfect-player-et00047693-13-10-2016-12-32-53.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "Miss Khiladi-The Perfect Player",
+  "rating": "A",
+  "releaseDate": "2016-10-14",
+  "slug": "miss-khiladi-the-perfect-player",
+  "version": 1
+}

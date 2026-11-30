@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_hauntedechoesofthepast"
+  },
+  "duration": "2 hrs 18 mins",
+  "genres": [
+    "Horror",
+    "Romantic",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/haunted-3d-echoes-of-the-past-et00498962-1778502374.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/haunted-3d-echoes-of-the-past-et00498962-1778502374.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi",
+    "Telugu"
+  ],
+  "name": "Haunted Echoes of the Past",
+  "rating": "A",
+  "releaseDate": "2026-06-12",
+  "slug": "haunted-echoes-of-the-past",
+  "version": 1
+}

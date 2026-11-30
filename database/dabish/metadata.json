@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_dabish",
+    "moviesdb": "ET00496253"
+  },
+  "duration": "2 hrs 26 mins",
+  "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 324,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/dabish-et00496253-1776761952.jpg",
+      "type": "original",
+      "width": 576
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 540,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00496253-rpjpetzank-portrait.jpg",
+      "type": "original",
+      "width": 360
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "Dabish",
+  "rating": "UA16",
+  "releaseDate": "2026-04-24",
+  "slug": "dabish",
+  "version": 1
+}

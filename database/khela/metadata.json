@@ -1,0 +1,33 @@
+{
+  "codes": {
+    "bms": "_t_khela"
+  },
+  "duration": "2 hrs 6 mins",
+  "genres": [
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/khela-et00511334-1786085894.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/khela-et00511334-1786085894.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Kannada"
+  ],
+  "name": "Khela",
+  "rating": "A",
+  "releaseDate": "2026-10-30",
+  "slug": "khela",
+  "version": 1
+}

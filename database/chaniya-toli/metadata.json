@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_chaniyatoli"
+  },
+  "duration": "2 hrs 12 mins",
+  "genres": [
+    "Action",
+    "Comedy",
+    "Crime"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/chaniya-toli-et00451887-1757313632.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/chaniya-toli-et00451887-1757313632.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Gujarati"
+  ],
+  "name": "Chaniya Toli",
+  "rating": "UA13",
+  "releaseDate": "2025-10-21",
+  "slug": "chaniya-toli",
+  "version": 1
+}

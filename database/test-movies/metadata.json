@@ -1,0 +1,38 @@
+{
+  "codes": {
+    "bms": "_t_testmovies",
+    "moviesdb": "ET00129417"
+  },
+  "duration": "2 hrs ",
+  "genres": [
+    "Action",
+    "Adaptation",
+    "Adventure",
+    "Comedy",
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/test-movie-s-et00129417-1760435560.jpg",
+      "type": "fallback",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 540,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00129417-plkdqufjbd-portrait.jpg",
+      "type": "original",
+      "width": 360
+    }
+  },
+  "languages": [
+    "English"
+  ],
+  "name": "Test Movie's",
+  "rating": "UA13",
+  "releaseDate": "2026-03-31",
+  "slug": "test-movies",
+  "version": 1
+}

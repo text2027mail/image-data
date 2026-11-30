@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_thebadnun"
+  },
+  "duration": "1 hr 37 mins",
+  "genres": [
+    "Horror",
+    "Mystery",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/the-bad-nun-et00302253-09-12-2020-04-46-10.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/the-bad-nun-et00302253-09-12-2020-04-46-10.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "The Bad Nun",
+  "rating": "UA",
+  "releaseDate": "2021-01-15",
+  "slug": "the-bad-nun",
+  "version": 1
+}

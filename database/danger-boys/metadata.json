@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_dangerboys"
+  },
+  "duration": "2 hrs 20 mins",
+  "genres": [
+    "Suspense",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/danger-boys-et00526412-1795446453.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/danger-boys-et00526412-1795446453.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Telugu"
+  ],
+  "name": "Danger Boys",
+  "rating": "UA16",
+  "releaseDate": "2026-11-27",
+  "slug": "danger-boys",
+  "version": 1
+}

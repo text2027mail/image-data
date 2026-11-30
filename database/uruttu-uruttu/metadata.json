@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_uruttuuruttu"
+  },
+  "duration": "1 hr 51 mins",
+  "genres": [
+    "Comedy",
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 324,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/uruttu-uruttu-et00460007-1756372617.jpg",
+      "type": "original",
+      "width": 576
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/uruttu-uruttu-et00460007-1756372617.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Tamil"
+  ],
+  "name": "Uruttu Uruttu",
+  "rating": "UA13",
+  "releaseDate": "2025-09-12",
+  "slug": "uruttu-uruttu",
+  "version": 1
+}

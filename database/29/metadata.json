@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_29",
+    "moviesdb": "ET00497932"
+  },
+  "duration": "2 hrs 29 mins",
+  "genres": [
+    "Drama",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/29-et00497932-1777883416.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00497932-llmllvnxqq-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Tamil"
+  ],
+  "name": "29",
+  "rating": "UA13",
+  "releaseDate": "2026-05-08",
+  "slug": "29",
+  "version": 1
+}

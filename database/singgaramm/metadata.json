@@ -1,0 +1,33 @@
+{
+  "codes": {
+    "bms": "_t_singgaramm"
+  },
+  "duration": "2 hrs 4 mins",
+  "genres": [
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/singgaramm-et00520879-1791260026.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/singgaramm-et00520879-1791260026.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Tamil"
+  ],
+  "name": "Singgaramm",
+  "rating": "U",
+  "releaseDate": "2026-10-30",
+  "slug": "singgaramm",
+  "version": 1
+}

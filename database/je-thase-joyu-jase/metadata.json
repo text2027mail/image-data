@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_jethasejoyujase"
+  },
+  "duration": "2 hrs 30 mins",
+  "genres": [
+    "Comedy",
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/je-thase-joyu-jase-et00332200-1656052577.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/je-thase-joyu-jase-et00332200-1656052577.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Gujarati"
+  ],
+  "name": "Je Thase Joyu Jase",
+  "rating": "UA",
+  "releaseDate": "2022-07-01",
+  "slug": "je-thase-joyu-jase",
+  "version": 1
+}

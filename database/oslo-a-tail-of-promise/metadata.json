@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_osloatailofpromise",
+    "moviesdb": "ET00489009"
+  },
+  "duration": "1 hr 26 mins",
+  "genres": [
+    "Documentary"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/oslo-a-tail-of-promise-et00489009-1771998407.jpg",
+      "type": "fallback",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00489009-zjvuwrzhbh-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "English"
+  ],
+  "name": "Oslo: A Tail of Promise",
+  "rating": "U",
+  "releaseDate": "2026-02-27",
+  "slug": "oslo-a-tail-of-promise",
+  "version": 1
+}

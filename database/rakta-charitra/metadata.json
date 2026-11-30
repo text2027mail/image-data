@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_raktacharitra"
+  },
+  "duration": "2 hrs 13 mins",
+  "genres": [
+    "Action",
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 291,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/rakhta-charitra-et00005124-1782712866.jpg",
+      "type": "original",
+      "width": 518
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/rakhta-charitra-et00005124-1782712866.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Telugu"
+  ],
+  "name": "Rakta Charitra",
+  "rating": "A",
+  "releaseDate": "2010-10-22",
+  "slug": "rakta-charitra",
+  "version": 1
+}

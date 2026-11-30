@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_aadu3",
+    "moviesdb": "ET00489871"
+  },
+  "duration": "2 hrs 50 mins",
+  "genres": [
+    "Comedy",
+    "Fantasy"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/aadu-3-et00489871-1772466341.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00489871-dkqapnzefa-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Malayalam"
+  ],
+  "name": "Aadu 3",
+  "rating": "U",
+  "releaseDate": "2026-03-19",
+  "slug": "aadu-3",
+  "version": 1
+}

@@ -1,0 +1,33 @@
+{
+  "codes": {
+    "bms": "_t_ramabdullahantony"
+  },
+  "duration": "2 hrs 2 mins",
+  "genres": [
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/ram-abdullah-antony-et00468448-1761893668.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/ram-abdullah-antony-et00468448-1761893668.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Tamil"
+  ],
+  "name": "Ram Abdullah Antony",
+  "rating": "UA16",
+  "releaseDate": "2025-10-31",
+  "slug": "ram-abdullah-antony",
+  "version": 1
+}

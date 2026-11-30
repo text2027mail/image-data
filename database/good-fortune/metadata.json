@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_goodfortune"
+  },
+  "duration": "1 hr 38 mins",
+  "genres": [
+    "Comedy",
+    "Drama",
+    "Fantasy"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/good-fortune-et00464075-1758627070.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/good-fortune-et00464075-1758627070.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "English"
+  ],
+  "name": "Good Fortune",
+  "rating": "A",
+  "releaseDate": "2025-10-17",
+  "slug": "good-fortune",
+  "version": 1
+}

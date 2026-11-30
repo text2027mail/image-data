@@ -1,0 +1,33 @@
+{
+  "codes": {
+    "bms": "_t_fifaworldcup2026semifinalenglandvsargentina"
+  },
+  "duration": "2 hrs ",
+  "genres": [
+    "Sports"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/fifa-world-cup-2026-semi-final--england-vs-argentina-et00507241-1783852214.jpg",
+      "type": "fallback",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/fifa-world-cup-2026-semi-final--england-vs-argentina-et00507241-1783852214.jpg",
+      "type": "fallback",
+      "width": 400
+    }
+  },
+  "languages": [
+    "English"
+  ],
+  "name": "FIFA World Cup 2026 Semi Final - England Vs Argentina",
+  "rating": "U",
+  "releaseDate": "2026-07-16",
+  "slug": "fifa-world-cup-2026-semi-final-england-vs-argentina",
+  "version": 1
+}

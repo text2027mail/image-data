@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_baazi"
+  },
+  "duration": "2 hrs 24 mins",
+  "genres": [
+    "Action",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/baazi-2021-et00314794-23-09-2021-05-21-28.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/baazi-2021-et00314794-23-09-2021-05-21-28.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Bengali"
+  ],
+  "name": "Baazi (2021)",
+  "rating": "U",
+  "releaseDate": "2021-10-10",
+  "slug": "baazi-2021",
+  "version": 1
+}

@@ -1,0 +1,33 @@
+{
+  "codes": {
+    "bms": "_t_khemrolodan"
+  },
+  "duration": "1 hr 59 mins",
+  "genres": [
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/khemro-lodan-et00513670-1787332540.jpg",
+      "type": "fallback",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/khemro-lodan-et00513670-1787332540.jpg",
+      "type": "fallback",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Gujarati"
+  ],
+  "name": "Khemro Lodan",
+  "rating": "UA13",
+  "releaseDate": "2026-08-21",
+  "slug": "khemro-lodan",
+  "version": 1
+}

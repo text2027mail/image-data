@@ -1,0 +1,29 @@
+{
+  "codes": {
+    "moviesdb": "ET00458982"
+  },
+  "duration": null,
+  "genres": [],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": null,
+      "type": "fallback",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00458982-mqwrqfxhly-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [],
+  "name": "Chiranjeevi Hanuman: The Eternal",
+  "rating": null,
+  "releaseDate": "2027-02-05",
+  "slug": "chiranjeevi-hanuman-the-eternal",
+  "version": 1
+}

@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_kadhipatta"
+  },
+  "duration": "2 hrs 9 mins",
+  "genres": [
+    "Drama",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/kadhipatta-et00459409-1756102532.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/kadhipatta-et00459409-1756102532.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Marathi"
+  ],
+  "name": "Kadhipatta",
+  "rating": "UA13",
+  "releaseDate": "2025-11-07",
+  "slug": "kadhipatta",
+  "version": 1
+}

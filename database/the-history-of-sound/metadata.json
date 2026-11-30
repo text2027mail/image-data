@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_thehistoryofsound",
+    "moviesdb": "ET00470114"
+  },
+  "duration": "2 hrs 10 mins",
+  "genres": [
+    "Drama",
+    "Period",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/the-history-of-sound-et00470114-1762755695.jpg",
+      "type": "fallback",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00470114-bevumsgggd-portrait.jpg",
+      "type": "fallback",
+      "width": 400
+    }
+  },
+  "languages": [
+    "English"
+  ],
+  "name": "The History of Sound",
+  "rating": "A",
+  "releaseDate": "2026-01-23",
+  "slug": "the-history-of-sound",
+  "version": 1
+}

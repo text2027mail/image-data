@@ -1,0 +1,29 @@
+{
+  "codes": {
+    "moviesdb": "ET00526464"
+  },
+  "duration": null,
+  "genres": [],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": null,
+      "type": "fallback",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 540,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526464-wavxvgqmac-portrait.jpg",
+      "type": "original",
+      "width": 360
+    }
+  },
+  "languages": [],
+  "name": "Love Bite",
+  "rating": null,
+  "releaseDate": "2026-12-18",
+  "slug": "love-bite",
+  "version": 1
+}

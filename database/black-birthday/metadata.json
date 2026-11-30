@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_blackbirthday",
+    "moviesdb": "ET00486276"
+  },
+  "duration": "2 hrs 15 mins",
+  "genres": [
+    "Drama",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/black-birthday-et00486276-1770724066.jpg",
+      "type": "fallback",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00486276-rfbkwebbed-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Gujarati"
+  ],
+  "name": "Black Birthday",
+  "rating": "UA16",
+  "releaseDate": "2026-02-13",
+  "slug": "black-birthday",
+  "version": 1
+}

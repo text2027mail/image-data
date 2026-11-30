@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_heerexpress"
+  },
+  "duration": "2 hrs 22 mins",
+  "genres": [
+    "Comedy",
+    "Drama",
+    "Family"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/heer-express-et00449472-1757658786.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/heer-express-et00449472-1757658786.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "Heer Express",
+  "rating": "UA13",
+  "releaseDate": "2025-09-12",
+  "slug": "heer-express",
+  "version": 1
+}

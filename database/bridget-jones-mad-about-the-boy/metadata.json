@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_bridgetjonesmadabouttheboy"
+  },
+  "duration": "2 hrs 5 mins",
+  "genres": [
+    "Comedy",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/bridget-jones-mad-about-the-boy-et00422388-1741149760.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/bridget-jones-mad-about-the-boy-et00422388-1741149760.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "English"
+  ],
+  "name": "Bridget Jones: Mad About the Boy",
+  "rating": "A",
+  "releaseDate": "2025-02-14",
+  "slug": "bridget-jones-mad-about-the-boy",
+  "version": 1
+}

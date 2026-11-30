@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_thirakkinidayilalpaneram",
+    "moviesdb": "ET00500227"
+  },
+  "duration": "2 hrs 19 mins",
+  "genres": [
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/thirakkinidayil-alpaneram-et00500227-1779348477.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 540,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00500227-gymathnmdz-portrait.jpg",
+      "type": "original",
+      "width": 360
+    }
+  },
+  "languages": [
+    "Malayalam"
+  ],
+  "name": "Thirakkinidayil Alpaneram",
+  "rating": "U",
+  "releaseDate": "2026-05-22",
+  "slug": "thirakkinidayil-alpaneram",
+  "version": 1
+}

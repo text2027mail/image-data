@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_meripyaaribindu"
+  },
+  "duration": "1 hr 59 mins",
+  "genres": [
+    "Drama",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/meri-pyaari-bindu-et00041244-17-04-2017-17-55-46.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/meri-pyaari-bindu-et00041244-17-04-2017-17-55-46.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "Meri Pyaari Bindu",
+  "rating": "UA",
+  "releaseDate": "2017-05-12",
+  "slug": "meri-pyaari-bindu",
+  "version": 1
+}

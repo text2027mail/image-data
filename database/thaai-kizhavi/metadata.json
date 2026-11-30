@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_thaaikizhavi",
+    "moviesdb": "ET00488859"
+  },
+  "duration": "2 hrs 24 mins",
+  "genres": [
+    "Comedy",
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 324,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/thaai-kizhavi-et00488859-1771931113.jpg",
+      "type": "original",
+      "width": 576
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 540,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00488859-ntjspjuxtu-portrait.jpg",
+      "type": "original",
+      "width": 360
+    }
+  },
+  "languages": [
+    "Tamil"
+  ],
+  "name": "Thaai Kizhavi",
+  "rating": "U",
+  "releaseDate": "2026-02-27",
+  "slug": "thaai-kizhavi",
+  "version": 1
+}

@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_darr"
+  },
+  "duration": "2 hrs 58 mins",
+  "genres": [
+    "Romantic",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/darr-et00002999-12-11-2020-05-41-29.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/darr-et00002999-12-11-2020-05-41-29.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "Darr",
+  "rating": "UA",
+  "releaseDate": "1993-12-24",
+  "slug": "darr",
+  "version": 1
+}

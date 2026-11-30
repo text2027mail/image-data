@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_nallapadam"
+  },
+  "duration": "1 hr 50 mins",
+  "genres": [
+    "Comedy",
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/nallapadam-et00516483-1788952049.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/nallapadam-et00516483-1788952049.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Tamil"
+  ],
+  "name": "Nallapadam",
+  "rating": "UA16",
+  "releaseDate": "2026-09-18",
+  "slug": "nallapadam",
+  "version": 1
+}

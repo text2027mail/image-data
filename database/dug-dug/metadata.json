@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_dugdug",
+    "moviesdb": "ET00397577"
+  },
+  "duration": "1 hr 45 mins",
+  "genres": [
+    "Comedy",
+    "Musical",
+    "Mystery"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/dug-dug-et00397577-1777554148.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 540,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00397577-dpgkkjfcgq-portrait.jpg",
+      "type": "original",
+      "width": 360
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "Dug Dug",
+  "rating": "A",
+  "releaseDate": "2026-05-08",
+  "slug": "dug-dug",
+  "version": 1
+}

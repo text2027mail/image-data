@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_dharmam",
+    "moviesdb": "ET00471296"
+  },
+  "duration": "1 hr 46 mins",
+  "genres": [
+    "Crime",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/dharmam-et00471296-1763377806.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00471296-fncbxdpazd-portrait.jpg",
+      "type": "fallback",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Kannada"
+  ],
+  "name": "Dharmam",
+  "rating": "UA16",
+  "releaseDate": "2025-12-05",
+  "slug": "dharmam",
+  "version": 1
+}

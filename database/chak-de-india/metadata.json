@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_chakdeindia"
+  },
+  "duration": "2 hrs 32 mins",
+  "genres": [
+    "Drama",
+    "Sports"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/chak-de!-india-et00080013-12-11-2020-07-47-21.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/chak-de!-india-et00080013-12-11-2020-07-47-21.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "Chak De! India",
+  "rating": "U",
+  "releaseDate": "2007-08-10",
+  "slug": "chak-de-india",
+  "version": 1
+}

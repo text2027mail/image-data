@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_sidhugadilovestory"
+  },
+  "duration": "2 hrs 16 mins",
+  "genres": [
+    "Drama",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/sidhu-gadi-love-story-et00526449-1795627903.jpg",
+      "type": "fallback",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/sidhu-gadi-love-story-et00526449-1795627903.jpg",
+      "type": "fallback",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Telugu"
+  ],
+  "name": "Sidhu Gadi Love Story",
+  "rating": "UA13",
+  "releaseDate": "2026-11-27",
+  "slug": "sidhu-gadi-love-story",
+  "version": 1
+}

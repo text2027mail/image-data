@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_hanuman"
+  },
+  "duration": "2 hrs 38 mins",
+  "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/hanu-man-et00504181-1782049667.jpg",
+      "type": "fallback",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/hanu-man-et00504181-1782049667.jpg",
+      "type": "fallback",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Telugu"
+  ],
+  "name": "Hanu-Man",
+  "rating": "UA",
+  "releaseDate": "2024-01-12",
+  "slug": "hanu-man",
+  "version": 1
+}

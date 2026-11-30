@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_athadu"
+  },
+  "duration": "2 hrs 52 mins",
+  "genres": [
+    "Action",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/athadu-et00065507-1754389093.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/athadu-et00065507-1754389093.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Telugu"
+  ],
+  "name": "Athadu",
+  "rating": "U",
+  "releaseDate": "2005-08-10",
+  "slug": "athadu",
+  "version": 1
+}

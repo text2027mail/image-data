@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_madham",
+    "moviesdb": "ET00435265"
+  },
+  "duration": "2 hrs 8 mins",
+  "genres": [
+    "Drama",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/madham-et00435265-1740379126.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00435265-jcgvwhlbsr-portrait.jpg",
+      "type": "fallback",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Telugu"
+  ],
+  "name": "Madham",
+  "rating": "A",
+  "releaseDate": "2026-01-01",
+  "slug": "madham",
+  "version": 1
+}

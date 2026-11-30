@@ -1,0 +1,33 @@
+{
+  "codes": {
+    "bms": "_t_humansintheloop"
+  },
+  "duration": "1 hr 14 mins",
+  "genres": [
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/humans-in-the-loop-et00460042-1756380477.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/humans-in-the-loop-et00460042-1756380477.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "Humans in the Loop",
+  "rating": "U",
+  "releaseDate": "2025-09-05",
+  "slug": "humans-in-the-loop",
+  "version": 1
+}

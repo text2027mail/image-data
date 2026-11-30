@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_okaroju",
+    "moviesdb": "ET00496972"
+  },
+  "duration": "2 hrs 5 mins",
+  "genres": [
+    "Drama",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/oka-roju-et00496972-1777281488.jpg",
+      "type": "fallback",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00496972-sluerwmjsx-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Telugu"
+  ],
+  "name": "Oka Roju",
+  "rating": "UA13",
+  "releaseDate": "2026-05-01",
+  "slug": "oka-roju",
+  "version": 1
+}

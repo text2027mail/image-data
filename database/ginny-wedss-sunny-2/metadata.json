@@ -1,0 +1,37 @@
+{
+  "codes": {
+    "bms": "_t_ginnywedsssunny2",
+    "moviesdb": "ET00486983"
+  },
+  "duration": "2 hrs 14 mins",
+  "genres": [
+    "Comedy",
+    "Drama",
+    "Family",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/ginny-wedss-sunny-2-et00486983-1770962752.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00486983-jphvwztvzu-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "Ginny Wedss Sunny 2",
+  "rating": "UA16",
+  "releaseDate": "2026-04-24",
+  "slug": "ginny-wedss-sunny-2",
+  "version": 1
+}

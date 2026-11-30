@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_chottamumbai"
+  },
+  "duration": "2 hrs 20 mins",
+  "genres": [
+    "Comedy",
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/chotta-mumbai-et00000364-1748843452.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/chotta-mumbai-et00000364-1748843452.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Malayalam"
+  ],
+  "name": "Chotta Mumbai",
+  "rating": "U",
+  "releaseDate": "2007-10-19",
+  "slug": "chotta-mumbai",
+  "version": 1
+}

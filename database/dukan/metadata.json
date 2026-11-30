@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_dukan",
+    "moviesdb": "ET00490978"
+  },
+  "duration": "1 hr 34 mins",
+  "genres": [
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 291,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/dukan-et00490978-1773211725.jpg",
+      "type": "original",
+      "width": 518
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 486,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00490978-xnfbzbxbjp-portrait.jpg",
+      "type": "original",
+      "width": 324
+    }
+  },
+  "languages": [
+    "Marathi"
+  ],
+  "name": "Dukan",
+  "rating": "A",
+  "releaseDate": "2026-03-13",
+  "slug": "dukan",
+  "version": 1
+}

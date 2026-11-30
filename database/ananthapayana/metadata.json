@@ -1,0 +1,32 @@
+{
+  "codes": {
+    "bms": "_t_ananthapayana"
+  },
+  "duration": "1 hr 40 mins",
+  "genres": [
+    "Action",
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/ananthapayana-et00526197-1794465125.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/ananthapayana-et00526197-1794465125.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [],
+  "name": "Ananthapayana",
+  "rating": "UA",
+  "releaseDate": "2026-11-27",
+  "slug": "ananthapayana",
+  "version": 1
+}

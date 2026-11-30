@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_madhurakanakku",
+    "moviesdb": "ET00471613"
+  },
+  "duration": "1 hr 50 mins",
+  "genres": [
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/madhura-kanakku-et00471613-1763539436.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00471613-lfygpfnyrd-portrait.jpg",
+      "type": "fallback",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Malayalam"
+  ],
+  "name": "Madhura Kanakku",
+  "rating": "U",
+  "releaseDate": "2025-12-04",
+  "slug": "madhura-kanakku",
+  "version": 1
+}

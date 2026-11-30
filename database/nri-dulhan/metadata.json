@@ -1,0 +1,37 @@
+{
+  "codes": {
+    "bms": "_t_nridulhan",
+    "moviesdb": "ET00499907"
+  },
+  "duration": "2 hrs 8 mins",
+  "genres": [
+    "Comedy",
+    "Drama",
+    "Family",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/nri-dulhan-et00499907-1779172229.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 540,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00499907-xyqzvfbsyw-portrait.jpg",
+      "type": "original",
+      "width": 360
+    }
+  },
+  "languages": [
+    "Gujarati"
+  ],
+  "name": "NRI Dulhan",
+  "rating": "UA 7",
+  "releaseDate": "2026-06-05",
+  "slug": "nri-dulhan",
+  "version": 1
+}

@@ -1,0 +1,33 @@
+{
+  "codes": {
+    "bms": "_t_pritjanmojanmibhulachenahi"
+  },
+  "duration": "3 hrs 4 mins",
+  "genres": [
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 324,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/prit-janmo-janmi-bhulache-nahi-et00003514-1765966521.jpg",
+      "type": "original",
+      "width": 576
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/prit-janmo-janmi-bhulache-nahi-et00003514-1765966521.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Gujarati"
+  ],
+  "name": "Prit Janmo Janmi Bhulache Nahi",
+  "rating": "U",
+  "releaseDate": "2009-07-31",
+  "slug": "prit-janmo-janmi-bhulache-nahi",
+  "version": 1
+}

@@ -1,0 +1,38 @@
+{
+  "codes": {
+    "bms": "ET00496180",
+    "moviesdb": "ET00496180"
+  },
+  "duration": "2 hrs 40 mins",
+  "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Sci-Fi",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/the-hunger-games-sunrise-on-the-reaping-et00496180-1776841981.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00496180-mwudzpnmuk-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "English"
+  ],
+  "name": "The Hunger Games: Sunrise on the Reaping",
+  "rating": "UA16",
+  "releaseDate": "2026-11-20",
+  "slug": "the-hunger-games-sunrise-on-the-reaping",
+  "version": 1
+}

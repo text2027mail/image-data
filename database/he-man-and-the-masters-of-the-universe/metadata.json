@@ -1,0 +1,41 @@
+{
+  "codes": {
+    "bms": "_t_hemanandthemastersoftheuniverse",
+    "moviesdb": "ET00471646"
+  },
+  "duration": "2 hrs 20 mins",
+  "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Sci-Fi"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/masters-of-the-universe-et00483171-1769163381.jpg",
+      "type": "fallback",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00471646-sqngnxeuqz-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "English",
+    "Hindi",
+    "Malayalam",
+    "Tamil",
+    "Telugu"
+  ],
+  "name": "He-Man and The Masters of The Universe",
+  "rating": "UA16",
+  "releaseDate": "2026-06-05",
+  "slug": "he-man-and-the-masters-of-the-universe",
+  "version": 1
+}

@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_maayabimbum",
+    "moviesdb": "ET00476269"
+  },
+  "duration": "2 hrs 25 mins",
+  "genres": [
+    "Drama",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/mayabimbum-et00476269-1765784650.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00476269-qmcbleflrx-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Tamil"
+  ],
+  "name": "Maayabimbum",
+  "rating": "UA",
+  "releaseDate": "2026-01-22",
+  "slug": "maayabimbum",
+  "version": 1
+}

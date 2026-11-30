@@ -1,0 +1,33 @@
+{
+  "codes": {
+    "bms": "_t_matrudevobhava"
+  },
+  "duration": "-",
+  "genres": [
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 324,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/matru-devo-bhava-et00467086-1760680548.jpg",
+      "type": "original",
+      "width": 576
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/matru-devo-bhava-et00467086-1760680548.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Bhojpuri"
+  ],
+  "name": "Matru Devo Bhava",
+  "rating": null,
+  "releaseDate": "2025-10-17",
+  "slug": "matru-devo-bhava",
+  "version": 1
+}

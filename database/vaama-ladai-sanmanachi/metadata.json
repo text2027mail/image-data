@@ -1,0 +1,33 @@
+{
+  "codes": {
+    "bms": "_t_vaamaladaisanmanachi"
+  },
+  "duration": "2 hrs 24 mins",
+  "genres": [
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/vaama-ladai-sanmanachi-et00444411-1746426711.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/vaama-ladai-sanmanachi-et00444411-1746426711.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Marathi"
+  ],
+  "name": "Vaama: Ladai Sanmanachi",
+  "rating": "UA16",
+  "releaseDate": "2025-05-23",
+  "slug": "vaama-ladai-sanmanachi",
+  "version": 1
+}

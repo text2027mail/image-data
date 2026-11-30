@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_btsworldtourariranginbusanliveviewing",
+    "moviesdb": "ET00500792"
+  },
+  "duration": "3 hrs 15 mins",
+  "genres": [
+    "Musical"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/bts-world-tour-arirang-in-busan-live-viewing-et00500792-1779861277.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00500792-pfejfxhzca-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Korean"
+  ],
+  "name": "BTS World Tour 'Arirang' in Busan: Live Viewing",
+  "rating": "UA13",
+  "releaseDate": "2026-06-13",
+  "slug": "bts-world-tour-arirang-in-busan-live-viewing",
+  "version": 1
+}

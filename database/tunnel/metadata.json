@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_tunnel"
+  },
+  "duration": "2 hrs 8 mins",
+  "genres": [
+    "Action",
+    "Suspense",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/tunnel-et00461564-1757313193.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/tunnel-et00461564-1757313193.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Telugu"
+  ],
+  "name": "Tunnel",
+  "rating": "UA16",
+  "releaseDate": "2025-09-19",
+  "slug": "tunnel",
+  "version": 1
+}

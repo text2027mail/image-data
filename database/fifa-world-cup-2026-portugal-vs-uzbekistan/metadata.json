@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_fifaworldcup2026portugalvsuzbekistan",
+    "moviesdb": "ET00504059"
+  },
+  "duration": "2 hrs ",
+  "genres": [
+    "Sports"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/fifa-world-cup-2026--portugal-vs-uzbekistan-et00504059-1781935803.jpg",
+      "type": "fallback",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00504059-tqbwpeblqs-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "English"
+  ],
+  "name": "FIFA World Cup 2026 - Portugal Vs Uzbekistan",
+  "rating": "U",
+  "releaseDate": "2026-06-23",
+  "slug": "fifa-world-cup-2026-portugal-vs-uzbekistan",
+  "version": 1
+}

@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_bhulakkad",
+    "moviesdb": "ET00498326"
+  },
+  "duration": "2 hrs 28 mins",
+  "genres": [
+    "Comedy",
+    "Drama",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/bhulakkad-et00498326-1778064236.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00498326-bqlzycwgdd-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Bhojpuri"
+  ],
+  "name": "Bhulakkad",
+  "rating": "U",
+  "releaseDate": "2026-05-08",
+  "slug": "bhulakkad",
+  "version": 1
+}

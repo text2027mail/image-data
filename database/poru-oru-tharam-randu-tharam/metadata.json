@@ -1,0 +1,33 @@
+{
+  "codes": {
+    "bms": "_t_poruorutharamrandutharam"
+  },
+  "duration": "2 hrs 19 mins",
+  "genres": [
+    "Comedy"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/poru-oru-tharam-randu-tharam-et00521062-1791350874.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/poru-oru-tharam-randu-tharam-et00521062-1791350874.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Malayalam"
+  ],
+  "name": "Poru: Oru Tharam, Randu Tharam",
+  "rating": "UA16",
+  "releaseDate": "2026-10-09",
+  "slug": "poru-oru-tharam-randu-tharam",
+  "version": 1
+}

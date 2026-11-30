@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_kambakkhtishq"
+  },
+  "duration": "2 hrs 24 mins",
+  "genres": [
+    "Action",
+    "Comedy",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/ET00001779.jpg",
+      "type": "fallback",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/ET00001779.jpg",
+      "type": "fallback",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "Kambakkht Ishq",
+  "rating": "UA",
+  "releaseDate": "2009-07-03",
+  "slug": "kambakkht-ishq",
+  "version": 1
+}

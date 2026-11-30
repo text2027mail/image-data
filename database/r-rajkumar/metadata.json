@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_rrajkumar"
+  },
+  "duration": "2 hrs 27 mins",
+  "genres": [
+    "Action",
+    "Comedy"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 324,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/r-rajkumar-et00013421-18-11-2020-08-00-31.jpg",
+      "type": "original",
+      "width": 576
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/r-rajkumar-et00013421-18-11-2020-08-00-31.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "R... Rajkumar",
+  "rating": "UA",
+  "releaseDate": "2013-12-06",
+  "slug": "r-rajkumar",
+  "version": 1
+}

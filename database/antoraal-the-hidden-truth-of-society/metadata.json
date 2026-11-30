@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_antoraalthehiddentruthofsociety",
+    "moviesdb": "ET00500173"
+  },
+  "duration": "1 hr 36 mins",
+  "genres": [
+    "Crime",
+    "Mystery",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 291,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/antoraal-et00500173-1779359187.jpg",
+      "type": "original",
+      "width": 518
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 540,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00500173-cczjwmwgbb-portrait.jpg",
+      "type": "original",
+      "width": 360
+    }
+  },
+  "languages": [
+    "Assamese"
+  ],
+  "name": "Antoraal - The Hidden Truth of Society",
+  "rating": "UA16",
+  "releaseDate": "2026-05-22",
+  "slug": "antoraal-the-hidden-truth-of-society",
+  "version": 1
+}

@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_maanbumiguparai",
+    "moviesdb": "ET00446057"
+  },
+  "duration": "1 hr 59 mins",
+  "genres": [
+    "Drama",
+    "Musical"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/maanbumigu-parai-et00446057-1747376318.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00446057-rhdhaplwnw-portrait.jpg",
+      "type": "fallback",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Tamil"
+  ],
+  "name": "Maanbumigu Parai",
+  "rating": "UA16",
+  "releaseDate": "2025-12-12",
+  "slug": "maanbumigu-parai",
+  "version": 1
+}

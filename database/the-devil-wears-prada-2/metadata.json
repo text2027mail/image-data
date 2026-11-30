@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_thedevilwearsprada2",
+    "moviesdb": "ET00482763"
+  },
+  "duration": "2 hrs ",
+  "genres": [
+    "Comedy",
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/the-devil-wears-prada-2-et00482763-1768992048.jpg",
+      "type": "fallback",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00482763-pfjbvjfqgf-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "English"
+  ],
+  "name": "The Devil Wears Prada 2",
+  "rating": "A",
+  "releaseDate": "2026-05-01",
+  "slug": "the-devil-wears-prada-2",
+  "version": 1
+}

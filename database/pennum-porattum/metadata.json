@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_pennumporattum",
+    "moviesdb": "ET00485117"
+  },
+  "duration": "2 hrs ",
+  "genres": [
+    "Comedy",
+    "Fantasy",
+    "Social"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/pennum-porattum-et00485117-1770204978.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 486,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00485117-wcqacyzmfu-portrait.jpg",
+      "type": "original",
+      "width": 324
+    }
+  },
+  "languages": [
+    "Malayalam"
+  ],
+  "name": "Pennum Porattum",
+  "rating": "U",
+  "releaseDate": "2026-02-13",
+  "slug": "pennum-porattum",
+  "version": 1
+}

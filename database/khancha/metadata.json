@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_khancha",
+    "moviesdb": "ET00483130"
+  },
+  "duration": "1 hr 56 mins",
+  "genres": [
+    "Comedy",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/khancha-et00483130-1769162264.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 540,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00483130-cgkllfuxlf-portrait.jpg",
+      "type": "original",
+      "width": 360
+    }
+  },
+  "languages": [
+    "Bengali"
+  ],
+  "name": "Khancha",
+  "rating": "A",
+  "releaseDate": "2026-02-06",
+  "slug": "khancha",
+  "version": 1
+}

@@ -1,0 +1,33 @@
+{
+  "codes": {
+    "bms": "_t_ninaithaleinikkum"
+  },
+  "duration": "2 hrs 31 mins",
+  "genres": [
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/ninaithaley-inikkum-et00302283-10-12-2020-05-43-24.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/ninaithaley-inikkum-et00302283-10-12-2020-05-43-24.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Tamil"
+  ],
+  "name": "Ninaithale Inikkum",
+  "rating": "U",
+  "releaseDate": "1979-04-14",
+  "slug": "ninaithale-inikkum",
+  "version": 1
+}

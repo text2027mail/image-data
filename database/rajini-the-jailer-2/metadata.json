@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "ET00429213",
+    "moviesdb": "ET00429211"
+  },
+  "duration": "2 hrs 45 mins",
+  "genres": [
+    "Action",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/rajini-the-jailer-2-et00429213-1736921279.jpg",
+      "type": "fallback",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00429211-lzhlsnrffs-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "Rajini: The Jailer 2",
+  "rating": "UA16",
+  "releaseDate": "2026-10-15",
+  "slug": "rajini-the-jailer-2",
+  "version": 1
+}

@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_snowwhite"
+  },
+  "duration": "1 hr 48 mins",
+  "genres": [
+    "Adventure",
+    "Drama",
+    "Family",
+    "Musical"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 324,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/disneys-snow-white-et00408154-1723536682.jpg",
+      "type": "original",
+      "width": 576
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/disneys-snow-white-et00408154-1723536682.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "English"
+  ],
+  "name": "Snow White",
+  "rating": "U",
+  "releaseDate": "2025-03-21",
+  "slug": "snow-white",
+  "version": 1
+}

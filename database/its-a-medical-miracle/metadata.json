@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_itsamedicalmiracle"
+  },
+  "duration": "2 hrs 19 mins",
+  "genres": [
+    "Drama",
+    "Supernatural",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/it-s-a-medical-miracle-et00515245-1788349351.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/it-s-a-medical-miracle-et00515245-1788349351.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Malayalam"
+  ],
+  "name": "It's a Medical Miracle",
+  "rating": "UA16",
+  "releaseDate": "2026-09-18",
+  "slug": "its-a-medical-miracle",
+  "version": 1
+}

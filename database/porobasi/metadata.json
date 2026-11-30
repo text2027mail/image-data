@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_porobasi",
+    "moviesdb": "ET00483801"
+  },
+  "duration": "1 hr 44 mins",
+  "genres": [
+    "Drama",
+    "Period"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/porobasi-et00483801-1769594396.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00483801-arsyqthgah-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Bengali"
+  ],
+  "name": "Porobasi",
+  "rating": "UA16",
+  "releaseDate": "2026-02-20",
+  "slug": "porobasi",
+  "version": 1
+}

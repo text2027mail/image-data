@@ -1,0 +1,33 @@
+{
+  "codes": {
+    "bms": "_t_gladiatorsspecialtrailerpremiere"
+  },
+  "duration": " 10 mins",
+  "genres": [
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/gladiators-special-trailer-premiere-et00515758-1788534020.jpg",
+      "type": "fallback",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/gladiators-special-trailer-premiere-et00515758-1788534020.jpg",
+      "type": "fallback",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Tamil"
+  ],
+  "name": "Gladiators: Special Trailer Premiere",
+  "rating": null,
+  "releaseDate": "2026-09-06",
+  "slug": "gladiators-special-trailer-premiere",
+  "version": 1
+}

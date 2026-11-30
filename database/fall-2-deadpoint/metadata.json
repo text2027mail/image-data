@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_fall2deadpoint",
+    "moviesdb": "ET00506419"
+  },
+  "duration": "1 hr 37 mins",
+  "genres": [
+    "Adventure",
+    "Drama",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/fall-2-deadpoint-et00506419-1786430252.jpg",
+      "type": "fallback",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 540,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00506419-jhzjzpyxrv-portrait.jpg",
+      "type": "original",
+      "width": 360
+    }
+  },
+  "languages": [
+    "English"
+  ],
+  "name": "Fall 2: Deadpoint",
+  "rating": "UA13",
+  "releaseDate": "2026-09-11",
+  "slug": "fall-2-deadpoint",
+  "version": 1
+}

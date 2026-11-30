@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_menopausemeplay",
+    "moviesdb": "ET00468105"
+  },
+  "duration": "2 hrs 20 mins",
+  "genres": [
+    "Drama",
+    "Social"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/me-no-pause-me-play-et00468105-1763448096.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00468105-euhbbpbegp-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "Me No Pause Me Play",
+  "rating": "UA13",
+  "releaseDate": "2025-11-28",
+  "slug": "me-no-pause-me-play",
+  "version": 1
+}

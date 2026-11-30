@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_bloodykevin",
+    "moviesdb": "ET00500592"
+  },
+  "duration": "1 hr 49 mins",
+  "genres": [
+    "Action",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 291,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/bloody-kevin-et00500592-1779704241.jpg",
+      "type": "original",
+      "width": 518
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00500592-geekyaapae-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "Bloody-Kevin",
+  "rating": "UA16",
+  "releaseDate": "2026-05-29",
+  "slug": "bloody-kevin",
+  "version": 1
+}

@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "ET00482388"
+  },
+  "duration": "2 hrs 39 mins",
+  "genres": [
+    "Drama",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/aot-et00526277-1794829248.jpg",
+      "type": "fallback",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/aot-et00526277-1794829248.jpg",
+      "type": "fallback",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Malayalam",
+    "Tamil",
+    "Telugu"
+  ],
+  "name": "AOT - Aakasamlo Oka Tara",
+  "rating": "UA13",
+  "releaseDate": "2026-11-20",
+  "slug": "aot-aakasamlo-oka-tara",
+  "version": 1
+}

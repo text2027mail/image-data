@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_gulkand"
+  },
+  "duration": "2 hrs 26 mins",
+  "genres": [
+    "Comedy",
+    "Family"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/gulkand-et00432582-1739954200.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/gulkand-et00432582-1739954200.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Marathi"
+  ],
+  "name": "Gulkand",
+  "rating": "UA13",
+  "releaseDate": "2025-05-01",
+  "slug": "gulkand",
+  "version": 1
+}

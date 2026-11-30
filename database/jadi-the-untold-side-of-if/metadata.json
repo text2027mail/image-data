@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_jaditheuntoldsideofif",
+    "moviesdb": "ET00495643"
+  },
+  "duration": "2 hrs 58 mins",
+  "genres": [
+    "Comedy",
+    "Crime",
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/jadi-the-untold-side-of-if-et00495643-1776326077.jpg",
+      "type": "fallback",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 540,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00495643-jjnlemnsff-portrait.jpg",
+      "type": "original",
+      "width": 360
+    }
+  },
+  "languages": [
+    "Odia"
+  ],
+  "name": "Jadi: The Untold Side of If",
+  "rating": "A",
+  "releaseDate": "2026-09-11",
+  "slug": "jadi-the-untold-side-of-if",
+  "version": 1
+}

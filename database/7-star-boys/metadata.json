@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_7starboys"
+  },
+  "duration": "2 hrs 5 mins",
+  "genres": [
+    "Drama",
+    "Sports"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 324,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/7-star-boys-et00514823-1788164760.jpg",
+      "type": "original",
+      "width": 576
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/7-star-boys-et00514823-1788164760.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Tamil"
+  ],
+  "name": "7 Star Boys",
+  "rating": "U",
+  "releaseDate": "2026-09-04",
+  "slug": "7-star-boys",
+  "version": 1
+}

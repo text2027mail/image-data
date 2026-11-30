@@ -1,0 +1,33 @@
+{
+  "codes": {
+    "bms": "_t_mithramandali"
+  },
+  "duration": "2 hrs 18 mins",
+  "genres": [
+    "Comedy"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/mithra-mandali-et00451889-1751443532.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/mithra-mandali-et00451889-1751443532.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Telugu"
+  ],
+  "name": "Mithra Mandali",
+  "rating": "UA16",
+  "releaseDate": "2025-10-16",
+  "slug": "mithra-mandali",
+  "version": 1
+}

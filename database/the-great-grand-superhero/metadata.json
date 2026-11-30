@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_thegreatgrandsuperhero",
+    "moviesdb": "ET00496590"
+  },
+  "duration": "1 hr 52 mins",
+  "genres": [
+    "Adventure",
+    "Family",
+    "Fantasy"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/the-great-grand-superhero-et00496590-1779174883.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 540,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00496590-pwbhljcwrm-portrait.jpg",
+      "type": "original",
+      "width": 360
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "The Great Grand Superhero",
+  "rating": "U",
+  "releaseDate": "2026-05-29",
+  "slug": "the-great-grand-superhero",
+  "version": 1
+}

@@ -1,0 +1,33 @@
+{
+  "codes": {
+    "bms": "_t_aakkuvaikappai"
+  },
+  "duration": "1 hr 36 mins",
+  "genres": [
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/aakkuvai-kappai-et00515628-1788517638.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/aakkuvai-kappai-et00515628-1788517638.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Tamil"
+  ],
+  "name": "Aakkuvai Kappai",
+  "rating": "UA13",
+  "releaseDate": "2026-09-04",
+  "slug": "aakkuvai-kappai",
+  "version": 1
+}

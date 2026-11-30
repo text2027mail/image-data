@@ -1,0 +1,37 @@
+{
+  "codes": {
+    "bms": "_t_alphamenlovevengeance",
+    "moviesdb": "ET00480450"
+  },
+  "duration": "2 hrs 24 mins",
+  "genres": [
+    "Action",
+    "Suspense",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/alpha-kannada-et00480450-1767704372.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00480450-vrlqawckbs-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Kannada",
+    "Telugu"
+  ],
+  "name": "Alpha Men Love Vengeance",
+  "rating": "UA16",
+  "releaseDate": "2026-02-20",
+  "slug": "alpha-men-love-vengeance",
+  "version": 1
+}

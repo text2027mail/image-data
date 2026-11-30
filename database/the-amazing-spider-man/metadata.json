@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_theamazingspiderman"
+  },
+  "duration": "2 hrs 16 mins",
+  "genres": [
+    "Action",
+    "Adventure",
+    "Sci-Fi"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/the-amazing-spider-man-et00007442-30-01-2021-12-19-35.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/the-amazing-spider-man-et00007442-30-01-2021-12-19-35.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "English"
+  ],
+  "name": "The Amazing Spider-Man",
+  "rating": "U",
+  "releaseDate": "2012-06-29",
+  "slug": "the-amazing-spider-man",
+  "version": 1
+}

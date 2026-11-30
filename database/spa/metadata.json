@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_spa",
+    "moviesdb": "ET00486294"
+  },
+  "duration": "1 hr 58 mins",
+  "genres": [
+    "Comedy",
+    "Drama",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/spa-et00486294-1770720218.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 486,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00486294-pqgfqeyagz-portrait.jpg",
+      "type": "original",
+      "width": 324
+    }
+  },
+  "languages": [
+    "Malayalam"
+  ],
+  "name": "Spa",
+  "rating": "A",
+  "releaseDate": "2026-02-13",
+  "slug": "spa",
+  "version": 1
+}

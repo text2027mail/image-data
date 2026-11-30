@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_krantijyotividyalaymarathimadhyam",
+    "moviesdb": "ET00467820"
+  },
+  "duration": "2 hrs 29 mins",
+  "genres": [
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/krantijyoti-vidyalay-marathi-madhyam-et00467820-1767109359.jpg",
+      "type": "fallback",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00467820-ntpuhupegn-portrait.jpg",
+      "type": "fallback",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Marathi"
+  ],
+  "name": "Krantijyoti Vidyalay Marathi Madhyam",
+  "rating": "U",
+  "releaseDate": "2026-01-01",
+  "slug": "krantijyoti-vidyalay-marathi-madhyam",
+  "version": 1
+}

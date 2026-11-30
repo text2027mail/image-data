@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_mirandawarning"
+  },
+  "duration": "1 hr 45 mins",
+  "genres": [
+    "Crime",
+    "Mystery",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/miranda-warning-et00520053-1794992408.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/miranda-warning-et00520053-1794992408.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Marathi"
+  ],
+  "name": "Miranda Warning",
+  "rating": "UA16",
+  "releaseDate": "2026-11-27",
+  "slug": "miranda-warning",
+  "version": 1
+}

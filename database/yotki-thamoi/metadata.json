@@ -1,0 +1,33 @@
+{
+  "codes": {
+    "bms": "_t_yotkithamoi"
+  },
+  "duration": "2 hrs 6 mins",
+  "genres": [
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/yotki-thamoi-et00467104-1760601173.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/yotki-thamoi-et00467104-1760601173.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Manipuri"
+  ],
+  "name": "Yotki Thamoi",
+  "rating": "U",
+  "releaseDate": "2025-10-22",
+  "slug": "yotki-thamoi",
+  "version": 1
+}

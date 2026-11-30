@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_mangopachcha",
+    "moviesdb": "ET00432829"
+  },
+  "duration": "1 hr 35 mins",
+  "genres": [
+    "Crime",
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/mango-pachcha-et00432829-1778845010.jpg",
+      "type": "fallback",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00432829-ydpfewabee-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Kannada"
+  ],
+  "name": "Mango Pachcha",
+  "rating": "A",
+  "releaseDate": "2026-06-05",
+  "slug": "mango-pachcha",
+  "version": 1
+}

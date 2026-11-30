@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_aganipariksha",
+    "moviesdb": "ET00489937"
+  },
+  "duration": "2 hrs 58 mins",
+  "genres": [
+    "Action",
+    "Drama",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/aganipariksha-et00489937-1772513481.jpg",
+      "type": "fallback",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00489937-lfdjfmbffe-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Bhojpuri"
+  ],
+  "name": "Aganipariksha",
+  "rating": "UA16",
+  "releaseDate": "2026-03-04",
+  "slug": "aganipariksha",
+  "version": 1
+}

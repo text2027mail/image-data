@@ -1,0 +1,33 @@
+{
+  "codes": {
+    "bms": "_t_premanteidera"
+  },
+  "duration": "2 hrs 47 mins",
+  "genres": [
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/premante-idera-et00473387-1764582798.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/premante-idera-et00473387-1764582798.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Telugu"
+  ],
+  "name": "Premante Idera",
+  "rating": "U",
+  "releaseDate": "1998-10-30",
+  "slug": "premante-idera",
+  "version": 1
+}

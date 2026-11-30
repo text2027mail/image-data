@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_muthu"
+  },
+  "duration": "2 hrs 45 mins",
+  "genres": [
+    "Action",
+    "Comedy",
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/muthu-et00377223-1701157664.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/muthu-et00377223-1701157664.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Tamil",
+    "Telugu"
+  ],
+  "name": "Muthu",
+  "rating": "UA",
+  "releaseDate": "1995-09-23",
+  "slug": "muthu",
+  "version": 1
+}

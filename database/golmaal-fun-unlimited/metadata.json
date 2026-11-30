@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_golmaalfununlimited"
+  },
+  "duration": "2 hrs 22 mins",
+  "genres": [
+    "Action",
+    "Comedy"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/golmaal--fun-unlimited-et00000596-29-01-2021-11-54-10.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/golmaal--fun-unlimited-et00000596-29-01-2021-11-54-10.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "Golmaal : Fun Unlimited",
+  "rating": "13+",
+  "releaseDate": "2006-07-14",
+  "slug": "golmaal-fun-unlimited",
+  "version": 1
+}

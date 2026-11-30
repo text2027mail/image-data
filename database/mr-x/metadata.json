@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_mrx",
+    "moviesdb": "ET00362697"
+  },
+  "duration": "2 hrs 33 mins",
+  "genres": [
+    "Action",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 324,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/mr-x-et00495247-1776139892.jpg",
+      "type": "original",
+      "width": 576
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 540,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00362697-qpuzhnppjl-portrait.jpg",
+      "type": "original",
+      "width": 360
+    }
+  },
+  "languages": [
+    "Tamil",
+    "Telugu"
+  ],
+  "name": "Mr. X",
+  "rating": "UA13",
+  "releaseDate": "2026-04-17",
+  "slug": "mr-x",
+  "version": 1
+}

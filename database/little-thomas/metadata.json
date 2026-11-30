@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_littlethomas"
+  },
+  "duration": "2 hrs 7 mins",
+  "genres": [
+    "Comedy",
+    "Drama",
+    "Family"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/little-thomas-et00520774-1791203721.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/little-thomas-et00520774-1791203721.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "Little Thomas",
+  "rating": "UA 7",
+  "releaseDate": "2026-10-23",
+  "slug": "little-thomas",
+  "version": 1
+}

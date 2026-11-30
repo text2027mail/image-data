@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_jhanjhaarpur",
+    "moviesdb": "ET00484788"
+  },
+  "duration": "2 hrs ",
+  "genres": [
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/jhanjhaarpur-et00484788-1770115617.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00484788-ycwdhquruz-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "Jhanjhaarpur",
+  "rating": "A",
+  "releaseDate": "2026-02-10",
+  "slug": "jhanjhaarpur",
+  "version": 1
+}

@@ -1,0 +1,33 @@
+{
+  "codes": {
+    "bms": "_t_globalcitizenfestival"
+  },
+  "duration": "5 hrs ",
+  "genres": [
+    "Musical"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/global-citizen-festival-et00461675-1758627600.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/global-citizen-festival-et00461675-1758627600.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "English"
+  ],
+  "name": "Global Citizen Festival",
+  "rating": "U",
+  "releaseDate": "2025-09-28",
+  "slug": "global-citizen-festival",
+  "version": 1
+}

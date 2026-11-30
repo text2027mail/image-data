@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_humancocaine",
+    "moviesdb": "ET00468665"
+  },
+  "duration": "1 hr 47 mins",
+  "genres": [
+    "Action",
+    "Crime",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/human-cocaine-et00468665-1765439082.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00468665-tlafzsnryv-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "Human Cocaine",
+  "rating": "A",
+  "releaseDate": "2026-01-30",
+  "slug": "human-cocaine",
+  "version": 1
+}

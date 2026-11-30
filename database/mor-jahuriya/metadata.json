@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_morjahuriya",
+    "moviesdb": "ET00500864"
+  },
+  "duration": "2 hrs 20 mins",
+  "genres": [
+    "Drama",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/mor-jahuriya-et00500864-1779874655.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 486,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00500864-nublrwxlhy-portrait.jpg",
+      "type": "original",
+      "width": 324
+    }
+  },
+  "languages": [
+    "Chattisgarhi"
+  ],
+  "name": "Mor Jahuriya",
+  "rating": "UA16",
+  "releaseDate": "2026-05-29",
+  "slug": "mor-jahuriya",
+  "version": 1
+}

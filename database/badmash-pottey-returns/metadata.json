@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_badmashpotteyreturns"
+  },
+  "duration": "2 hrs 2 mins",
+  "genres": [
+    "Action",
+    "Comedy"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 324,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/badmash-pottey-returns-et00526300-1794823109.jpg",
+      "type": "original",
+      "width": 576
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/badmash-pottey-returns-et00526300-1794823109.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "Badmash Pottey Returns",
+  "rating": "UA16",
+  "releaseDate": "2026-11-20",
+  "slug": "badmash-pottey-returns",
+  "version": 1
+}

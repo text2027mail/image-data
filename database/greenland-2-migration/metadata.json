@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_greenland2migration",
+    "moviesdb": "ET00466088"
+  },
+  "duration": "1 hr 40 mins",
+  "genres": [
+    "Action",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/greenland-2-migration-et00466088-1767765573.jpg",
+      "type": "fallback",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00466088-ksqxbvdqtt-portrait.jpg",
+      "type": "fallback",
+      "width": 400
+    }
+  },
+  "languages": [
+    "English"
+  ],
+  "name": "Greenland 2: Migration",
+  "rating": "UA13",
+  "releaseDate": "2026-01-16",
+  "slug": "greenland-2-migration",
+  "version": 1
+}

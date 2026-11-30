@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "ET00342811"
+  },
+  "duration": "2 hrs 30 mins",
+  "genres": [
+    "Anime",
+    "Drama",
+    "Romantic",
+    "Sci-Fi"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/the-place-promised-in-out-early-days-et00342811-1666183614.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/the-place-promised-in-out-early-days-et00342811-1666183614.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Japanese"
+  ],
+  "name": "The Place Promised in Our Early Days",
+  "rating": "U",
+  "releaseDate": "2022-11-04",
+  "slug": "the-place-promised-in-our-early-days",
+  "version": 1
+}

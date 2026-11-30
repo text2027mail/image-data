@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_asha",
+    "moviesdb": "ET00472587"
+  },
+  "duration": "2 hrs 5 mins",
+  "genres": [
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/asha-2025-et00472587-1764330071.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00472587-xpwepqkvmh-portrait.jpg",
+      "type": "fallback",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Marathi"
+  ],
+  "name": "Asha (2025)",
+  "rating": "UA",
+  "releaseDate": "2025-12-19",
+  "slug": "asha-2025",
+  "version": 1
+}

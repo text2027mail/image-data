@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_darkchocolate"
+  },
+  "duration": "1 hr 52 mins",
+  "genres": [
+    "Comedy",
+    "Psychological",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/dark-chocolate-et00522245-1791948854.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/dark-chocolate-et00522245-1791948854.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Telugu"
+  ],
+  "name": "Dark Chocolate",
+  "rating": "A",
+  "releaseDate": "2026-11-13",
+  "slug": "dark-chocolate",
+  "version": 1
+}

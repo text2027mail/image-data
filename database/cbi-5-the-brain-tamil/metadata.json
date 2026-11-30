@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_cbi5thebrain"
+  },
+  "duration": "2 hrs 43 mins",
+  "genres": [
+    "Crime",
+    "Mystery",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/cbi-5-the-brain-tamil-et00342300-1665645987.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/cbi-5-the-brain-tamil-et00342300-1665645987.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Tamil"
+  ],
+  "name": "CBI 5: The Brain (Tamil)",
+  "rating": "UA",
+  "releaseDate": "2022-10-14",
+  "slug": "cbi-5-the-brain-tamil",
+  "version": 1
+}

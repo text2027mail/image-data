@@ -1,0 +1,33 @@
+{
+  "codes": {
+    "bms": "_t_mangalshootra"
+  },
+  "duration": "2 hrs 7 mins",
+  "genres": [
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 291,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/mangalsutra-et00484956-1770189110.jpg",
+      "type": "original",
+      "width": 518
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/mangalsutra-et00484956-1770189110.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Chattisgarhi"
+  ],
+  "name": "Mangal Shootra",
+  "rating": "UA13",
+  "releaseDate": "2026-02-06",
+  "slug": "mangal-shootra",
+  "version": 1
+}

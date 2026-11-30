@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_3rdeye"
+  },
+  "duration": "2 hrs 13 mins",
+  "genres": [
+    "Drama",
+    "Horror",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/3rd-eye-et00101882-1757916649.jpg",
+      "type": "fallback",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/3rd-eye-et00101882-1757916649.jpg",
+      "type": "fallback",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "3rd Eye",
+  "rating": "A",
+  "releaseDate": "2019-05-03",
+  "slug": "3rd-eye",
+  "version": 1
+}

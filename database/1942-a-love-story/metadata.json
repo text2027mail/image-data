@@ -1,0 +1,37 @@
+{
+  "codes": {
+    "bms": "_t_1942alovestory"
+  },
+  "duration": "2 hrs 37 mins",
+  "genres": [
+    "Action",
+    "Drama",
+    "Musical",
+    "Period",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/1942-a-love-story-et00009373-13-06-2017-05-52-55.jpg",
+      "type": "fallback",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/1942-a-love-story-et00009373-13-06-2017-05-52-55.jpg",
+      "type": "fallback",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "1942: A Love Story",
+  "rating": "U",
+  "releaseDate": "1994-04-15",
+  "slug": "1942-a-love-story",
+  "version": 1
+}

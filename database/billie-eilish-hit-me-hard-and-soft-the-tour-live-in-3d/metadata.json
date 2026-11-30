@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_billieeilishhitmehardandsoftthetour",
+    "moviesdb": "ET00492799"
+  },
+  "duration": "1 hr 52 mins",
+  "genres": [
+    "Documentary",
+    "Musical"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/billie-eilish--hit-me-hard-and-soft-the-tour-live-in-3d-et00492799-1774429564.jpg",
+      "type": "fallback",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 540,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00492799-dkcyfecbuf-portrait.jpg",
+      "type": "original",
+      "width": 360
+    }
+  },
+  "languages": [
+    "English"
+  ],
+  "name": "Billie Eilish - Hit Me Hard and Soft: The Tour (Live in 3D)",
+  "rating": "UA13",
+  "releaseDate": "2026-05-15",
+  "slug": "billie-eilish-hit-me-hard-and-soft-the-tour-live-in-3d",
+  "version": 1
+}

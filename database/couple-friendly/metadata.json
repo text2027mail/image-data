@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_couplefriendly",
+    "moviesdb": "ET00482275"
+  },
+  "duration": "2 hrs 1 min",
+  "genres": [
+    "Drama",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/couple-friendly-et00482277-1768800542.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 540,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00482275-pswuelnwbm-portrait.jpg",
+      "type": "original",
+      "width": 360
+    }
+  },
+  "languages": [
+    "Tamil",
+    "Telugu"
+  ],
+  "name": "Couple Friendly",
+  "rating": "A",
+  "releaseDate": "2026-02-14",
+  "slug": "couple-friendly",
+  "version": 1
+}

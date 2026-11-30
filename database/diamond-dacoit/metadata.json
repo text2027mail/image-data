@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_diamonddacoit"
+  },
+  "duration": "-",
+  "genres": [
+    "Action",
+    "Drama",
+    "Family"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/diamond-dacoit-et00494566-1775632930.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/diamond-dacoit-et00494566-1775632930.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Telugu"
+  ],
+  "name": "Diamond Dacoit",
+  "rating": null,
+  "releaseDate": "2026-04-10",
+  "slug": "diamond-dacoit",
+  "version": 1
+}

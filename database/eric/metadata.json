@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_eric",
+    "moviesdb": "ET00490109"
+  },
+  "duration": "2 hrs 12 mins",
+  "genres": [
+    "Horror",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/eric-et00490109-1772616348.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00490109-nrcemcjqge-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Malayalam"
+  ],
+  "name": "Eric",
+  "rating": "UA16",
+  "releaseDate": "2026-03-06",
+  "slug": "eric",
+  "version": 1
+}

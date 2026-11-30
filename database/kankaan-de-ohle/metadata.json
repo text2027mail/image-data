@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_kankaandeohle",
+    "moviesdb": "ET00499691"
+  },
+  "duration": "1 hr 50 mins",
+  "genres": [
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/kankaan-de-ohle-et00499691-1785326278.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00499691-hxedvsaxhr-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Punjabi"
+  ],
+  "name": "Kankaan De Ohle",
+  "rating": "UA16",
+  "releaseDate": "2026-07-31",
+  "slug": "kankaan-de-ohle",
+  "version": 1
+}

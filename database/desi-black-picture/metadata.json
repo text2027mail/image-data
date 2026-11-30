@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_desiblackpicture"
+  },
+  "duration": "1 hr 41 mins",
+  "genres": [
+    "Crime",
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/desi-black-picture-et00524604-1793278756.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/desi-black-picture-et00524604-1793278756.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "Desi Black Picture",
+  "rating": "A",
+  "releaseDate": "2026-10-30",
+  "slug": "desi-black-picture",
+  "version": 1
+}

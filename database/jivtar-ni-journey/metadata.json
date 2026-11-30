@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_jivtarnijourney",
+    "moviesdb": "ET00503853"
+  },
+  "duration": "-",
+  "genres": [
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/jivatar-ni-journey-et00503853-1781783191.jpg",
+      "type": "fallback",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00503853-nbbkawrkgn-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Gujarati"
+  ],
+  "name": "Jivtar Ni Journey",
+  "rating": "U",
+  "releaseDate": "2026-06-19",
+  "slug": "jivtar-ni-journey",
+  "version": 1
+}

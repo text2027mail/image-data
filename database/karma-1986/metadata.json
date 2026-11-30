@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_karma"
+  },
+  "duration": "3 hrs 13 mins",
+  "genres": [
+    "Action",
+    "Comedy",
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/karma-et00001842-23-09-2016-06-54-25.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/karma-et00001842-23-09-2016-06-54-25.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "Karma (1986)",
+  "rating": "UA",
+  "releaseDate": "1986-08-08",
+  "slug": "karma-1986",
+  "version": 1
+}

@@ -1,0 +1,33 @@
+{
+  "codes": {
+    "bms": "_t_micontensiongoneftparvindersingh"
+  },
+  "duration": "1 hr ",
+  "genres": [
+    "Comedy"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/mic-on-tension-gone-ft-parvinder-singh-et00460709-1756800670.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/mic-on-tension-gone-ft-parvinder-singh-et00460709-1756800670.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "Mic On, Tension Gone Ft. Parvinder Singh",
+  "rating": "16+",
+  "releaseDate": "2025-09-21",
+  "slug": "mic-on-tension-gone-ft-parvinder-singh",
+  "version": 1
+}

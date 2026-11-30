@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_supergennie"
+  },
+  "duration": "1 hr 45 mins",
+  "genres": [
+    "Action",
+    "Fantasy"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 324,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/super-gennie-et00526029-1794376359.jpg",
+      "type": "original",
+      "width": 576
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/super-gennie-et00526029-1794376359.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Gujarati"
+  ],
+  "name": "Super Gennie",
+  "rating": "UA16",
+  "releaseDate": "2026-11-12",
+  "slug": "super-gennie",
+  "version": 1
+}

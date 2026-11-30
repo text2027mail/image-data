@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_howtotrainyourdragon"
+  },
+  "duration": "2 hrs 5 mins",
+  "genres": [
+    "Adventure",
+    "Family",
+    "Fantasy"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/how-to-train-your-dragon-et00420723-1752838835.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/how-to-train-your-dragon-et00420723-1752838835.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "English"
+  ],
+  "name": "How to Train Your Dragon",
+  "rating": "UA 7",
+  "releaseDate": "2025-06-13",
+  "slug": "how-to-train-your-dragon",
+  "version": 1
+}

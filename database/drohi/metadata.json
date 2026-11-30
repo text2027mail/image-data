@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_drohi"
+  },
+  "duration": "2 hrs 20 mins",
+  "genres": [
+    "Horror",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/drohi-et00311399-14-01-2022-02-20-08.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/drohi-et00311399-14-01-2022-02-20-08.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Telugu"
+  ],
+  "name": "Drohi",
+  "rating": "A",
+  "releaseDate": "2026-09-18",
+  "slug": "drohi",
+  "version": 1
+}

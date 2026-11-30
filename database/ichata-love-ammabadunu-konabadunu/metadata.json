@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_ichataloveammabadunukonabadunu",
+    "moviesdb": "ET00476258"
+  },
+  "duration": "2 hrs 29 mins",
+  "genres": [
+    "Action",
+    "Romantic",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/ichata-love-ammabadunu-konabadunu-et00476258-1765786851.jpg",
+      "type": "fallback",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00476258-xulzpvuwhc-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Telugu"
+  ],
+  "name": "Ichata Love Ammabadunu Konabadunu",
+  "rating": "A",
+  "releaseDate": "2026-04-03",
+  "slug": "ichata-love-ammabadunu-konabadunu",
+  "version": 1
+}

@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_omshantiom"
+  },
+  "duration": "2 hrs 48 mins",
+  "genres": [
+    "Comedy",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/om-shanti-om-et00000151-22-03-2017-09-43-43.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/om-shanti-om-et00000151-22-03-2017-09-43-43.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "Om Shanti Om",
+  "rating": "UA",
+  "releaseDate": "2007-11-09",
+  "slug": "om-shanti-om",
+  "version": 1
+}

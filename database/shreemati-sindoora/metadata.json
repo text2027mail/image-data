@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_shreematisindoora"
+  },
+  "duration": "2 hrs 31 mins",
+  "genres": [
+    "Drama",
+    "Fantasy"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/shreemati-sindoora-et00506954-1783678539.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/shreemati-sindoora-et00506954-1783678539.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Kannada"
+  ],
+  "name": "Shreemati Sindoora",
+  "rating": "UA16",
+  "releaseDate": "2026-07-31",
+  "slug": "shreemati-sindoora",
+  "version": 1
+}

@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_moondramkan",
+    "moviesdb": "ET00502376"
+  },
+  "duration": "1 hr 55 mins",
+  "genres": [
+    "Crime",
+    "Mystery",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/moondram-kan-et00502376-1781007610.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 540,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00502376-acvsnvfdgq-portrait.jpg",
+      "type": "original",
+      "width": 360
+    }
+  },
+  "languages": [
+    "Tamil"
+  ],
+  "name": "Moondram Kan",
+  "rating": "UA16",
+  "releaseDate": "2026-06-12",
+  "slug": "moondram-kan",
+  "version": 1
+}

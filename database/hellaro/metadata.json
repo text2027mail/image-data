@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_hellaro"
+  },
+  "duration": "2 hrs 2 mins",
+  "genres": [
+    "Drama",
+    "Period"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 324,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/hellaro-et00113842-15-10-2020-05-10-04.jpg",
+      "type": "original",
+      "width": 576
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/hellaro-et00113842-15-10-2020-05-10-04.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Gujarati"
+  ],
+  "name": "Hellaro",
+  "rating": "UA",
+  "releaseDate": "2019-11-08",
+  "slug": "hellaro",
+  "version": 1
+}

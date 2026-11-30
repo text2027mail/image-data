@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_aminecraftmovie"
+  },
+  "duration": "1 hr 40 mins",
+  "genres": [
+    "Action",
+    "Animation",
+    "Comedy"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/a-minecraft-movie-et00410687-1747393011.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/a-minecraft-movie-et00410687-1747393011.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "English"
+  ],
+  "name": "A Minecraft Movie",
+  "rating": "UA 7",
+  "releaseDate": "2025-04-04",
+  "slug": "a-minecraft-movie",
+  "version": 1
+}

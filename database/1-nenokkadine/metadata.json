@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_1nenokkadine"
+  },
+  "duration": "2 hrs 50 mins",
+  "genres": [
+    "Action",
+    "Psychological",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/1-nenokkadine-et00016237-1732850185.jpg",
+      "type": "fallback",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/1-nenokkadine-et00016237-1732850185.jpg",
+      "type": "fallback",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Telugu"
+  ],
+  "name": "1 Nenokkadine",
+  "rating": "UA",
+  "releaseDate": "2014-01-10",
+  "slug": "1-nenokkadine",
+  "version": 1
+}

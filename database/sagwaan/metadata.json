@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_sagwaan",
+    "moviesdb": "ET00481696"
+  },
+  "duration": "2 hrs 39 mins",
+  "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/sagwaan-et00481696-1768370069.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00481696-baymnflygl-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "Sagwaan",
+  "rating": "UA16",
+  "releaseDate": "2026-01-16",
+  "slug": "sagwaan",
+  "version": 1
+}

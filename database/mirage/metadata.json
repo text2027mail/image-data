@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_mirage"
+  },
+  "duration": "2 hrs 32 mins",
+  "genres": [
+    "Mystery",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/mirage-et00462575-1757916948.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/mirage-et00462575-1757916948.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Malayalam"
+  ],
+  "name": "Mirage",
+  "rating": "UA13",
+  "releaseDate": "2025-09-19",
+  "slug": "mirage",
+  "version": 1
+}

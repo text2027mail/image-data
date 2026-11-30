@@ -1,0 +1,33 @@
+{
+  "codes": {
+    "bms": "_t_naudevinavdurga"
+  },
+  "duration": "-",
+  "genres": [
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 324,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/nau-devi-nav-durga-et00464576-1758885118.jpg",
+      "type": "original",
+      "width": 576
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/nau-devi-nav-durga-et00464576-1758885118.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Bhojpuri"
+  ],
+  "name": "Nau Devi Nav Durga",
+  "rating": null,
+  "releaseDate": "2025-09-26",
+  "slug": "nau-devi-nav-durga",
+  "version": 1
+}

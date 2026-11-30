@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_unkosweaterthewoolensweater",
+    "moviesdb": "ET00471641"
+  },
+  "duration": "2 hrs 29 mins",
+  "genres": [
+    "Drama",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/unko-sweater-the-woolen-sweater-et00471641-1763630666.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00471641-kyulgzjudu-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Nepali"
+  ],
+  "name": "Unko Sweater: The Woolen Sweater",
+  "rating": "UA13",
+  "releaseDate": "2025-11-21",
+  "slug": "unko-sweater-the-woolen-sweater",
+  "version": 1
+}

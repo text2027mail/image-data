@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_withlove",
+    "moviesdb": "ET00484567"
+  },
+  "duration": "2 hrs 21 mins",
+  "genres": [
+    "Drama",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/with-love-et00484567-1770031410.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00484567-rnkubgmhwv-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Tamil",
+    "Telugu"
+  ],
+  "name": "With Love",
+  "rating": "U",
+  "releaseDate": "2026-02-06",
+  "slug": "with-love",
+  "version": 1
+}

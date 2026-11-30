@@ -1,0 +1,33 @@
+{
+  "codes": {
+    "bms": "_t_returnofoneidiot"
+  },
+  "duration": " 30 mins",
+  "genres": [
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/return-of-one-idiot-et00329678-1767109202.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/return-of-one-idiot-et00329678-1767109202.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "Return Of One Idiot",
+  "rating": "U",
+  "releaseDate": "2019-08-25",
+  "slug": "return-of-one-idiot",
+  "version": 1
+}

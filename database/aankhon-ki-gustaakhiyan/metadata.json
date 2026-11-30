@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_aankhonkigustaakhiyan"
+  },
+  "duration": "2 hrs 20 mins",
+  "genres": [
+    "Drama",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/aankhon-ki-gustaakhiyan-et00448598-1749112176.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/aankhon-ki-gustaakhiyan-et00448598-1749112176.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "Aankhon Ki Gustaakhiyan",
+  "rating": "UA16",
+  "releaseDate": "2025-07-11",
+  "slug": "aankhon-ki-gustaakhiyan",
+  "version": 1
+}

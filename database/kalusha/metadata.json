@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_kalusha"
+  },
+  "duration": "2 hrs 9 mins",
+  "genres": [
+    "Action",
+    "Crime",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/kalusha-et00525623-1793950351.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/kalusha-et00525623-1793950351.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Kannada"
+  ],
+  "name": "Kalusha",
+  "rating": "UA16",
+  "releaseDate": "2026-11-13",
+  "slug": "kalusha",
+  "version": 1
+}

@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_premakadali",
+    "moviesdb": "ET00482924"
+  },
+  "duration": "2 hrs 58 mins",
+  "genres": [
+    "Drama",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/prema-kadali-et00482924-1769072394.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00482924-jjnguqsdpu-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Telugu"
+  ],
+  "name": "Prema Kadali",
+  "rating": "UA13",
+  "releaseDate": "2026-01-30",
+  "slug": "prema-kadali",
+  "version": 1
+}

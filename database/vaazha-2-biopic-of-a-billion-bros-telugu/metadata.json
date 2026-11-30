@@ -1,0 +1,38 @@
+{
+  "codes": {
+    "bms": "_t_vaazha2biopicofabillionbros",
+    "moviesdb": "ET00495359"
+  },
+  "duration": "2 hrs 43 mins",
+  "genres": [
+    "Action",
+    "Comedy",
+    "Drama",
+    "Family"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/vaazha-2-biopic-of-a-billion-bros-et00493207-1774849314.jpg",
+      "type": "fallback",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 540,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00495359-jksahazukn-portrait.jpg",
+      "type": "original",
+      "width": 360
+    }
+  },
+  "languages": [
+    "Malayalam",
+    "Telugu"
+  ],
+  "name": "Vaazha 2: Biopic of a Billion Bros (Telugu)",
+  "rating": "UA13",
+  "releaseDate": "2026-04-18",
+  "slug": "vaazha-2-biopic-of-a-billion-bros-telugu",
+  "version": 1
+}

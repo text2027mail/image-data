@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_amanushikam"
+  },
+  "duration": "2 hrs 24 mins",
+  "genres": [
+    "Horror",
+    "Mystery",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 324,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/amanushikam-et00516189-1788849981.jpg",
+      "type": "original",
+      "width": 576
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/amanushikam-et00516189-1788849981.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Malayalam"
+  ],
+  "name": "Amanushikam",
+  "rating": "UA16",
+  "releaseDate": "2026-09-25",
+  "slug": "amanushikam",
+  "version": 1
+}

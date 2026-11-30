@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_uttar",
+    "moviesdb": "ET00468060"
+  },
+  "duration": "1 hr 58 mins",
+  "genres": [
+    "Drama",
+    "Family"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/uttar-et00468060-1763637603.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00468060-hebfrrmtuw-portrait.jpg",
+      "type": "fallback",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Marathi"
+  ],
+  "name": "Uttar",
+  "rating": "U",
+  "releaseDate": "2025-12-12",
+  "slug": "uttar",
+  "version": 1
+}

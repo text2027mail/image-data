@@ -1,0 +1,33 @@
+{
+  "codes": {
+    "bms": "_t_lipun"
+  },
+  "duration": "1 hr 58 mins",
+  "genres": [
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/lipun-et00466919-1760508661.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/lipun-et00466919-1760508661.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Manipuri"
+  ],
+  "name": "Lipun",
+  "rating": "U",
+  "releaseDate": "2025-10-22",
+  "slug": "lipun",
+  "version": 1
+}

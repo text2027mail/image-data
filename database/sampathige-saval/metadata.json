@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_sampathigesaval"
+  },
+  "duration": "2 hrs 28 mins",
+  "genres": [
+    "Action",
+    "Drama",
+    "Social"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/sampathige-saval-et00485924-1770558207.jpg",
+      "type": "fallback",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/sampathige-saval-et00485924-1770558207.jpg",
+      "type": "fallback",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Kannada"
+  ],
+  "name": "Sampathige Saval",
+  "rating": "U",
+  "releaseDate": "1974-05-24",
+  "slug": "sampathige-saval",
+  "version": 1
+}

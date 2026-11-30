@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_nenapugalamaatumadhura",
+    "moviesdb": "ET00441471"
+  },
+  "duration": "1 hr 57 mins",
+  "genres": [
+    "Drama",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/nenapugala-maatu-madhura-et00441471-1769237950.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00441471-vuqvxgygms-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Kannada"
+  ],
+  "name": "Nenapugala Maatu Madhura",
+  "rating": "A",
+  "releaseDate": "2026-02-06",
+  "slug": "nenapugala-maatu-madhura",
+  "version": 1
+}

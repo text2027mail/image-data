@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_mohanvallabhjodinoek",
+    "moviesdb": "ET00484716"
+  },
+  "duration": "1 hr 51 mins",
+  "genres": [
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/mohan-vallabh-jodi-no-ek-et00484716-1770099662.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00484716-zphcjczzpj-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Gujarati"
+  ],
+  "name": "Mohan Vallabh Jodi No. Ek",
+  "rating": "UA 7",
+  "releaseDate": "2026-02-06",
+  "slug": "mohan-vallabh-jodi-no-ek",
+  "version": 1
+}

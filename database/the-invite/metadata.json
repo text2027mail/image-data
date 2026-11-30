@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_theinvite",
+    "moviesdb": "ET00496185"
+  },
+  "duration": "1 hr 49 mins",
+  "genres": [
+    "Comedy",
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/the-invite-et00496185-1776926930.jpg",
+      "type": "fallback",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00496185-pveslsnucr-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "English"
+  ],
+  "name": "The Invite",
+  "rating": "A",
+  "releaseDate": "2026-07-10",
+  "slug": "the-invite",
+  "version": 1
+}

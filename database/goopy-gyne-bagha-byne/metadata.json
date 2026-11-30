@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_goopygynebaghabyne"
+  },
+  "duration": "2 hrs ",
+  "genres": [
+    "Adventure",
+    "Comedy",
+    "Fantasy"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/goopy-gyne-bagha-byne-et00101736-29-04-2019-05-54-34.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/goopy-gyne-bagha-byne-et00101736-29-04-2019-05-54-34.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Bengali"
+  ],
+  "name": "Goopy Gyne Bagha Byne",
+  "rating": null,
+  "releaseDate": "1969-05-08",
+  "slug": "goopy-gyne-bagha-byne",
+  "version": 1
+}

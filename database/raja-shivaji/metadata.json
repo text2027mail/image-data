@@ -1,0 +1,37 @@
+{
+  "codes": {
+    "bms": "_t_rajashivaji",
+    "moviesdb": "ET00387899"
+  },
+  "duration": "3 hrs 7 mins",
+  "genres": [
+    "Action",
+    "Drama",
+    "Historical"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/raja-shivaji-et00387899-1776237794.jpg",
+      "type": "fallback",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 486,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00387899-jqxucwdjaw-portrait.jpg",
+      "type": "original",
+      "width": 324
+    }
+  },
+  "languages": [
+    "Hindi",
+    "Marathi"
+  ],
+  "name": "Raja Shivaji",
+  "rating": "UA16",
+  "releaseDate": "2026-05-01",
+  "slug": "raja-shivaji",
+  "version": 1
+}

@@ -1,0 +1,41 @@
+{
+  "codes": {
+    "bms": "_t_goat",
+    "moviesdb": "ET00476213"
+  },
+  "duration": "2 hrs 32 mins",
+  "genres": [
+    "Action",
+    "Adventure",
+    "Animation",
+    "Comedy",
+    "Drama",
+    "Family"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/goat-et00487498-1771258823.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00476213-eftjpjzjqs-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "English",
+    "Hindi",
+    "Telugu"
+  ],
+  "name": "G.O.A.T",
+  "rating": "UA16",
+  "releaseDate": "2026-11-12",
+  "slug": "g-o-a-t",
+  "version": 1
+}

@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_habeebi",
+    "moviesdb": "ET00501837"
+  },
+  "duration": "2 hrs 14 mins",
+  "genres": [
+    "Drama",
+    "Period",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 324,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/habeebi-et00501837-1780582814.jpg",
+      "type": "original",
+      "width": 576
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 540,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00501837-aszpdwfzfv-portrait.jpg",
+      "type": "original",
+      "width": 360
+    }
+  },
+  "languages": [
+    "Tamil"
+  ],
+  "name": "Habeebi",
+  "rating": "U",
+  "releaseDate": "2026-06-12",
+  "slug": "habeebi",
+  "version": 1
+}

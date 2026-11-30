@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_urabba",
+    "moviesdb": "ET00494211"
+  },
+  "duration": "1 hr 59 mins",
+  "genres": [
+    "Devotional",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 324,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/urabba-et00494211-1775454442.jpg",
+      "type": "original",
+      "width": 576
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 540,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00494211-kkvzgjrpll-portrait.jpg",
+      "type": "original",
+      "width": 360
+    }
+  },
+  "languages": [
+    "Kannada"
+  ],
+  "name": "Urabba",
+  "rating": "UA13",
+  "releaseDate": "2026-06-19",
+  "slug": "urabba",
+  "version": 1
+}

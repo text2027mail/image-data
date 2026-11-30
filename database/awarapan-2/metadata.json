@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_awarapan2",
+    "moviesdb": "ET00439318"
+  },
+  "duration": "2 hrs 20 mins",
+  "genres": [
+    "Action",
+    "Crime",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/awarapan-2-et00439318-1742820179.jpg",
+      "type": "fallback",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00439318-wrpvydpnve-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "Awarapan 2",
+  "rating": "UA16",
+  "releaseDate": "2026-08-14",
+  "slug": "awarapan-2",
+  "version": 1
+}

@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_warrior"
+  },
+  "duration": "1 hr 59 mins",
+  "genres": [
+    "Suspense",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 324,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/warrior-2026-et00514185-1787732684.jpg",
+      "type": "original",
+      "width": 576
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/warrior-2026-et00514185-1787732684.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Kannada"
+  ],
+  "name": "Warrior (2026)",
+  "rating": "UA16",
+  "releaseDate": "2026-09-18",
+  "slug": "warrior-2026",
+  "version": 1
+}

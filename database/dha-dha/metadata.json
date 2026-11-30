@@ -1,0 +1,29 @@
+{
+  "codes": {
+    "moviesdb": "ET00339567"
+  },
+  "duration": null,
+  "genres": [],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": null,
+      "type": "fallback",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 540,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00339567-wnevhdlmzf-portrait.jpg",
+      "type": "original",
+      "width": 360
+    }
+  },
+  "languages": [],
+  "name": "Dha Dha",
+  "rating": null,
+  "releaseDate": null,
+  "slug": "dha-dha",
+  "version": 1
+}

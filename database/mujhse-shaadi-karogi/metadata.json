@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_mujhseshaadikarogi"
+  },
+  "duration": "2 hrs 36 mins",
+  "genres": [
+    "Comedy",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/mujhse-shaadi-karogi-et00000863-23-12-2020-05-43-07.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/mujhse-shaadi-karogi-et00000863-23-12-2020-05-43-07.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "Mujhse Shaadi Karogi",
+  "rating": "UA",
+  "releaseDate": "2004-07-30",
+  "slug": "mujhse-shaadi-karogi",
+  "version": 1
+}

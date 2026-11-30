@@ -1,0 +1,37 @@
+{
+  "codes": {
+    "bms": "_t_chandrappann",
+    "moviesdb": "ET00504267"
+  },
+  "duration": "2 hrs 26 mins",
+  "genres": [
+    "Action",
+    "Drama",
+    "Social",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/chandrappann-et00504267-1782129433.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 486,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00504267-eeujfdugzb-portrait.jpg",
+      "type": "original",
+      "width": 324
+    }
+  },
+  "languages": [
+    "Telugu"
+  ],
+  "name": "Chandrappann",
+  "rating": "UA16",
+  "releaseDate": "2026-07-10",
+  "slug": "chandrappann",
+  "version": 1
+}

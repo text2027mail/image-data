@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_rangeela"
+  },
+  "duration": "2 hrs 30 mins",
+  "genres": [
+    "Comedy",
+    "Drama",
+    "Musical",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/rangeela-et00470836-1763030942.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/rangeela-et00470836-1763030942.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "Rangeela",
+  "rating": "U",
+  "releaseDate": "1995-09-08",
+  "slug": "rangeela",
+  "version": 1
+}

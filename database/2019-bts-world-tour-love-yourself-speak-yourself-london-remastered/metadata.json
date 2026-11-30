@@ -1,0 +1,33 @@
+{
+  "codes": {
+    "bms": "_t_2019btsworldtourloveyourselfspeakyourselflondonremastered"
+  },
+  "duration": "1 hr 48 mins",
+  "genres": [
+    "Musical"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/2019-bts-world-tour-love-yourself-speak-yourself-london--remastered-et00466007-1759919952.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/2019-bts-world-tour-love-yourself-speak-yourself-london--remastered-et00466007-1759919952.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Korean"
+  ],
+  "name": "2019 BTS World Tour Love Yourself: Speak Yourself London - Remastered",
+  "rating": "U",
+  "releaseDate": "2025-10-10",
+  "slug": "2019-bts-world-tour-love-yourself-speak-yourself-london-remastered",
+  "version": 1
+}

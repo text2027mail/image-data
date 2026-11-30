@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_minionstheriseofgru"
+  },
+  "duration": "1 hr 28 mins",
+  "genres": [
+    "Adventure",
+    "Animation",
+    "Comedy"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 324,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/minions-the-rise-of-gru-et00332406-1656160165.jpg",
+      "type": "original",
+      "width": 576
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/minions-the-rise-of-gru-et00332406-1656160165.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "Minions: The Rise of Gru",
+  "rating": "U",
+  "releaseDate": "2022-06-30",
+  "slug": "minions-the-rise-of-gru",
+  "version": 1
+}

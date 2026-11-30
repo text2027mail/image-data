@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_diary",
+    "moviesdb": "ET00499916"
+  },
+  "duration": "2 hrs 9 mins",
+  "genres": [
+    "Action",
+    "Drama",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/diary-et00499916-1779193515.jpg",
+      "type": "fallback",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00499916-pgqgjznvjx-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Odia"
+  ],
+  "name": "Diary",
+  "rating": "UA13",
+  "releaseDate": "2026-06-12",
+  "slug": "diary",
+  "version": 1
+}

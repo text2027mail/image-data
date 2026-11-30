@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_amigoendabasab"
+  },
+  "duration": "2 hrs 14 mins",
+  "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/ami-goenda-basab-et00461955-1757484720.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/ami-goenda-basab-et00461955-1757484720.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Bengali"
+  ],
+  "name": "Ami Goenda Basab",
+  "rating": "UA16",
+  "releaseDate": "2025-09-12",
+  "slug": "ami-goenda-basab",
+  "version": 1
+}

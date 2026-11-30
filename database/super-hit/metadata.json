@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_superhit",
+    "moviesdb": "ET00479173"
+  },
+  "duration": "2 hrs 15 mins",
+  "genres": [
+    "Comedy",
+    "Crime",
+    "Mystery"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/super-hit-et00479173-1766998715.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 540,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00479173-mtpaazeqhb-portrait.jpg",
+      "type": "original",
+      "width": 360
+    }
+  },
+  "languages": [
+    "Kannada"
+  ],
+  "name": "Super Hit",
+  "rating": "UA16",
+  "releaseDate": "2026-02-27",
+  "slug": "super-hit",
+  "version": 1
+}

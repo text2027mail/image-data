@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_bhabhaba",
+    "moviesdb": "ET00438691"
+  },
+  "duration": "2 hrs 32 mins",
+  "genres": [
+    "Action",
+    "Comedy",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/bha-bha-ba-et00438691-1742366462.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00438691-xnvwqyrbjn-portrait.jpg",
+      "type": "fallback",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Malayalam"
+  ],
+  "name": "Bha. Bha. Ba.",
+  "rating": "UA13",
+  "releaseDate": "2025-12-18",
+  "slug": "bha-bha-ba",
+  "version": 1
+}

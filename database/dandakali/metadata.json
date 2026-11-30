@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_dandakali",
+    "moviesdb": "ET00510338"
+  },
+  "duration": "2 hrs 40 mins",
+  "genres": [
+    "Drama",
+    "Mythological",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/dandakali-et00510338-1785740480.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00510338-kftxhfbssj-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Odia"
+  ],
+  "name": "Dandakali",
+  "rating": "UA16",
+  "releaseDate": "2026-09-11",
+  "slug": "dandakali",
+  "version": 1
+}

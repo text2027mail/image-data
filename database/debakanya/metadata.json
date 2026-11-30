@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_debakanya"
+  },
+  "duration": "2 hrs 39 mins",
+  "genres": [
+    "Drama",
+    "Musical"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/debakanya-et00525163-1793694556.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/debakanya-et00525163-1793694556.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Odia"
+  ],
+  "name": "Debakanya",
+  "rating": "UA16",
+  "releaseDate": "2026-11-20",
+  "slug": "debakanya",
+  "version": 1
+}

@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_beep"
+  },
+  "duration": "2 hrs 15 mins",
+  "genres": [
+    "Crime",
+    "Drama",
+    "Psychological"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/beep-et00514849-1788848052.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/beep-et00514849-1788848052.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Tamil"
+  ],
+  "name": "BeeP",
+  "rating": "A",
+  "releaseDate": "2026-09-18",
+  "slug": "beep",
+  "version": 1
+}

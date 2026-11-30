@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_deviekpretmanobirpanchali"
+  },
+  "duration": "2 hrs 19 mins",
+  "genres": [
+    "Fantasy",
+    "Horror",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/devi--ek-pretmanobir-panchali-et00460148-1756449275.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/devi--ek-pretmanobir-panchali-et00460148-1756449275.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Bengali"
+  ],
+  "name": "Devi - Ek Pretmanobir Panchali",
+  "rating": "UA16",
+  "releaseDate": "2025-09-05",
+  "slug": "devi-ek-pretmanobir-panchali",
+  "version": 1
+}

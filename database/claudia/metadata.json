@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_claudia"
+  },
+  "duration": "1 hr 42 mins",
+  "genres": [
+    "Drama",
+    "Family",
+    "Musical"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/claudia-et00477192-1766077964.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/claudia-et00477192-1766077964.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Konkani"
+  ],
+  "name": "Claudia",
+  "rating": "U",
+  "releaseDate": "2025-12-19",
+  "slug": "claudia",
+  "version": 1
+}

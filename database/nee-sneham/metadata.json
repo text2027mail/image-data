@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_neesneham"
+  },
+  "duration": "2 hrs 22 mins",
+  "genres": [
+    "Drama",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/nee-sneham-et00516497-1788955063.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/nee-sneham-et00516497-1788955063.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Telugu"
+  ],
+  "name": "Nee Sneham",
+  "rating": "U",
+  "releaseDate": "2002-11-01",
+  "slug": "nee-sneham",
+  "version": 1
+}

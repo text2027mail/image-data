@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_ayudha",
+    "moviesdb": "ET00486856"
+  },
+  "duration": "1 hr 54 mins",
+  "genres": [
+    "Action",
+    "Drama",
+    "Family"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/ayudha-et00486856-1770886128.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00486856-rhpvmumlpb-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Kannada"
+  ],
+  "name": "Ayudha",
+  "rating": "A",
+  "releaseDate": "2026-03-27",
+  "slug": "ayudha",
+  "version": 1
+}

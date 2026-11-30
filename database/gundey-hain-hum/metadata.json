@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_gundeyhainhum"
+  },
+  "duration": "2 hrs 56 mins",
+  "genres": [
+    "Action",
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/gundey-hain-hum-et00065779-22-11-2017-09-55-22.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/gundey-hain-hum-et00065779-22-11-2017-09-55-22.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Bhojpuri"
+  ],
+  "name": "Gundey Hain Hum",
+  "rating": "A",
+  "releaseDate": "2017-11-24",
+  "slug": "gundey-hain-hum",
+  "version": 1
+}

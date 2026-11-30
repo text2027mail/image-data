@@ -1,0 +1,33 @@
+{
+  "codes": {
+    "bms": "_t_nadodikoottam"
+  },
+  "duration": "1 hr 29 mins",
+  "genres": [
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/nadodi-koottam-et00508030-1784222010.jpg",
+      "type": "fallback",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/nadodi-koottam-et00508030-1784222010.jpg",
+      "type": "fallback",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Tamil"
+  ],
+  "name": "Nadodi Koottam",
+  "rating": "UA16",
+  "releaseDate": "2026-07-17",
+  "slug": "nadodi-koottam",
+  "version": 1
+}

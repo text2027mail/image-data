@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_adhithan"
+  },
+  "duration": "2 hrs 15 mins",
+  "genres": [
+    "Romantic",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/adhithan-et00479580-1767337028.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/adhithan-et00479580-1767337028.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Tamil"
+  ],
+  "name": "Adhithan",
+  "rating": "U",
+  "releaseDate": "2019-04-12",
+  "slug": "adhithan",
+  "version": 1
+}

@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_thebride",
+    "moviesdb": "ET00464225"
+  },
+  "duration": "2 hrs 8 mins",
+  "genres": [
+    "Drama",
+    "Horror",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/the-bride-et00464225-1772173610.jpg",
+      "type": "fallback",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00464225-wcxvcjwqyu-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "English"
+  ],
+  "name": "The Bride",
+  "rating": "A",
+  "releaseDate": "2026-03-06",
+  "slug": "the-bride",
+  "version": 1
+}

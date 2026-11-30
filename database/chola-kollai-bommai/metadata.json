@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_cholakollaibommai"
+  },
+  "duration": "2 hrs 6 mins",
+  "genres": [
+    "Adventure",
+    "Family",
+    "Fantasy",
+    "Kids"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/chola-kollai-bommai-et00513097-1787124211.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/chola-kollai-bommai-et00513097-1787124211.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Tamil"
+  ],
+  "name": "Chola Kollai Bommai",
+  "rating": "U",
+  "releaseDate": "2026-08-21",
+  "slug": "chola-kollai-bommai",
+  "version": 1
+}

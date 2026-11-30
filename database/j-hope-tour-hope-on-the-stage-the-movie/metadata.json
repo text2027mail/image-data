@@ -1,0 +1,33 @@
+{
+  "codes": {
+    "bms": "_t_jhopetourhopeonthestagethemovie"
+  },
+  "duration": "1 hr 31 mins",
+  "genres": [
+    "Musical"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/j-hope-tour-hope-on-the-stage--the-movie-et00470382-1762860666.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/j-hope-tour-hope-on-the-stage--the-movie-et00470382-1762860666.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Korean"
+  ],
+  "name": "J-Hope Tour: Hope on the Stage - The Movie",
+  "rating": "U",
+  "releaseDate": "2025-11-14",
+  "slug": "j-hope-tour-hope-on-the-stage-the-movie",
+  "version": 1
+}

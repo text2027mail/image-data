@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_odiyangam"
+  },
+  "duration": "1 hr 44 mins",
+  "genres": [
+    "Adventure",
+    "Drama",
+    "Mythological"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/odiyangam-et00463180-1758109469.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/odiyangam-et00463180-1758109469.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Malayalam"
+  ],
+  "name": "Odiyangam",
+  "rating": "UA16",
+  "releaseDate": "2025-09-19",
+  "slug": "odiyangam",
+  "version": 1
+}

@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_bihuattack",
+    "moviesdb": "ET00477848"
+  },
+  "duration": "1 hr 56 mins",
+  "genres": [
+    "Action",
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 324,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/bihu-attack-et00477848-1766382588.jpg",
+      "type": "original",
+      "width": 576
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 540,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00477848-mbkyzczvsw-portrait.jpg",
+      "type": "original",
+      "width": 360
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "Bihu Attack",
+  "rating": "UA16",
+  "releaseDate": "2026-01-16",
+  "slug": "bihu-attack",
+  "version": 1
+}

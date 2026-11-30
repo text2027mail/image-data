@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_pyaarkapunchnama2"
+  },
+  "duration": "2 hrs 16 mins",
+  "genres": [
+    "Comedy",
+    "Drama",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/pyaar-ka-punchnama-2-et00033570-01-07-2020-02-14-20.jpg",
+      "type": "fallback",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/pyaar-ka-punchnama-2-et00033570-01-07-2020-02-14-20.jpg",
+      "type": "fallback",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "Pyaar Ka Punchnama 2",
+  "rating": "A",
+  "releaseDate": "2015-10-16",
+  "slug": "pyaar-ka-punchnama-2",
+  "version": 1
+}

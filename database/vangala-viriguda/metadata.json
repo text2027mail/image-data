@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_vangalaviriguda",
+    "moviesdb": "ET00419669"
+  },
+  "duration": "2 hrs 32 mins",
+  "genres": [
+    "Action",
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 291,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/vangala-viriguda-et00419669-1731676353.jpg",
+      "type": "original",
+      "width": 518
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 486,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00419669-rgxrtndcte-portrait.jpg",
+      "type": "original",
+      "width": 324
+    }
+  },
+  "languages": [
+    "Tamil"
+  ],
+  "name": "Vangala Viriguda",
+  "rating": "UA",
+  "releaseDate": "2026-01-22",
+  "slug": "vangala-viriguda",
+  "version": 1
+}

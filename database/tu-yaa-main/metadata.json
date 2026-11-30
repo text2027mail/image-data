@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_tuyaamain",
+    "moviesdb": "ET00455230"
+  },
+  "duration": "2 hrs 25 mins",
+  "genres": [
+    "Adventure",
+    "Romantic",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/tu-yaa-main-et00455230-1769759490.jpg",
+      "type": "fallback",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 540,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00455230-ggyvcryywa-portrait.jpg",
+      "type": "original",
+      "width": 360
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "Tu Yaa Main",
+  "rating": "UA16",
+  "releaseDate": "2026-02-13",
+  "slug": "tu-yaa-main",
+  "version": 1
+}

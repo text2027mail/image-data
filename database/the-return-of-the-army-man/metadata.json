@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_thereturnofthearmyman",
+    "moviesdb": "ET00482171"
+  },
+  "duration": "2 hrs 28 mins",
+  "genres": [
+    "Action",
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/the-return-of-the-army-man-et00482171-1768804706.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 540,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00482171-asqktzmtqx-portrait.jpg",
+      "type": "original",
+      "width": 360
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "The Return of the Army Man",
+  "rating": "A",
+  "releaseDate": "2026-02-06",
+  "slug": "the-return-of-the-army-man",
+  "version": 1
+}

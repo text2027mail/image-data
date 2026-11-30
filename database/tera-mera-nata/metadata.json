@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_terameranata",
+    "moviesdb": "ET00503856"
+  },
+  "duration": "1 hr 56 mins",
+  "genres": [
+    "Drama",
+    "Family",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/tera-mera-nata-et00503856-1782107457.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 540,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00503856-avurdnsezy-portrait.jpg",
+      "type": "original",
+      "width": 360
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "Tera Mera Nata",
+  "rating": "U",
+  "releaseDate": "2026-06-26",
+  "slug": "tera-mera-nata",
+  "version": 1
+}

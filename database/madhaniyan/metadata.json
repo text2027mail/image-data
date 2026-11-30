@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_madhaniyan"
+  },
+  "duration": "2 hrs 24 mins",
+  "genres": [
+    "Drama",
+    "Family",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 324,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/madhaniyan-et00465230-1759316069.jpg",
+      "type": "original",
+      "width": 576
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/madhaniyan-et00465230-1759316069.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Punjabi"
+  ],
+  "name": "Madhaniyan",
+  "rating": "UA 7",
+  "releaseDate": "2025-10-31",
+  "slug": "madhaniyan",
+  "version": 1
+}

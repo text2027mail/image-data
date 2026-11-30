@@ -1,0 +1,37 @@
+{
+  "codes": {
+    "bms": "_t_mantramuugdha",
+    "moviesdb": "ET00452906"
+  },
+  "duration": "3 hrs ",
+  "genres": [
+    "Adventure",
+    "Fantasy",
+    "Musical",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/mantra-muugdha-et00452906-1762407134.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00452906-clgnuhwrng-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Odia"
+  ],
+  "name": "Mantra Muugdha",
+  "rating": "UA16",
+  "releaseDate": "2026-05-01",
+  "slug": "mantra-muugdha",
+  "version": 1
+}

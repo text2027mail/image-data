@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_jagamecchidamaga"
+  },
+  "duration": "1 hr 33 mins",
+  "genres": [
+    "Drama",
+    "Family"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/jaga-mecchida-maga-et00513484-1787235432.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/jaga-mecchida-maga-et00513484-1787235432.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Kannada"
+  ],
+  "name": "Jaga Mecchida Maga",
+  "rating": "U",
+  "releaseDate": "2026-08-21",
+  "slug": "jaga-mecchida-maga",
+  "version": 1
+}

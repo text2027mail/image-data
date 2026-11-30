@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_pranayameenukaludekadal"
+  },
+  "duration": "2 hrs 15 mins",
+  "genres": [
+    "Drama",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 324,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/pranaya-meenukalude-kadal-et00107671-19-07-2019-03-30-31.jpg",
+      "type": "original",
+      "width": 576
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/pranaya-meenukalude-kadal-et00107671-19-07-2019-03-30-31.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Malayalam"
+  ],
+  "name": "Pranaya Meenukalude Kadal",
+  "rating": "U",
+  "releaseDate": "2019-10-04",
+  "slug": "pranaya-meenukalude-kadal",
+  "version": 1
+}

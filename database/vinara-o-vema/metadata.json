@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_vinaraovema",
+    "moviesdb": "ET00478702"
+  },
+  "duration": "2 hrs 4 mins",
+  "genres": [
+    "Action",
+    "Drama",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/vinara-o-vema-et00478702-1766742674.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00478702-cnzhamvbry-portrait.jpg",
+      "type": "fallback",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Telugu"
+  ],
+  "name": "Vinara O Vema",
+  "rating": "UA13",
+  "releaseDate": "2026-01-02",
+  "slug": "vinara-o-vema",
+  "version": 1
+}

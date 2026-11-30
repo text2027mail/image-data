@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_horrornight"
+  },
+  "duration": "1 hr 50 mins",
+  "genres": [
+    "Horror",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/horror-night-et00053334-09-02-2017-06-22-56.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/horror-night-et00053334-09-02-2017-06-22-56.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "Horror Night",
+  "rating": "A",
+  "releaseDate": "2017-02-10",
+  "slug": "horror-night",
+  "version": 1
+}

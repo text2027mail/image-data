@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_kkk",
+    "moviesdb": "ET00489163"
+  },
+  "duration": "2 hrs 9 mins",
+  "genres": [
+    "Drama",
+    "Social"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/kkk-et00489163-1772090498.jpg",
+      "type": "fallback",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00489163-eluqegwuwf-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Malayalam"
+  ],
+  "name": "KKK",
+  "rating": "UA13",
+  "releaseDate": "2026-02-27",
+  "slug": "kkk",
+  "version": 1
+}

@@ -1,0 +1,33 @@
+{
+  "codes": {
+    "bms": "_t_kombadapalalalandonla"
+  },
+  "duration": "2 hrs 33 mins",
+  "genres": [
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 291,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/kombada-palala-landon-la-et00468906-1761893570.jpg",
+      "type": "original",
+      "width": 518
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/kombada-palala-landon-la-et00468906-1761893570.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Marathi"
+  ],
+  "name": "Kombada Palala Landon La",
+  "rating": "UA",
+  "releaseDate": "2025-10-24",
+  "slug": "kombada-palala-landon-la",
+  "version": 1
+}

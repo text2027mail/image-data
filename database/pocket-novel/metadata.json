@@ -1,0 +1,29 @@
+{
+  "codes": {
+    "moviesdb": "ET00525703"
+  },
+  "duration": null,
+  "genres": [],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": null,
+      "type": "fallback",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 540,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00525703-bjhzqjlgzs-portrait.jpg",
+      "type": "original",
+      "width": 360
+    }
+  },
+  "languages": [],
+  "name": "Pocket Novel",
+  "rating": null,
+  "releaseDate": "2027-01-14",
+  "slug": "pocket-novel",
+  "version": 1
+}

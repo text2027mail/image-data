@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_rustum"
+  },
+  "duration": "2 hrs 26 mins",
+  "genres": [
+    "Action",
+    "Drama",
+    "Family"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/rustum-et00418184-1730704968.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/rustum-et00418184-1730704968.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Telugu"
+  ],
+  "name": "Rustum",
+  "rating": "U",
+  "releaseDate": "1984-12-12",
+  "slug": "rustum",
+  "version": 1
+}

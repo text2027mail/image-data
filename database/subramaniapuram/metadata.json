@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_subramaniapuram"
+  },
+  "duration": "3 hrs ",
+  "genres": [
+    "Action",
+    "Comedy",
+    "Drama",
+    "Period"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/subramaniapuram-et00001670-1690789789.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/subramaniapuram-et00001670-1690789789.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Tamil"
+  ],
+  "name": "Subramaniapuram",
+  "rating": "UA",
+  "releaseDate": "2008-07-25",
+  "slug": "subramaniapuram",
+  "version": 1
+}

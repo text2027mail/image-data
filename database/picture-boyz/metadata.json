@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_pictureboyz",
+    "moviesdb": "ET00493685"
+  },
+  "duration": "1 hr 52 mins",
+  "genres": [
+    "Comedy",
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 324,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/picture-boyz-et00493685-1775023041.jpg",
+      "type": "original",
+      "width": 576
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 486,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00493685-jfytvfywbp-portrait.jpg",
+      "type": "original",
+      "width": 324
+    }
+  },
+  "languages": [
+    "Marathi"
+  ],
+  "name": "Picture Boyz",
+  "rating": "UA16",
+  "releaseDate": "2026-05-15",
+  "slug": "picture-boyz",
+  "version": 1
+}

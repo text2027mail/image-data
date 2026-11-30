@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_4rivers6rangeschushigangdruk"
+  },
+  "duration": "2 hrs 9 mins",
+  "genres": [
+    "Action",
+    "Drama",
+    "Historical"
+  ],
+  "images": {
+    "landscape": {
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/4-rivers-6-ranges-chushi-gangdruk-et00513865-1787568297.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/4-rivers-6-ranges-chushi-gangdruk-et00513865-1787568297.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "4 Rivers 6 Ranges Chushi Gangdruk",
+  "rating": "UA13",
+  "releaseDate": "2026-09-18",
+  "slug": "4-rivers-6-ranges-chushi-gangdruk",
+  "version": 1
+}
