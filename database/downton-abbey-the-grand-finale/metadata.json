@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_downtonabbeythegrandfinale"
+  },
+  "duration": "2 hrs 5 mins",
+  "genres": [
+    "Drama",
+    "Period",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/downton-abbey-the-grand-finale-et00453518-1759741698.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/downton-abbey-the-grand-finale-et00453518-1759741698.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "English"
+  ],
+  "name": "Downton Abbey: The Grand Finale",
+  "rating": "UA16",
+  "releaseDate": "2025-09-12",
+  "slug": "downton-abbey-the-grand-finale",
+  "version": 1
+}

@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_11offer",
+    "moviesdb": "ET00484595"
+  },
+  "duration": "1 hr 44 mins",
+  "genres": [
+    "Comedy",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/11-offer-et00484595-1770031496.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00484595-suzxvstytr-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Telugu"
+  ],
+  "name": "1+1 Offer",
+  "rating": "UA16",
+  "releaseDate": "2026-02-13",
+  "slug": "1-1-offer",
+  "version": 1
+}

@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_kalivivanam"
+  },
+  "duration": "2 hrs 3 mins",
+  "genres": [
+    "Drama",
+    "Family"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/kalivi-vanam-et00469343-1762234493.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/kalivi-vanam-et00469343-1762234493.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Telugu"
+  ],
+  "name": "Kalivi Vanam",
+  "rating": "UA 7",
+  "releaseDate": "2025-11-21",
+  "slug": "kalivi-vanam",
+  "version": 1
+}

@@ -1,0 +1,37 @@
+{
+  "codes": {
+    "bms": "_t_bhootuaayabhago",
+    "moviesdb": "ET00513152"
+  },
+  "duration": "1 hr 56 mins",
+  "genres": [
+    "Comedy",
+    "Horror",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/bhootu-aaya-bhago-et00513152-1787141147.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00513152-fynrzpznnm-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Bengali"
+  ],
+  "name": "Bhootu Aaya Bhago",
+  "rating": "UA16",
+  "releaseDate": "2026-09-11",
+  "slug": "bhootu-aaya-bhago",
+  "version": 1
+}

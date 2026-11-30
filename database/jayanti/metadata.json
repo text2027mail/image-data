@@ -1,0 +1,33 @@
+{
+  "codes": {
+    "bms": "_t_jayanti"
+  },
+  "duration": "2 hrs 24 mins",
+  "genres": [
+    "Drama",
+    "Social"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/jayanti-et00316434-21-10-2021-12-40-26.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/jayanti-et00316434-21-10-2021-12-40-26.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [],
+  "name": "Jayanti",
+  "rating": "U",
+  "releaseDate": "2021-11-12",
+  "slug": "jayanti",
+  "version": 1
+}

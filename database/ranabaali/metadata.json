@@ -1,0 +1,39 @@
+{
+  "codes": {
+    "bms": "_t_ranabaali",
+    "moviesdb": "ET00483565"
+  },
+  "duration": "2 hrs 58 mins",
+  "genres": [
+    "Action",
+    "Drama",
+    "Period"
+  ],
+  "images": {
+    "landscape": {
+      "derived": true,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/ranabaali-et00483565-1790326156.jpg",
+      "type": "poster-bars",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00483565-ceggkcdgme-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi",
+    "Tamil",
+    "Telugu"
+  ],
+  "name": "Ranabaali",
+  "rating": "UA16",
+  "releaseDate": "2026-09-11",
+  "slug": "ranabaali",
+  "version": 1
+}

@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_irattaiyar",
+    "moviesdb": "ET00501554"
+  },
+  "duration": "1 hr 32 mins",
+  "genres": [
+    "Psychological",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/irattaiyar-et00501554-1780400318.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 486,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00501554-qtutquuvlz-portrait.jpg",
+      "type": "original",
+      "width": 324
+    }
+  },
+  "languages": [
+    "Tamil"
+  ],
+  "name": "Irattaiyar",
+  "rating": "UA16",
+  "releaseDate": "2026-06-05",
+  "slug": "irattaiyar",
+  "version": 1
+}

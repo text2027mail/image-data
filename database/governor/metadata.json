@@ -1,0 +1,37 @@
+{
+  "codes": {
+    "bms": "_t_governor",
+    "moviesdb": "ET00498954"
+  },
+  "duration": "2 hrs 2 mins",
+  "genres": [
+    "Drama",
+    "Historical",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "derived": true,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/governor-et00498954-1778501306.jpg",
+      "type": "poster-bars",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00498954-ybtvrabxeb-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "Governor",
+  "rating": "UA13",
+  "releaseDate": "2026-06-12",
+  "slug": "governor",
+  "version": 1
+}

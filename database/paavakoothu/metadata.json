@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_paavakoothu",
+    "moviesdb": "ET00495720"
+  },
+  "duration": "1 hr 25 mins",
+  "genres": [
+    "Drama",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/paavakoothu-et00495720-1776338539.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 486,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00495720-shrqejrtpk-portrait.jpg",
+      "type": "original",
+      "width": 324
+    }
+  },
+  "languages": [
+    "Tamil"
+  ],
+  "name": "Paavakoothu",
+  "rating": "U",
+  "releaseDate": "2026-04-24",
+  "slug": "paavakoothu",
+  "version": 1
+}

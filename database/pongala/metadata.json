@@ -1,0 +1,38 @@
+{
+  "codes": {
+    "bms": "_t_pongala",
+    "moviesdb": "ET00472785"
+  },
+  "duration": "2 hrs 38 mins",
+  "genres": [
+    "Action",
+    "Comedy",
+    "Drama",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/pongala-et00472785-1764836149.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00472785-rptjyyjgtq-portrait.jpg",
+      "type": "fallback",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Malayalam"
+  ],
+  "name": "Pongala",
+  "rating": "A",
+  "releaseDate": "2025-12-05",
+  "slug": "pongala",
+  "version": 1
+}

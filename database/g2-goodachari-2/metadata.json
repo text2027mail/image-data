@@ -1,0 +1,30 @@
+{
+  "codes": {
+    "moviesdb": "ET00092396"
+  },
+  "duration": null,
+  "genres": [],
+  "images": {
+    "landscape": {
+      "derived": true,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00092396-ebnbldhpcr-portrait.jpg",
+      "type": "poster-bars",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 540,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00092396-ebnbldhpcr-portrait.jpg",
+      "type": "original",
+      "width": 360
+    }
+  },
+  "languages": [],
+  "name": "G2 (Goodachari 2)",
+  "rating": null,
+  "releaseDate": "2027-02-05",
+  "slug": "g2-goodachari-2",
+  "version": 1
+}

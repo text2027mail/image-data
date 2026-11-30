@@ -1,0 +1,39 @@
+{
+  "codes": {
+    "bms": "_t_mohra"
+  },
+  "duration": "2 hrs 57 mins",
+  "genres": [
+    "Action",
+    "Crime",
+    "Drama",
+    "Romantic",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/mohra-et00522331-1791944595.jpg",
+      "type": "fallback",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/mohra-et00522331-1791944595.jpg",
+      "type": "fallback",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Bhojpuri",
+    "Hindi"
+  ],
+  "name": "Mohra (1994)",
+  "rating": "UA",
+  "releaseDate": "1994-07-01",
+  "slug": "mohra-1994",
+  "version": 1
+}

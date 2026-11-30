@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_luttmubarak"
+  },
+  "duration": "2 hrs 10 mins",
+  "genres": [
+    "Crime",
+    "Drama",
+    "Family"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 324,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/lutt-mubarak-et00517757-1789642069.jpg",
+      "type": "original",
+      "width": 576
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/lutt-mubarak-et00517757-1789642069.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Punjabi"
+  ],
+  "name": "Lutt Mubarak",
+  "rating": "U",
+  "releaseDate": "2026-09-25",
+  "slug": "lutt-mubarak",
+  "version": 1
+}

@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_mersal"
+  },
+  "duration": "2 hrs 50 mins",
+  "genres": [
+    "Action",
+    "Fantasy",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/vijay-61-et00058691-20-06-2017-04-42-29.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/vijay-61-et00058691-20-06-2017-04-42-29.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Tamil"
+  ],
+  "name": "Mersal",
+  "rating": "UA",
+  "releaseDate": "2017-10-18",
+  "slug": "mersal",
+  "version": 1
+}

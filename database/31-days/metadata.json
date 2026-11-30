@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_31days"
+  },
+  "duration": "1 hr 58 mins",
+  "genres": [
+    "Comedy",
+    "Horror",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/31-days-et00457744-1754893463.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/31-days-et00457744-1754893463.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Kannada"
+  ],
+  "name": "31 Days",
+  "rating": "A",
+  "releaseDate": "2025-09-05",
+  "slug": "31-days",
+  "version": 1
+}

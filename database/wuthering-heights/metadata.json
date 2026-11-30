@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_wutheringheights",
+    "moviesdb": "ET00461098"
+  },
+  "duration": "2 hrs 18 mins",
+  "genres": [
+    "Drama",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "derived": true,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/wuthering-heights-et00461098-1770370080.jpg",
+      "type": "poster-bars",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00461098-elsqklyhex-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "English"
+  ],
+  "name": "Wuthering Heights",
+  "rating": "A",
+  "releaseDate": "2026-02-13",
+  "slug": "wuthering-heights",
+  "version": 1
+}

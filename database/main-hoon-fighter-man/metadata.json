@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_mainhoonfighterman"
+  },
+  "duration": "2 hrs 27 mins",
+  "genres": [
+    "Action",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/main-hoon-fighter-man-et00122681-30-10-2020-05-06-42.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/main-hoon-fighter-man-et00122681-30-10-2020-05-06-42.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "Main Hoon Fighter Man",
+  "rating": "UA",
+  "releaseDate": "2020-01-03",
+  "slug": "main-hoon-fighter-man",
+  "version": 1
+}

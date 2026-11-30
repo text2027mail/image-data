@@ -1,0 +1,38 @@
+{
+  "codes": {
+    "bms": "_t_ustaadbhagatsingh",
+    "moviesdb": "ET00339939"
+  },
+  "duration": "2 hrs 34 mins",
+  "genres": [
+    "Action",
+    "Comedy",
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/ustaad-bhagat-singh-et00339939-1771925113.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00339939-kaztzbwqax-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Kannada",
+    "Telugu"
+  ],
+  "name": "Ustaad Bhagat Singh",
+  "rating": "UA16",
+  "releaseDate": "2026-03-19",
+  "slug": "ustaad-bhagat-singh",
+  "version": 1
+}

@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_bhaiajisuperhit"
+  },
+  "duration": "2 hrs 13 mins",
+  "genres": [
+    "Action",
+    "Comedy",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 324,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/bhaiyyaji-superhitt-et00010846-17-04-2017-17-53-54.jpg",
+      "type": "original",
+      "width": 576
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/bhaiyyaji-superhitt-et00010846-17-04-2017-17-53-54.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "Bhaiaji Superhit",
+  "rating": "UA",
+  "releaseDate": "2018-11-23",
+  "slug": "bhaiaji-superhit",
+  "version": 1
+}

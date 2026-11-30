@@ -1,0 +1,30 @@
+{
+  "codes": {
+    "moviesdb": "ET00513554"
+  },
+  "duration": null,
+  "genres": [],
+  "images": {
+    "landscape": {
+      "derived": true,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00513554-rzltnsvvwk-portrait.jpg",
+      "type": "poster-bars",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 486,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00513554-rzltnsvvwk-portrait.jpg",
+      "type": "original",
+      "width": 324
+    }
+  },
+  "languages": [],
+  "name": "Mahakavya Shree Ramayan Katha",
+  "rating": null,
+  "releaseDate": "2026-09-25",
+  "slug": "mahakavya-shree-ramayan-katha",
+  "version": 1
+}

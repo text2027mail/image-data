@@ -1,0 +1,37 @@
+{
+  "codes": {
+    "bms": "_t_aatti",
+    "moviesdb": "ET00467722"
+  },
+  "duration": "1 hr 34 mins",
+  "genres": [
+    "Crime",
+    "Period",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/aatti-et00467722-1761116665.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00467722-wmyvepagku-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Tamil"
+  ],
+  "name": "Aatti",
+  "rating": "UA13",
+  "releaseDate": "2026-06-12",
+  "slug": "aatti",
+  "version": 1
+}

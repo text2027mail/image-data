@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_suryaingandhinagar"
+  },
+  "duration": "1 hr 59 mins",
+  "genres": [
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 324,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/surya-in-gandhinagar-et00519025-1790258332.jpg",
+      "type": "original",
+      "width": 576
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/surya-in-gandhinagar-et00519025-1790258332.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Kannada"
+  ],
+  "name": "Surya in Gandhinagar",
+  "rating": "UA 7",
+  "releaseDate": "2026-10-02",
+  "slug": "surya-in-gandhinagar",
+  "version": 1
+}

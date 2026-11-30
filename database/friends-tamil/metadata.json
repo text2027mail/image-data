@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_friends"
+  },
+  "duration": "2 hrs 47 mins",
+  "genres": [
+    "Comedy",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/friends-tamil-et00470952-1763106216.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/friends-tamil-et00470952-1763106216.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Tamil"
+  ],
+  "name": "Friends (Tamil)",
+  "rating": "U",
+  "releaseDate": "2001-01-14",
+  "slug": "friends-tamil",
+  "version": 1
+}

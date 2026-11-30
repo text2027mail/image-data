@@ -1,0 +1,30 @@
+{
+  "codes": {
+    "moviesdb": "ET00513761"
+  },
+  "duration": null,
+  "genres": [],
+  "images": {
+    "landscape": {
+      "derived": true,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00513761-qpcamdlvbe-portrait.jpg",
+      "type": "poster-bars",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00513761-qpcamdlvbe-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [],
+  "name": "Dante",
+  "rating": null,
+  "releaseDate": "2026-11-06",
+  "slug": "dante",
+  "version": 1
+}

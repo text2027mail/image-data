@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_captainprabhakaran"
+  },
+  "duration": "2 hrs 30 mins",
+  "genres": [
+    "Action",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 324,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/captain-prabhakaran-et00458404-1755501927.jpg",
+      "type": "original",
+      "width": 576
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/captain-prabhakaran-et00458404-1755501927.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Tamil"
+  ],
+  "name": "Captain Prabhakaran",
+  "rating": "A",
+  "releaseDate": "1991-04-14",
+  "slug": "captain-prabhakaran",
+  "version": 1
+}

@@ -1,0 +1,38 @@
+{
+  "codes": {
+    "bms": "_t_returntosilenthill",
+    "moviesdb": "ET00489769"
+  },
+  "duration": "1 hr 47 mins",
+  "genres": [
+    "Drama",
+    "Horror",
+    "Mystery",
+    "Psychological"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/return-to-silent-hill-et00489769-1772440494.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 540,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00489769-emahlyfhlm-portrait.jpg",
+      "type": "original",
+      "width": 360
+    }
+  },
+  "languages": [
+    "English"
+  ],
+  "name": "Return to Silent Hill",
+  "rating": "A",
+  "releaseDate": "2026-03-06",
+  "slug": "return-to-silent-hill",
+  "version": 1
+}

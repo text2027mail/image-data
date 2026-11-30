@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_bapacheputachenavim",
+    "moviesdb": "ET00471824"
+  },
+  "duration": "1 hr 39 mins",
+  "genres": [
+    "Drama",
+    "Family"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/bapache-putache-navim-et00471824-1763630881.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00471824-wfkkqsqduk-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Konkani"
+  ],
+  "name": "Bapache Putache Navim",
+  "rating": "UA 7",
+  "releaseDate": "2025-11-21",
+  "slug": "bapache-putache-navim",
+  "version": 1
+}

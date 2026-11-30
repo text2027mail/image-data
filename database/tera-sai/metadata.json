@@ -1,0 +1,30 @@
+{
+  "codes": {
+    "moviesdb": "ET00494213"
+  },
+  "duration": null,
+  "genres": [],
+  "images": {
+    "landscape": {
+      "derived": true,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00494213-qgzzbzpqxj-portrait.jpg",
+      "type": "poster-bars",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 540,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00494213-qgzzbzpqxj-portrait.jpg",
+      "type": "original",
+      "width": 360
+    }
+  },
+  "languages": [],
+  "name": "Tera Sai",
+  "rating": null,
+  "releaseDate": "2027-02-05",
+  "slug": "tera-sai",
+  "version": 1
+}

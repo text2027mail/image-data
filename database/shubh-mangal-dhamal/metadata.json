@@ -1,0 +1,37 @@
+{
+  "codes": {
+    "bms": "_t_shubhmangaldhamal",
+    "moviesdb": "ET00497037"
+  },
+  "duration": "2 hrs 15 mins",
+  "genres": [
+    "Comedy",
+    "Drama",
+    "Family"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 291,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/shubh-mangal-dhamal-et00497037-1777549296.jpg",
+      "type": "original",
+      "width": 518
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 540,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00497037-dyjuhddaez-portrait.jpg",
+      "type": "original",
+      "width": 360
+    }
+  },
+  "languages": [
+    "Gujarati"
+  ],
+  "name": "Shubh Mangal Dhamal",
+  "rating": "UA13",
+  "releaseDate": "2026-05-22",
+  "slug": "shubh-mangal-dhamal",
+  "version": 1
+}

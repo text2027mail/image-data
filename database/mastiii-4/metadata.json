@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_mastiii4"
+  },
+  "duration": "2 hrs 22 mins",
+  "genres": [
+    "Adult",
+    "Comedy"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/mastiii-4-et00464040-1764352224.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/mastiii-4-et00464040-1764352224.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "Mastiii 4",
+  "rating": "A",
+  "releaseDate": "2025-11-21",
+  "slug": "mastiii-4",
+  "version": 1
+}

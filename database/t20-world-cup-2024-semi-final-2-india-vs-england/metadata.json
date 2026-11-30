@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_t20worldcup2024semifinal2indiavsengland"
+  },
+  "duration": "4 hrs ",
+  "genres": [
+    "Screening",
+    "Sports"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/t20-world-cup-2024-india-vs-england-et00402614-1719300726.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/t20-world-cup-2024-india-vs-england-et00402614-1719300726.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "T20 World Cup 2024 - Semi Final 2: India Vs England",
+  "rating": "U",
+  "releaseDate": "2024-06-27",
+  "slug": "t20-world-cup-2024-semi-final-2-india-vs-england",
+  "version": 1
+}

@@ -1,0 +1,38 @@
+{
+  "codes": {
+    "bms": "_t_theeyorkoodam",
+    "moviesdb": "ET00496051"
+  },
+  "duration": "1 hr 55 mins",
+  "genres": [
+    "Crime",
+    "Drama",
+    "Mystery",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 324,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/theeyor-koodam-et00496051-1776672312.jpg",
+      "type": "original",
+      "width": 576
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 540,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00496051-qpzrcdkgmt-portrait.jpg",
+      "type": "original",
+      "width": 360
+    }
+  },
+  "languages": [
+    "Tamil"
+  ],
+  "name": "Theeyor Koodam",
+  "rating": "UA13",
+  "releaseDate": "2026-04-24",
+  "slug": "theeyor-koodam",
+  "version": 1
+}

@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_billa"
+  },
+  "duration": "2 hrs 13 mins",
+  "genres": [
+    "Action",
+    "Crime",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/billa-et00000472-23-05-2017-05-13-09.jpg",
+      "type": "fallback",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/billa-et00000472-23-05-2017-05-13-09.jpg",
+      "type": "fallback",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Tamil"
+  ],
+  "name": "Billa",
+  "rating": "UA",
+  "releaseDate": "2007-12-14",
+  "slug": "billa",
+  "version": 1
+}

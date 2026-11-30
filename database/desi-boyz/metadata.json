@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_desiboyz"
+  },
+  "duration": "2 hrs 2 mins",
+  "genres": [
+    "Action",
+    "Comedy"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/ET00007659.jpg",
+      "type": "fallback",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/ET00007659.jpg",
+      "type": "fallback",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "Desi Boyz",
+  "rating": "A",
+  "releaseDate": "2011-11-25",
+  "slug": "desi-boyz",
+  "version": 1
+}

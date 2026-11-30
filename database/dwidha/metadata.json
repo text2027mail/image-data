@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_dwidha",
+    "moviesdb": "ET00510459"
+  },
+  "duration": "1 hr 39 mins",
+  "genres": [
+    "Drama",
+    "Family"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/dwidha-et00510459-1785826537.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00510459-flawhfpgst-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Marathi"
+  ],
+  "name": "Dwidha",
+  "rating": "UA16",
+  "releaseDate": "2026-09-04",
+  "slug": "dwidha",
+  "version": 1
+}

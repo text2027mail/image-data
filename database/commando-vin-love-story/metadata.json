@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_commandovinlovestory",
+    "moviesdb": "ET00496105"
+  },
+  "duration": "2 hrs 26 mins",
+  "genres": [
+    "Drama",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/commandovin-love-story-et00496105-1776676139.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 540,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00496105-ctvpjuxccw-portrait.jpg",
+      "type": "original",
+      "width": 360
+    }
+  },
+  "languages": [
+    "Tamil"
+  ],
+  "name": "Commando Vin Love Story",
+  "rating": "UA13",
+  "releaseDate": "2026-04-24",
+  "slug": "commando-vin-love-story",
+  "version": 1
+}

@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_sabsebadamawali"
+  },
+  "duration": "2 hrs 40 mins",
+  "genres": [
+    "Drama",
+    "Romantic",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/sabse-bada-mawali-et00099475-22-12-2020-05-30-33.jpg",
+      "type": "fallback",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/sabse-bada-mawali-et00099475-22-12-2020-05-30-33.jpg",
+      "type": "fallback",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "Sabse Bada Mawali",
+  "rating": "UA",
+  "releaseDate": "1996-01-01",
+  "slug": "sabse-bada-mawali",
+  "version": 1
+}

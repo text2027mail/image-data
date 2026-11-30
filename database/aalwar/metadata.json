@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_aalwar"
+  },
+  "duration": "2 hrs 37 mins",
+  "genres": [
+    "Action",
+    "Drama",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/aalwar-et00496904-1777278926.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/aalwar-et00496904-1777278926.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Tamil"
+  ],
+  "name": "Aalwar",
+  "rating": "UA",
+  "releaseDate": "2007-01-12",
+  "slug": "aalwar",
+  "version": 1
+}

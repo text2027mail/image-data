@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_dabangips"
+  },
+  "duration": "2 hrs 25 mins",
+  "genres": [
+    "Action",
+    "Crime",
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 261,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/dabang-ips-et00307201-02-08-2021-03-55-55.jpg",
+      "type": "original",
+      "width": 466
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/dabang-ips-et00307201-02-08-2021-03-55-55.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "Dabang IPS",
+  "rating": "UA",
+  "releaseDate": "2021-02-26",
+  "slug": "dabang-ips",
+  "version": 1
+}

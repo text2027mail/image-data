@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_pennucase",
+    "moviesdb": "ET00480747"
+  },
+  "duration": "1 hr 52 mins",
+  "genres": [
+    "Comedy",
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/pennu-case-et00480747-1767857440.jpg",
+      "type": "fallback",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00480747-ggardherlu-portrait.jpg",
+      "type": "fallback",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Malayalam"
+  ],
+  "name": "Pennu Case",
+  "rating": "U",
+  "releaseDate": "2026-01-10",
+  "slug": "pennu-case",
+  "version": 1
+}

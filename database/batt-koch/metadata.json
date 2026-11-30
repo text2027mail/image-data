@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_battkoch",
+    "moviesdb": "ET00489940"
+  },
+  "duration": "1 hr 13 mins",
+  "genres": [
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "derived": true,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/batt-koch-et00489940-1772516720.jpg",
+      "type": "poster-bars",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00489940-cjarndtpvv-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Kashmiri"
+  ],
+  "name": "Batt Koch",
+  "rating": "U",
+  "releaseDate": "2026-03-07",
+  "slug": "batt-koch",
+  "version": 1
+}

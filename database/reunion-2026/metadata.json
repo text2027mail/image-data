@@ -1,0 +1,30 @@
+{
+  "codes": {
+    "moviesdb": "ET00510068"
+  },
+  "duration": null,
+  "genres": [],
+  "images": {
+    "landscape": {
+      "derived": true,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00510068-svdxwlnyuf-portrait.jpg",
+      "type": "poster-bars",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 437,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00510068-svdxwlnyuf-portrait.jpg",
+      "type": "original",
+      "width": 291
+    }
+  },
+  "languages": [],
+  "name": "Reunion (2026)",
+  "rating": null,
+  "releaseDate": "2026-12-31",
+  "slug": "reunion-2026",
+  "version": 1
+}

@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_eyewitnesstoanationfivedecadesonemagazine"
+  },
+  "duration": "2 hrs 44 mins",
+  "genres": [
+    "Documentary"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/eyewitness-to-a-nation-five-decades-one-magazine-et00509043-1784955622.jpg",
+      "type": "fallback",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/eyewitness-to-a-nation-five-decades-one-magazine-et00509043-1784955622.jpg",
+      "type": "fallback",
+      "width": 400
+    }
+  },
+  "languages": [
+    "English"
+  ],
+  "name": "Eyewitness to a Nation Five Decades One Magazine",
+  "rating": "UA13",
+  "releaseDate": "2026-08-07",
+  "slug": "eyewitness-to-a-nation-five-decades-one-magazine",
+  "version": 1
+}

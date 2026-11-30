@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_black"
+  },
+  "duration": "1 hr 58 mins",
+  "genres": [
+    "Horror",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/black-et00414825-1728127305.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/black-et00414825-1728127305.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Tamil"
+  ],
+  "name": "Black",
+  "rating": "UA",
+  "releaseDate": "2024-10-11",
+  "slug": "black",
+  "version": 1
+}

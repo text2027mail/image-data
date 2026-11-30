@@ -1,0 +1,37 @@
+{
+  "codes": {
+    "bms": "_t_kadaknath",
+    "moviesdb": "ET00499692"
+  },
+  "duration": "2 hrs 12 mins",
+  "genres": [
+    "Crime",
+    "Mystery",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "derived": true,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/kadaknath-et00499692-1781509541.jpg",
+      "type": "poster-bars",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00499692-bkjtyhclkb-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Gujarati"
+  ],
+  "name": "Kadaknath",
+  "rating": "A",
+  "releaseDate": "2026-06-26",
+  "slug": "kadaknath",
+  "version": 1
+}

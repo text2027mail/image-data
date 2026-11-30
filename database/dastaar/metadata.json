@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_dastaar",
+    "moviesdb": "ET00499898"
+  },
+  "duration": "2 hrs 25 mins",
+  "genres": [
+    "Action",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/dastaar-et00499898-1779168931.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00499898-svuflxfhks-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Punjabi"
+  ],
+  "name": "Dastaar",
+  "rating": "A",
+  "releaseDate": "2026-07-17",
+  "slug": "dastaar",
+  "version": 1
+}

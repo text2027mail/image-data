@@ -1,0 +1,37 @@
+{
+  "codes": {
+    "bms": "_t_jouboneamonikore2",
+    "moviesdb": "ET00478646"
+  },
+  "duration": "2 hrs 52 mins",
+  "genres": [
+    "Drama",
+    "Family",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 324,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/joubone-amoni-kore-2-et00478646-1766740752.jpg",
+      "type": "original",
+      "width": 576
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00478646-cwukwxwjcu-portrait.jpg",
+      "type": "fallback",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Assamese"
+  ],
+  "name": "Joubone Amoni Kore 2",
+  "rating": "UA13",
+  "releaseDate": "2026-01-02",
+  "slug": "joubone-amoni-kore-2",
+  "version": 1
+}

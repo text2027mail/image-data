@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_newzealandvssrilankasuper8t20wc2026",
+    "moviesdb": "ET00488152"
+  },
+  "duration": "4 hrs ",
+  "genres": [
+    "Sports"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/new-zealand-vs-sri-lanka-super-8-t20-wc-2026-et00488153-1771506303.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00488152-stgtaneuxy-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "English",
+    "Hindi"
+  ],
+  "name": "New Zealand vs Sri Lanka: Super 8: T20 WC 2026",
+  "rating": "U",
+  "releaseDate": "2026-02-25",
+  "slug": "new-zealand-vs-sri-lanka-super-8-t20-wc-2026",
+  "version": 1
+}

@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_magudam",
+    "moviesdb": "ET00504560"
+  },
+  "duration": "3 hrs 5 mins",
+  "genres": [
+    "Action",
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 324,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/magudam-et00504560-1782305182.jpg",
+      "type": "original",
+      "width": 576
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 486,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00504560-tymeramwwy-portrait.jpg",
+      "type": "original",
+      "width": 324
+    }
+  },
+  "languages": [
+    "Tamil"
+  ],
+  "name": "Magudam",
+  "rating": "UA16",
+  "releaseDate": "2026-08-14",
+  "slug": "magudam",
+  "version": 1
+}

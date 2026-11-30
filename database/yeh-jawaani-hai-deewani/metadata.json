@@ -1,0 +1,37 @@
+{
+  "codes": {
+    "bms": "_t_yehjawaanihaideewani"
+  },
+  "duration": "2 hrs 41 mins",
+  "genres": [
+    "Comedy",
+    "Drama",
+    "Musical",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 324,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/yeh-jawaani-hai-deewani-et00012104-09-11-2020-02-58-18.jpg",
+      "type": "original",
+      "width": 576
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/yeh-jawaani-hai-deewani-et00012104-09-11-2020-02-58-18.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "Yeh Jawaani Hai Deewani",
+  "rating": "UA",
+  "releaseDate": "2013-05-31",
+  "slug": "yeh-jawaani-hai-deewani",
+  "version": 1
+}

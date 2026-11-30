@@ -1,0 +1,30 @@
+{
+  "codes": {
+    "moviesdb": "ET00128259"
+  },
+  "duration": null,
+  "genres": [],
+  "images": {
+    "landscape": {
+      "derived": true,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00128259-tcwwgquwsf-portrait.jpg",
+      "type": "poster-bars",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 486,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00128259-tcwwgquwsf-portrait.jpg",
+      "type": "original",
+      "width": 324
+    }
+  },
+  "languages": [],
+  "name": "Hobuchandra Raja Gobuchandra Mantri",
+  "rating": null,
+  "releaseDate": null,
+  "slug": "hobuchandra-raja-gobuchandra-mantri",
+  "version": 1
+}

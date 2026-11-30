@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_satya"
+  },
+  "duration": "2 hrs 39 mins",
+  "genres": [
+    "Action",
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 324,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/satya-et00054549-09-03-2017-05-39-11.jpg",
+      "type": "original",
+      "width": 576
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/satya-et00054549-09-03-2017-05-39-11.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Bhojpuri"
+  ],
+  "name": "Satya (Bhojpuri)",
+  "rating": "A",
+  "releaseDate": "2017-03-10",
+  "slug": "satya-bhojpuri",
+  "version": 1
+}

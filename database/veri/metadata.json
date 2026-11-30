@@ -1,0 +1,37 @@
+{
+  "codes": {
+    "bms": "_t_veri",
+    "moviesdb": "ET00490155"
+  },
+  "duration": "1 hr 29 mins",
+  "genres": [
+    "Crime",
+    "Psychological",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "derived": true,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/veri-et00490155-1772624933.jpg",
+      "type": "poster-bars",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00490155-xlfxhgsywh-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Malayalam"
+  ],
+  "name": "Veri",
+  "rating": "A",
+  "releaseDate": "2026-03-06",
+  "slug": "veri",
+  "version": 1
+}

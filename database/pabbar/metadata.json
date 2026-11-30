@@ -1,0 +1,30 @@
+{
+  "codes": {
+    "moviesdb": "ET00445625"
+  },
+  "duration": null,
+  "genres": [],
+  "images": {
+    "landscape": {
+      "derived": true,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00445625-nveeyqjsxe-portrait.jpg",
+      "type": "poster-bars",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 486,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00445625-nveeyqjsxe-portrait.jpg",
+      "type": "original",
+      "width": 324
+    }
+  },
+  "languages": [],
+  "name": "Pabbar",
+  "rating": null,
+  "releaseDate": "2026-12-11",
+  "slug": "pabbar",
+  "version": 1
+}

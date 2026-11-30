@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_shankardadambbs"
+  },
+  "duration": "2 hrs 52 mins",
+  "genres": [
+    "Comedy",
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/shankar-dada-mbbs-et00374369-1698403907.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/shankar-dada-mbbs-et00374369-1698403907.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Telugu"
+  ],
+  "name": "Shankar Dada MBBS",
+  "rating": "U",
+  "releaseDate": "2004-10-15",
+  "slug": "shankar-dada-mbbs",
+  "version": 1
+}

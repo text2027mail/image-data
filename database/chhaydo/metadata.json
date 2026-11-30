@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_chhaydo"
+  },
+  "duration": "1 hr 43 mins",
+  "genres": [
+    "Drama",
+    "Family"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 291,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/chhaydo-et00517977-1789732468.jpg",
+      "type": "original",
+      "width": 518
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/chhaydo-et00517977-1789732468.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Gujarati"
+  ],
+  "name": "Chhaydo",
+  "rating": "UA13",
+  "releaseDate": "2026-09-18",
+  "slug": "chhaydo",
+  "version": 1
+}

@@ -1,0 +1,37 @@
+{
+  "codes": {
+    "bms": "_t_kaantha"
+  },
+  "duration": "2 hrs 43 mins",
+  "genres": [
+    "Drama",
+    "Period",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/kaantha-et00432079-1762856757.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/kaantha-et00432079-1762856757.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Tamil",
+    "Telugu"
+  ],
+  "name": "Kaantha",
+  "rating": "UA13",
+  "releaseDate": "2025-11-14",
+  "slug": "kaantha",
+  "version": 1
+}

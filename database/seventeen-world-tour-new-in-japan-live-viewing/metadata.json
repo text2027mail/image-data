@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_seventeenworldtournewinjapanliveviewing",
+    "moviesdb": "ET00470612"
+  },
+  "duration": "3 hrs 30 mins",
+  "genres": [
+    "Musical"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/seventeen-world-tour-in-japan-live-viewing-et00470612-1762931009.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00470612-jnqyekujyl-portrait.jpg",
+      "type": "fallback",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Korean"
+  ],
+  "name": "Seventeen World Tour New in Japan: Live Viewing",
+  "rating": "UA13",
+  "releaseDate": "2025-11-29",
+  "slug": "seventeen-world-tour-new-in-japan-live-viewing",
+  "version": 1
+}

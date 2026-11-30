@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_autograph"
+  },
+  "duration": "2 hrs 48 mins",
+  "genres": [
+    "Drama",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/autograph-2004-et00470415-1762847300.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/autograph-2004-et00470415-1762847300.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Tamil"
+  ],
+  "name": "Autograph (2004)",
+  "rating": "U",
+  "releaseDate": "2004-02-14",
+  "slug": "autograph-2004",
+  "version": 1
+}

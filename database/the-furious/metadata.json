@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_thefurious",
+    "moviesdb": "ET00501983"
+  },
+  "duration": "1 hr 53 mins",
+  "genres": [
+    "Action",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "derived": true,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/the-furious-et00501983-1780658164.jpg",
+      "type": "poster-bars",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00501983-pghdljkqhr-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "English"
+  ],
+  "name": "The Furious",
+  "rating": "A",
+  "releaseDate": "2026-06-19",
+  "slug": "the-furious",
+  "version": 1
+}

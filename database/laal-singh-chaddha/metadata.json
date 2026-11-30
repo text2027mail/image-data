@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_laalsinghchaddha"
+  },
+  "duration": "2 hrs 45 mins",
+  "genres": [
+    "Comedy",
+    "Drama",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/laal-singh-chaddha-et00098735-1658747608.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/laal-singh-chaddha-et00098735-1658747608.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "Laal Singh Chaddha",
+  "rating": "UA",
+  "releaseDate": "2022-08-11",
+  "slug": "laal-singh-chaddha",
+  "version": 1
+}

@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_kumki2"
+  },
+  "duration": "2 hrs 14 mins",
+  "genres": [
+    "Adventure",
+    "Drama",
+    "Musical"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/kumki-2-et00064310-1762857999.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/kumki-2-et00064310-1762857999.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Tamil"
+  ],
+  "name": "Kumki 2",
+  "rating": "U",
+  "releaseDate": "2025-11-14",
+  "slug": "kumki-2",
+  "version": 1
+}

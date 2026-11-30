@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_jaws"
+  },
+  "duration": "2 hrs 1 min",
+  "genres": [
+    "Adventure",
+    "Drama",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/jaws-et00065663-1773139998.jpg",
+      "type": "fallback",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/jaws-et00065663-1773139998.jpg",
+      "type": "fallback",
+      "width": 400
+    }
+  },
+  "languages": [
+    "English"
+  ],
+  "name": "Jaws",
+  "rating": "A",
+  "releaseDate": "1975-06-20",
+  "slug": "jaws",
+  "version": 1
+}

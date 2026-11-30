@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_ramanikalyanam",
+    "moviesdb": "ET00498415"
+  },
+  "duration": "2 hrs 6 mins",
+  "genres": [
+    "Drama",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/ramani-kalyanam-et00498415-1778132391.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 540,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00498415-mnykszgudb-portrait.jpg",
+      "type": "original",
+      "width": 360
+    }
+  },
+  "languages": [
+    "Telugu"
+  ],
+  "name": "Ramani Kalyanam",
+  "rating": "UA 7",
+  "releaseDate": "2026-05-22",
+  "slug": "ramani-kalyanam",
+  "version": 1
+}

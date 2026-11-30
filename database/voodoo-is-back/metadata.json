@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_voodooisback"
+  },
+  "duration": "1 hr 51 mins",
+  "genres": [
+    "Horror"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/voodoo-is-back-et00386745-1707556339.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/voodoo-is-back-et00386745-1707556339.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Telugu"
+  ],
+  "name": "Voodoo is Back",
+  "rating": "A",
+  "releaseDate": "2024-02-16",
+  "slug": "voodoo-is-back",
+  "version": 1
+}

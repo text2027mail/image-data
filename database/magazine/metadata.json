@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_magazine"
+  },
+  "duration": "1 hr 50 mins",
+  "genres": [
+    "Comedy",
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/magazine-et00515802-1788594528.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/magazine-et00515802-1788594528.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Marathi"
+  ],
+  "name": "Magazine",
+  "rating": "U",
+  "releaseDate": "2026-10-23",
+  "slug": "magazine",
+  "version": 1
+}

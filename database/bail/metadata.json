@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_bail"
+  },
+  "duration": "2 hrs 38 mins",
+  "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/bail-et00517163-1789301571.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/bail-et00517163-1789301571.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Kannada"
+  ],
+  "name": "Bail",
+  "rating": "UA16",
+  "releaseDate": "2026-10-02",
+  "slug": "bail",
+  "version": 1
+}

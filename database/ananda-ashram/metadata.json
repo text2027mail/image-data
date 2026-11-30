@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_anandaashram"
+  },
+  "duration": "2 hrs 37 mins",
+  "genres": [
+    "Drama",
+    "Family"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 324,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/ananda-ashram-et00509620-1785310581.jpg",
+      "type": "original",
+      "width": 576
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/ananda-ashram-et00509620-1785310581.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Bengali"
+  ],
+  "name": "Ananda Ashram",
+  "rating": "UA13",
+  "releaseDate": "2026-07-31",
+  "slug": "ananda-ashram",
+  "version": 1
+}

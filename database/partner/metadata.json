@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_partner"
+  },
+  "duration": "2 hrs 23 mins",
+  "genres": [
+    "Comedy",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 324,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/partner-et00000028-1722508494.jpg",
+      "type": "original",
+      "width": 576
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/partner-et00000028-1722508494.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "Partner",
+  "rating": "UA",
+  "releaseDate": "2007-07-20",
+  "slug": "partner",
+  "version": 1
+}

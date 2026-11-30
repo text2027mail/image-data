@@ -1,0 +1,30 @@
+{
+  "codes": {
+    "moviesdb": "ET00473671"
+  },
+  "duration": null,
+  "genres": [],
+  "images": {
+    "landscape": {
+      "derived": true,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00473671-rsjmmwmexf-portrait.jpg",
+      "type": "poster-bars",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00473671-rsjmmwmexf-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [],
+  "name": "Two People in One Life and Dog",
+  "rating": null,
+  "releaseDate": "2025-12-03",
+  "slug": "two-people-in-one-life-and-dog",
+  "version": 1
+}

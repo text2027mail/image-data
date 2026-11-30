@@ -1,0 +1,38 @@
+{
+  "codes": {
+    "bms": "_t_drishyam2"
+  },
+  "duration": "2 hrs 20 mins",
+  "genres": [
+    "Crime",
+    "Drama",
+    "Mystery",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/drishyam-2-malayalam-et00494390-1775557861.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/drishyam-2-malayalam-et00494390-1775557861.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi",
+    "Malayalam"
+  ],
+  "name": "Drishyam 2",
+  "rating": "UA",
+  "releaseDate": "2022-11-18",
+  "slug": "drishyam-2",
+  "version": 1
+}

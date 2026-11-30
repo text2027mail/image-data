@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_mittideputt"
+  },
+  "duration": "2 hrs 19 mins",
+  "genres": [
+    "Action",
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/mitt-de-putt-et00514373-1787822745.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/mitt-de-putt-et00514373-1787822745.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Punjabi"
+  ],
+  "name": "Mitti De Putt",
+  "rating": "A",
+  "releaseDate": "2026-09-18",
+  "slug": "mitti-de-putt",
+  "version": 1
+}

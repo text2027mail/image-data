@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_bala369"
+  },
+  "duration": "2 hrs 9 mins",
+  "genres": [
+    "Comedy",
+    "Drama",
+    "Fantasy"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 291,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/bala-369-atajani-kanche-et00526279-1794662117.jpg",
+      "type": "original",
+      "width": 518
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/bala-369-atajani-kanche-et00526279-1794662117.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Telugu"
+  ],
+  "name": "Bala 369 (Atajani Kanche)",
+  "rating": "UA16",
+  "releaseDate": "2026-11-27",
+  "slug": "bala-369-atajani-kanche",
+  "version": 1
+}

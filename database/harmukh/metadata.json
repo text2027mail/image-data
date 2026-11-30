@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_harmukh"
+  },
+  "duration": "1 hr 52 mins",
+  "genres": [
+    "Drama",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/harmukh-et00462257-1757599328.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/harmukh-et00462257-1757599328.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Kashmiri"
+  ],
+  "name": "Harmukh",
+  "rating": "U",
+  "releaseDate": "2025-09-12",
+  "slug": "harmukh",
+  "version": 1
+}

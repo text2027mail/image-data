@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_sarvantaryami"
+  },
+  "duration": "1 hr 45 mins",
+  "genres": [
+    "Drama",
+    "Social"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 324,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/sarvantaryami-et00505647-1784112396.jpg",
+      "type": "original",
+      "width": 576
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/sarvantaryami-et00505647-1784112396.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Kannada"
+  ],
+  "name": "Sarvantaryami",
+  "rating": "UA 7",
+  "releaseDate": "2026-07-17",
+  "slug": "sarvantaryami",
+  "version": 1
+}

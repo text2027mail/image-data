@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_dildeewanahogaya"
+  },
+  "duration": "2 hrs 16 mins",
+  "genres": [
+    "Drama",
+    "Family",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/dil-deewana-ho-gaya-et00507494-1784016600.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/dil-deewana-ho-gaya-et00507494-1784016600.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "Dil Deewana Ho Gaya",
+  "rating": "UA13",
+  "releaseDate": "2026-07-31",
+  "slug": "dil-deewana-ho-gaya",
+  "version": 1
+}

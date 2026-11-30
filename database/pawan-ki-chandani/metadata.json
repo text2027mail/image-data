@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_pawankichandani"
+  },
+  "duration": "2 hrs 6 mins",
+  "genres": [
+    "Action",
+    "Drama",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 324,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/pawan-ki-chandani-et00456781-1754290433.jpg",
+      "type": "original",
+      "width": 576
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/pawan-ki-chandani-et00456781-1754290433.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Bhojpuri"
+  ],
+  "name": "Pawan Ki Chandani",
+  "rating": "UA",
+  "releaseDate": "2025-08-08",
+  "slug": "pawan-ki-chandani",
+  "version": 1
+}

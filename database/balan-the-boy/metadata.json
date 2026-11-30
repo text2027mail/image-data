@@ -1,0 +1,42 @@
+{
+  "codes": {
+    "bms": "_t_balantheboy",
+    "moviesdb": "ET00502388"
+  },
+  "duration": "2 hrs 27 mins",
+  "genres": [
+    "Drama",
+    "Mystery",
+    "Psychological",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/balan-the-boy-et00502388-1780988940.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00502388-dquhdbdzrw-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi",
+    "Kannada",
+    "Malayalam",
+    "Tamil",
+    "Telugu"
+  ],
+  "name": "Balan: The Boy",
+  "rating": "UA16",
+  "releaseDate": "2026-06-19",
+  "slug": "balan-the-boy",
+  "version": 1
+}

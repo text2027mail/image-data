@@ -1,0 +1,30 @@
+{
+  "codes": {
+    "moviesdb": "ET00514186"
+  },
+  "duration": null,
+  "genres": [],
+  "images": {
+    "landscape": {
+      "derived": true,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00514186-jwwymfdtxl-portrait.jpg",
+      "type": "poster-bars",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 540,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00514186-jwwymfdtxl-portrait.jpg",
+      "type": "original",
+      "width": 360
+    }
+  },
+  "languages": [],
+  "name": "Moodar Koodam 2: Mission Possible",
+  "rating": null,
+  "releaseDate": null,
+  "slug": "moodar-koodam-2-mission-possible",
+  "version": 1
+}

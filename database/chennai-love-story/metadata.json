@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_chennailovestory",
+    "moviesdb": "ET00448417"
+  },
+  "duration": "2 hrs 59 mins",
+  "genres": [
+    "Drama",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/chennai-love-story-et00448417-1749016924.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00448417-gkrnmsvmac-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Telugu"
+  ],
+  "name": "Chennai Love Story",
+  "rating": "UA13",
+  "releaseDate": "2026-07-24",
+  "slug": "chennai-love-story",
+  "version": 1
+}

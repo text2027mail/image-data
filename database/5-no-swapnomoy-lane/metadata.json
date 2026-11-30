@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_5noswapnomoylane"
+  },
+  "duration": "2 hrs 6 mins",
+  "genres": [
+    "Drama",
+    "Family"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 324,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/5-no-swapnomoy-lane-et00418343-1733488496.jpg",
+      "type": "original",
+      "width": 576
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/5-no-swapnomoy-lane-et00418343-1733488496.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Bengali"
+  ],
+  "name": "5 No. Swapnomoy Lane",
+  "rating": "UA 7",
+  "releaseDate": "2024-12-20",
+  "slug": "5-no-swapnomoy-lane",
+  "version": 1
+}

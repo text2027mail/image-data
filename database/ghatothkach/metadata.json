@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_ghatothkach"
+  },
+  "duration": "1 hr 40 mins",
+  "genres": [
+    "Animation"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 324,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/ghatothkach-et00000114-1769069483.jpg",
+      "type": "original",
+      "width": 576
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/ghatothkach-et00000114-1769069483.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "Ghatothkach",
+  "rating": "U",
+  "releaseDate": "2008-05-23",
+  "slug": "ghatothkach",
+  "version": 1
+}

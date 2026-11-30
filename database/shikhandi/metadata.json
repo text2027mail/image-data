@@ -1,0 +1,37 @@
+{
+  "codes": {
+    "bms": "_t_shikhandi",
+    "moviesdb": "ET00497453"
+  },
+  "duration": "2 hrs 18 mins",
+  "genres": [
+    "Adventure",
+    "Fantasy",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 324,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/shikhandi-et00497453-1777533650.jpg",
+      "type": "original",
+      "width": 576
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 540,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00497453-xdjukmgbnf-portrait.jpg",
+      "type": "original",
+      "width": 360
+    }
+  },
+  "languages": [
+    "Kannada"
+  ],
+  "name": "Shikhandi",
+  "rating": "UA16",
+  "releaseDate": "2026-05-15",
+  "slug": "shikhandi",
+  "version": 1
+}

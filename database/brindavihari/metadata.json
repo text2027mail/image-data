@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_brindavihari"
+  },
+  "duration": "2 hrs 39 mins",
+  "genres": [
+    "Drama",
+    "Musical",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 291,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/brindavihari-et00520736-1791197034.jpg",
+      "type": "original",
+      "width": 518
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/brindavihari-et00520736-1791197034.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Kannada"
+  ],
+  "name": "Brindavihari",
+  "rating": "UA16",
+  "releaseDate": "2026-11-20",
+  "slug": "brindavihari",
+  "version": 1
+}

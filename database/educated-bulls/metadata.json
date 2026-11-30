@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_educatedbulls",
+    "moviesdb": "ET00498504"
+  },
+  "duration": "2 hrs 9 mins",
+  "genres": [
+    "Comedy",
+    "Social"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 261,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/educated-bulls-et00498504-1778138696.jpg",
+      "type": "original",
+      "width": 466
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 437,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00498504-wfzrrmmfzv-portrait.jpg",
+      "type": "original",
+      "width": 291
+    }
+  },
+  "languages": [
+    "Kannada"
+  ],
+  "name": "Educated Bulls",
+  "rating": "UA16",
+  "releaseDate": "2026-06-19",
+  "slug": "educated-bulls",
+  "version": 1
+}

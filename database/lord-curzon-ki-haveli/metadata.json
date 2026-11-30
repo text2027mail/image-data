@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_lordcurzonkihaveli"
+  },
+  "duration": "1 hr 48 mins",
+  "genres": [
+    "Comedy",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/lord-curzon-ki-haveli-et00393565-1758528663.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/lord-curzon-ki-haveli-et00393565-1758528663.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "Lord Curzon Ki Haveli",
+  "rating": "A",
+  "releaseDate": "2025-10-10",
+  "slug": "lord-curzon-ki-haveli",
+  "version": 1
+}

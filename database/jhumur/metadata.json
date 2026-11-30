@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_jhumur"
+  },
+  "duration": "2 hrs 7 mins",
+  "genres": [
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/jhumur-et00429210-1736944990.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/jhumur-et00429210-1736944990.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Bengali"
+  ],
+  "name": "Jhumur",
+  "rating": "UA16",
+  "releaseDate": "2025-01-17",
+  "slug": "jhumur",
+  "version": 1
+}

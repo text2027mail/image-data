@@ -1,0 +1,39 @@
+{
+  "codes": {
+    "bms": "_t_mahendragirivarahi",
+    "moviesdb": "ET00434922"
+  },
+  "duration": "2 hrs 34 mins",
+  "genres": [
+    "Action",
+    "Adventure",
+    "Mythological",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "derived": true,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/mahendragiri-varahi-et00434922-1740136975.jpg",
+      "type": "poster-bars",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00434922-xauqycehem-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi",
+    "Telugu"
+  ],
+  "name": "Mahendragiri Varahi",
+  "rating": "UA16",
+  "releaseDate": "2026-09-11",
+  "slug": "mahendragiri-varahi",
+  "version": 1
+}

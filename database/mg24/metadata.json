@@ -1,0 +1,37 @@
+{
+  "codes": {
+    "bms": "_t_mg24",
+    "moviesdb": "ET00487144"
+  },
+  "duration": "1 hr 50 mins",
+  "genres": [
+    "Crime",
+    "Suspense",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 324,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/mg24-et00487144-1770982517.jpg",
+      "type": "original",
+      "width": 576
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00487144-stpclmvuhu-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Tamil"
+  ],
+  "name": "MG24",
+  "rating": "UA13",
+  "releaseDate": "2026-02-20",
+  "slug": "mg24",
+  "version": 1
+}

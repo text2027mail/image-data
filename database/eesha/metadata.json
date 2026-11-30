@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_eesha",
+    "moviesdb": "ET00474800"
+  },
+  "duration": "2 hrs 7 mins",
+  "genres": [
+    "Horror",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/eesha-et00474800-1765179116.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00474800-axldramvlb-portrait.jpg",
+      "type": "fallback",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Telugu"
+  ],
+  "name": "Eesha",
+  "rating": "A",
+  "releaseDate": "2025-12-25",
+  "slug": "eesha",
+  "version": 1
+}

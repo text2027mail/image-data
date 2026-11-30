@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_okkachuputho"
+  },
+  "duration": "2 hrs 2 mins",
+  "genres": [
+    "Drama",
+    "Family",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 324,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/okka-chuputho-et00516371-1788925891.jpg",
+      "type": "original",
+      "width": 576
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/okka-chuputho-et00516371-1788925891.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Telugu"
+  ],
+  "name": "Okka Chuputho",
+  "rating": "UA13",
+  "releaseDate": "2026-09-18",
+  "slug": "okka-chuputho",
+  "version": 1
+}

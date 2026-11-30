@@ -1,0 +1,30 @@
+{
+  "codes": {
+    "moviesdb": "ET00526492"
+  },
+  "duration": null,
+  "genres": [],
+  "images": {
+    "landscape": {
+      "derived": true,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526492-zbdnqdwbgx-portrait.jpg",
+      "type": "poster-bars",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526492-zbdnqdwbgx-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [],
+  "name": "Pyaade",
+  "rating": null,
+  "releaseDate": "2026-12-11",
+  "slug": "pyaade",
+  "version": 1
+}

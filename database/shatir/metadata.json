@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_shatir"
+  },
+  "duration": "2 hrs 5 mins",
+  "genres": [
+    "Crime",
+    "Drama",
+    "Suspense"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/shatir-et00505234-1782730131.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/shatir-et00505234-1782730131.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Gujarati"
+  ],
+  "name": "Shatir",
+  "rating": "UA13",
+  "releaseDate": "2026-07-17",
+  "slug": "shatir",
+  "version": 1
+}

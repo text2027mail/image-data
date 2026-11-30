@@ -1,0 +1,37 @@
+{
+  "codes": {
+    "bms": "_t_nukkadnaatak",
+    "moviesdb": "ET00482026"
+  },
+  "duration": "1 hr 48 mins",
+  "genres": [
+    "Comedy",
+    "Drama",
+    "Social"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/nukkad-naatak-et00482026-1770632281.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00482026-jjrbejkglf-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "Nukkad Naatak",
+  "rating": "UA16",
+  "releaseDate": "2026-02-27",
+  "slug": "nukkad-naatak",
+  "version": 1
+}

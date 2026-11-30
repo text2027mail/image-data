@@ -1,0 +1,40 @@
+{
+  "codes": {
+    "bms": "_t_guardiansthesuperheroes"
+  },
+  "duration": "1 hr 29 mins",
+  "genres": [
+    "Action",
+    "Adventure",
+    "Sci-Fi",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/guardians-the-superheroes-et00053755-1769754860.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/guardians-the-superheroes-et00053755-1769754860.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "English",
+    "Hindi",
+    "Tamil",
+    "Telugu"
+  ],
+  "name": "Guardians The Superheroes",
+  "rating": "UA",
+  "releaseDate": "2017-02-24",
+  "slug": "guardians-the-superheroes",
+  "version": 1
+}

@@ -1,0 +1,38 @@
+{
+  "codes": {
+    "bms": "_t_carryonjatta4",
+    "moviesdb": "ET00374796"
+  },
+  "duration": "2 hrs 22 mins",
+  "genres": [
+    "Comedy",
+    "Drama",
+    "Family",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/carry-on-jatta-4-et00374796-1782126402.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 486,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00374796-rlsmcpzuhq-portrait.jpg",
+      "type": "original",
+      "width": 324
+    }
+  },
+  "languages": [
+    "Punjabi"
+  ],
+  "name": "Carry on Jatta 4",
+  "rating": "UA13",
+  "releaseDate": "2026-06-26",
+  "slug": "carry-on-jatta-4",
+  "version": 1
+}

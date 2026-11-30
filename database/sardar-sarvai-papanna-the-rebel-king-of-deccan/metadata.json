@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_sardarsarvaipapannatherebelkingofdeccan"
+  },
+  "duration": "2 hrs 25 mins",
+  "genres": [
+    "Action",
+    "Drama",
+    "Historical"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/sardar-sarvai-papanna--the-rebel-king-of-deccan-et00513219-1787142252.jpg",
+      "type": "fallback",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/sardar-sarvai-papanna--the-rebel-king-of-deccan-et00513219-1787142252.jpg",
+      "type": "fallback",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Telugu"
+  ],
+  "name": "Sardar Sarvai Papanna - The Rebel King of Deccan",
+  "rating": "UA13",
+  "releaseDate": "2026-08-21",
+  "slug": "sardar-sarvai-papanna-the-rebel-king-of-deccan",
+  "version": 1
+}

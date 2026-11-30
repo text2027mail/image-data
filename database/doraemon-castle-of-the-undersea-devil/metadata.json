@@ -1,0 +1,41 @@
+{
+  "codes": {
+    "bms": "_t_doraemoncastleoftheunderseadevil",
+    "moviesdb": "ET00507337"
+  },
+  "duration": "1 hr 41 mins",
+  "genres": [
+    "Adventure",
+    "Animation",
+    "Comedy",
+    "Family",
+    "Fantasy"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 261,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/doraemon-castle-of-the-undersea-devil-et00519690-1790659505.jpg",
+      "type": "original",
+      "width": 466
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 437,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00507337-nrrpzcyhgz-portrait.jpg",
+      "type": "original",
+      "width": 291
+    }
+  },
+  "languages": [
+    "Hindi",
+    "Tamil",
+    "Telugu"
+  ],
+  "name": "Doraemon: Castle of the Undersea Devil",
+  "rating": "U",
+  "releaseDate": "2026-10-02",
+  "slug": "doraemon-castle-of-the-undersea-devil",
+  "version": 1
+}

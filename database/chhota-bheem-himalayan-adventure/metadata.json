@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_chhotabheemhimalayanadventure"
+  },
+  "duration": "1 hr 36 mins",
+  "genres": [
+    "Action",
+    "Adventure",
+    "Animation"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/chhota-bheem-himalayan-adventure-et00035093-12-05-2021-03-27-03.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/chhota-bheem-himalayan-adventure-et00035093-12-05-2021-03-27-03.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "Chhota Bheem Himalayan Adventure",
+  "rating": "13+",
+  "releaseDate": "2016-01-08",
+  "slug": "chhota-bheem-himalayan-adventure",
+  "version": 1
+}

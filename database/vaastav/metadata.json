@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_vaastav"
+  },
+  "duration": "2 hrs 19 mins",
+  "genres": [
+    "Action",
+    "Drama",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/vaastav-et00459448-1756104145.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/vaastav-et00459448-1756104145.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Odia"
+  ],
+  "name": "Vaastav",
+  "rating": "A",
+  "releaseDate": "2025-10-18",
+  "slug": "vaastav",
+  "version": 1
+}

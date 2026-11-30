@@ -1,0 +1,30 @@
+{
+  "codes": {
+    "moviesdb": "ET00100525"
+  },
+  "duration": null,
+  "genres": [],
+  "images": {
+    "landscape": {
+      "derived": true,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00100525-aehkrgymth-portrait.jpg",
+      "type": "poster-bars",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00100525-aehkrgymth-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [],
+  "name": "Gujjubhai 3",
+  "rating": null,
+  "releaseDate": null,
+  "slug": "gujjubhai-3",
+  "version": 1
+}

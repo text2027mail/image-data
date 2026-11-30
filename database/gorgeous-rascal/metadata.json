@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_gorgeousrascal",
+    "moviesdb": "ET00413841"
+  },
+  "duration": "1 hr 44 mins",
+  "genres": [
+    "Suspense",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/gorgeous-rascal-et00413841-1727512458.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00413841-rqwczzpagj-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Kannada"
+  ],
+  "name": "Gorgeous Rascal",
+  "rating": "UA",
+  "releaseDate": "2026-03-06",
+  "slug": "gorgeous-rascal",
+  "version": 1
+}

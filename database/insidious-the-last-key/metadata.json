@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_insidiousthelastkey"
+  },
+  "duration": "1 hr 43 mins",
+  "genres": [
+    "Horror",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/insidious-the-last-key-et00068422-29-12-2017-05-17-26.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/insidious-the-last-key-et00068422-29-12-2017-05-17-26.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "Insidious: The Last Key",
+  "rating": "A",
+  "releaseDate": "2018-01-05",
+  "slug": "insidious-the-last-key",
+  "version": 1
+}

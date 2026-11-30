@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_meghamounam",
+    "moviesdb": "ET00504286"
+  },
+  "duration": "2 hrs ",
+  "genres": [
+    "Romantic",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/megha-mounam-et00504286-1782199969.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00504286-tylxnsrhqn-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Malayalam"
+  ],
+  "name": "Megha Mounam",
+  "rating": "UA16",
+  "releaseDate": "2026-06-26",
+  "slug": "megha-mounam",
+  "version": 1
+}

@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_kisholoyergolpo",
+    "moviesdb": "ET00481621"
+  },
+  "duration": "1 hr 45 mins",
+  "genres": [
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/kisholoyer-golpo-et00481621-1768310940.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00481621-mjnvcvxugq-portrait.jpg",
+      "type": "fallback",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Bengali"
+  ],
+  "name": "Kisholoyer Golpo",
+  "rating": "U",
+  "releaseDate": "2026-01-16",
+  "slug": "kisholoyer-golpo",
+  "version": 1
+}

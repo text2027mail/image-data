@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_stree"
+  },
+  "duration": "2 hrs 10 mins",
+  "genres": [
+    "Comedy",
+    "Horror"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/stree-et00069127-26-10-2020-10-49-53.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/stree-et00069127-26-10-2020-10-49-53.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "Stree",
+  "rating": "UA",
+  "releaseDate": "2018-08-31",
+  "slug": "stree",
+  "version": 1
+}

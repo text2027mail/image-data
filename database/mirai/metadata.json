@@ -1,0 +1,41 @@
+{
+  "codes": {
+    "bms": "_t_mirai"
+  },
+  "duration": "2 hrs 49 mins",
+  "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/mirai-et00395402-1757419467.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/mirai-et00395402-1757419467.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi",
+    "Kannada",
+    "Malayalam",
+    "Tamil",
+    "Telugu"
+  ],
+  "name": "Mirai",
+  "rating": "UA16",
+  "releaseDate": "2025-09-12",
+  "slug": "mirai",
+  "version": 1
+}

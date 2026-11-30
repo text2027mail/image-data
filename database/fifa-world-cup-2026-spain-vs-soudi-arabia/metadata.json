@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_fifaworldcup2026spainvssoudiarabia",
+    "moviesdb": "ET00504063"
+  },
+  "duration": "-",
+  "genres": [
+    "Sports"
+  ],
+  "images": {
+    "landscape": {
+      "derived": true,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/fifa-world-cup-2026--spain-vs-soudi-arabia-et00504063-1781941007.jpg",
+      "type": "poster-bars",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00504063-sfufbunnqt-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "English"
+  ],
+  "name": "FIFA World Cup 2026 - Spain Vs Soudi Arabia",
+  "rating": null,
+  "releaseDate": "2026-06-21",
+  "slug": "fifa-world-cup-2026-spain-vs-soudi-arabia",
+  "version": 1
+}

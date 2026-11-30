@@ -1,0 +1,37 @@
+{
+  "codes": {
+    "bms": "_t_concity",
+    "moviesdb": "ET00502822"
+  },
+  "duration": "2 hrs 32 mins",
+  "genres": [
+    "Comedy",
+    "Crime",
+    "Family"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 324,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/con-city-et00502822-1781177573.jpg",
+      "type": "original",
+      "width": 576
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00502822-tspfdnlbfq-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Tamil"
+  ],
+  "name": "Con City",
+  "rating": "UA13",
+  "releaseDate": "2026-06-26",
+  "slug": "con-city",
+  "version": 1
+}

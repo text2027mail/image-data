@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_hegganamuddu"
+  },
+  "duration": "2 hrs 29 mins",
+  "genres": [
+    "Comedy",
+    "Drama",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/heggana-muddu-et00514267-1789973143.jpg",
+      "type": "fallback",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/heggana-muddu-et00514267-1789973143.jpg",
+      "type": "fallback",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Kannada"
+  ],
+  "name": "Heggana Muddu",
+  "rating": "UA16",
+  "releaseDate": "2026-09-25",
+  "slug": "heggana-muddu",
+  "version": 1
+}

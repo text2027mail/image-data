@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_ishqandelekhe",
+    "moviesdb": "ET00489168"
+  },
+  "duration": "2 hrs 23 mins",
+  "genres": [
+    "Drama",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/ishqan-de-lekhe-et00489168-1772088469.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00489168-nqejmvgbhq-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Punjabi"
+  ],
+  "name": "Ishqan De Lekhe",
+  "rating": "UA13",
+  "releaseDate": "2026-03-06",
+  "slug": "ishqan-de-lekhe",
+  "version": 1
+}

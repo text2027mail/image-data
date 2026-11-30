@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_haijawanitohishqhonahai",
+    "moviesdb": "ET00447266"
+  },
+  "duration": "2 hrs 16 mins",
+  "genres": [
+    "Comedy",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "derived": true,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/hai-jawani-toh-ishq-hona-hai-et00447266-1780328061.jpg",
+      "type": "poster-bars",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 540,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00447266-lppaakapvl-portrait.jpg",
+      "type": "original",
+      "width": 360
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "Hai Jawani Toh Ishq Hona Hai",
+  "rating": "UA16",
+  "releaseDate": "2026-06-05",
+  "slug": "hai-jawani-toh-ishq-hona-hai",
+  "version": 1
+}

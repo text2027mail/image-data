@@ -1,0 +1,38 @@
+{
+  "codes": {
+    "bms": "_t_yavamohanamuralikareyitu",
+    "moviesdb": "ET00491172"
+  },
+  "duration": "1 hr 51 mins",
+  "genres": [
+    "Drama",
+    "Family",
+    "Suspense",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/yava-mohana-murali-kareyitu-et00491172-1774334666.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 540,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00491172-mdmhuutnwk-portrait.jpg",
+      "type": "original",
+      "width": 360
+    }
+  },
+  "languages": [
+    "Kannada"
+  ],
+  "name": "Yava Mohana Murali Kareyitu",
+  "rating": "U",
+  "releaseDate": "2026-03-27",
+  "slug": "yava-mohana-murali-kareyitu",
+  "version": 1
+}

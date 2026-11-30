@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_btsworldtourarirangingoyangrebroadcasting",
+    "moviesdb": "ET00493104"
+  },
+  "duration": "3 hrs ",
+  "genres": [
+    "Musical"
+  ],
+  "images": {
+    "landscape": {
+      "derived": true,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/bts-world-tour-arirang-in-goyang-re-broadcasting-et00493104-1774612980.jpg",
+      "type": "poster-bars",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00493104-mbshswppap-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Korean"
+  ],
+  "name": "BTS World Tour 'Arirang' in Goyang: Re-Broadcasting",
+  "rating": "UA13",
+  "releaseDate": "2026-04-11",
+  "slug": "bts-world-tour-arirang-in-goyang-re-broadcasting",
+  "version": 1
+}

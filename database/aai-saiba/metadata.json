@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_aaisaiba",
+    "moviesdb": "ET00477846"
+  },
+  "duration": "1 hr 51 mins",
+  "genres": [
+    "Comedy",
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/aai-saiba-et00477846-1766384882.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00477846-tgwjddcgfr-portrait.jpg",
+      "type": "fallback",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Konkani"
+  ],
+  "name": "Aai Saiba",
+  "rating": "UA13",
+  "releaseDate": "2025-12-26",
+  "slug": "aai-saiba",
+  "version": 1
+}

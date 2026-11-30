@@ -1,0 +1,38 @@
+{
+  "codes": {
+    "bms": "_t_manithandeivamagalam",
+    "moviesdb": "ET00491994"
+  },
+  "duration": "2 hrs 5 mins",
+  "genres": [
+    "Action",
+    "Crime",
+    "Drama",
+    "Family"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/manithan-deivamagalam-et00491994-1773822775.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00491994-hzpcbvrfnu-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Tamil"
+  ],
+  "name": "Manithan Deivamagalam",
+  "rating": "UA16",
+  "releaseDate": "2026-04-10",
+  "slug": "manithan-deivamagalam",
+  "version": 1
+}

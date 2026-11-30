@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_allpass"
+  },
+  "duration": "2 hrs 4 mins",
+  "genres": [
+    "Drama",
+    "Family"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 324,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/all-pass-et00516832-1789131821.jpg",
+      "type": "original",
+      "width": 576
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/all-pass-et00516832-1789131821.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Tamil"
+  ],
+  "name": "All Pass",
+  "rating": "UA13",
+  "releaseDate": "2026-10-09",
+  "slug": "all-pass",
+  "version": 1
+}

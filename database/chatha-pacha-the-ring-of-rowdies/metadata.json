@@ -1,0 +1,38 @@
+{
+  "codes": {
+    "bms": "_t_chathapachatheringofrowdies",
+    "moviesdb": "ET00450610"
+  },
+  "duration": "2 hrs 14 mins",
+  "genres": [
+    "Action",
+    "Comedy"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 324,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/chatha-pacha-the-ring-of-rowdies-et00450610-1768805034.jpg",
+      "type": "original",
+      "width": 576
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00450610-wfnsbmylsb-portrait.jpg",
+      "type": "fallback",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Malayalam",
+    "Tamil",
+    "Telugu"
+  ],
+  "name": "Chatha Pacha: The Ring of Rowdies",
+  "rating": "UA13",
+  "releaseDate": "2026-01-22",
+  "slug": "chatha-pacha-the-ring-of-rowdies",
+  "version": 1
+}

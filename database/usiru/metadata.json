@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_usiru"
+  },
+  "duration": "2 hrs 15 mins",
+  "genres": [
+    "Suspense",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/usiru-et00459369-1756102311.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/usiru-et00459369-1756102311.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Kannada"
+  ],
+  "name": "Usiru",
+  "rating": "UA16",
+  "releaseDate": "2025-08-29",
+  "slug": "usiru",
+  "version": 1
+}

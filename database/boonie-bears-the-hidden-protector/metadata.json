@@ -1,0 +1,40 @@
+{
+  "codes": {
+    "bms": "_t_booniebearsthehiddenprotector",
+    "moviesdb": "ET00504403"
+  },
+  "duration": "1 hr 53 mins",
+  "genres": [
+    "Animation",
+    "Comedy",
+    "Fantasy"
+  ],
+  "images": {
+    "landscape": {
+      "derived": true,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/ET00504406.jpg",
+      "type": "poster-bars",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00504403-metmlmmudz-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "English",
+    "Hindi",
+    "Tamil",
+    "Telugu"
+  ],
+  "name": "Boonie Bears: The Hidden Protector",
+  "rating": "UA 7",
+  "releaseDate": "2026-06-26",
+  "slug": "boonie-bears-the-hidden-protector",
+  "version": 1
+}

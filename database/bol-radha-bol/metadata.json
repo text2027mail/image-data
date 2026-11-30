@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_bolradhabol"
+  },
+  "duration": "2 hrs 24 mins",
+  "genres": [
+    "Action",
+    "Drama",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/bol-radha-bol-et00343849-1667471296.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/bol-radha-bol-et00343849-1667471296.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Bhojpuri"
+  ],
+  "name": "Bol Radha Bol",
+  "rating": "A",
+  "releaseDate": "2022-11-04",
+  "slug": "bol-radha-bol",
+  "version": 1
+}

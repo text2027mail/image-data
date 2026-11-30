@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_kaalamparanjakadha",
+    "moviesdb": "ET00482282"
+  },
+  "duration": "2 hrs 19 mins",
+  "genres": [
+    "Crime",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 324,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/kaalam-paranja-kadha-et00482282-1768811675.jpg",
+      "type": "original",
+      "width": 576
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 540,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00482282-vwkeevztzy-portrait.jpg",
+      "type": "original",
+      "width": 360
+    }
+  },
+  "languages": [
+    "Malayalam"
+  ],
+  "name": "Kaalam Paranja Kadha",
+  "rating": "UA16",
+  "releaseDate": "2026-04-24",
+  "slug": "kaalam-paranja-kadha",
+  "version": 1
+}

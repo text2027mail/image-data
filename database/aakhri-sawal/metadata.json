@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_aakhrisawal",
+    "moviesdb": "ET00493423"
+  },
+  "duration": "1 hr 57 mins",
+  "genres": [
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "derived": true,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/aakhri-sawal-et00493423-1776768786.jpg",
+      "type": "poster-bars",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00493423-lmvfrbfxfq-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi",
+    "Telugu"
+  ],
+  "name": "Aakhri Sawal",
+  "rating": "UA16",
+  "releaseDate": "2026-05-15",
+  "slug": "aakhri-sawal",
+  "version": 1
+}

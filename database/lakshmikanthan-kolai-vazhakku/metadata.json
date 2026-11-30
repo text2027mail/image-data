@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_lakshmikanthankolaivazhakku",
+    "moviesdb": "ET00496903"
+  },
+  "duration": "1 hr 47 mins",
+  "genres": [
+    "Crime",
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/lakshmikanthan-kolai-vazhakku-et00496903-1778482347.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 540,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00496903-azkbzywstu-portrait.jpg",
+      "type": "original",
+      "width": 360
+    }
+  },
+  "languages": [
+    "Tamil"
+  ],
+  "name": "Lakshmikanthan Kolai Vazhakku",
+  "rating": "UA13",
+  "releaseDate": "2026-06-26",
+  "slug": "lakshmikanthan-kolai-vazhakku",
+  "version": 1
+}

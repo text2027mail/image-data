@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_taathkana",
+    "moviesdb": "ET00336599"
+  },
+  "duration": "1 hr 59 mins",
+  "genres": [
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/tath-kana-et00336599-1762150091.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00336599-rvhcxgtvkg-portrait.jpg",
+      "type": "fallback",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Marathi"
+  ],
+  "name": "Taath Kana",
+  "rating": "U",
+  "releaseDate": "2025-11-28",
+  "slug": "taath-kana",
+  "version": 1
+}

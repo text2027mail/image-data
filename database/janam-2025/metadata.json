@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_janam",
+    "moviesdb": "ET00472449"
+  },
+  "duration": "2 hrs 8 mins",
+  "genres": [
+    "Drama",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 324,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/janam-2025-et00472449-1764067605.jpg",
+      "type": "original",
+      "width": 576
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00472449-mvbrpdywbu-portrait.jpg",
+      "type": "fallback",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Telugu"
+  ],
+  "name": "Janam (2025)",
+  "rating": "UA",
+  "releaseDate": "2025-11-28",
+  "slug": "janam-2025",
+  "version": 1
+}

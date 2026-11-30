@@ -1,0 +1,38 @@
+{
+  "codes": {
+    "bms": "_t_evadicinimakivaadehero",
+    "moviesdb": "ET00471103"
+  },
+  "duration": "2 hrs 3 mins",
+  "genres": [
+    "Action",
+    "Comedy",
+    "Drama",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 324,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/evadi-cinimaki-vaade-hero-et00471103-1763209389.jpg",
+      "type": "original",
+      "width": 576
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00471103-msrqdblhzg-portrait.jpg",
+      "type": "fallback",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Telugu"
+  ],
+  "name": "Evadi Cinimaki Vaade Hero",
+  "rating": "UA",
+  "releaseDate": "2025-12-13",
+  "slug": "evadi-cinimaki-vaade-hero",
+  "version": 1
+}

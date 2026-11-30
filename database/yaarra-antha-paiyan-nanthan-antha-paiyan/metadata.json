@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_yaarraanthapaiyannanthananthapaiyan",
+    "moviesdb": "ET00476259"
+  },
+  "duration": "2 hrs 4 mins",
+  "genres": [
+    "Drama",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/yaarra-antha-paiyan-nanthan-antha-paiyan-et00476259-1771584027.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 540,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00476259-wtfxkcddqc-portrait.jpg",
+      "type": "original",
+      "width": 360
+    }
+  },
+  "languages": [
+    "Tamil"
+  ],
+  "name": "Yaarra Antha Paiyan Nanthan Antha Paiyan",
+  "rating": "UA16",
+  "releaseDate": "2026-03-06",
+  "slug": "yaarra-antha-paiyan-nanthan-antha-paiyan",
+  "version": 1
+}

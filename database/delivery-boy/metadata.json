@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "ET00507268",
+    "moviesdb": "ET00507268"
+  },
+  "duration": "2 hrs 4 mins",
+  "genres": [
+    "Action",
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 324,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/delivery-boy-et00507268-1791011706.jpg",
+      "type": "original",
+      "width": 576
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 540,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00507268-jhfdzcgrwn-portrait.jpg",
+      "type": "original",
+      "width": 360
+    }
+  },
+  "languages": [
+    "Tamil"
+  ],
+  "name": "Delivery Boy",
+  "rating": "UA16",
+  "releaseDate": "2026-09-04",
+  "slug": "delivery-boy",
+  "version": 1
+}

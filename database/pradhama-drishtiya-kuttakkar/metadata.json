@@ -1,0 +1,38 @@
+{
+  "codes": {
+    "bms": "_t_pradhamadrishtiyakuttakkar",
+    "moviesdb": "ET00512696"
+  },
+  "duration": "2 hrs 41 mins",
+  "genres": [
+    "Drama",
+    "Mystery",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/pradhama-drishtiya-kuttakkar-et00512696-1786946890.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00512696-llkpmnvgck-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Malayalam",
+    "Tamil"
+  ],
+  "name": "Pradhama Drishtiya Kuttakkar",
+  "rating": "UA16",
+  "releaseDate": "2026-09-11",
+  "slug": "pradhama-drishtiya-kuttakkar",
+  "version": 1
+}

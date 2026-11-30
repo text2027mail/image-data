@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_lawhogourangernaamrey",
+    "moviesdb": "ET00467852"
+  },
+  "duration": "2 hrs 11 mins",
+  "genres": [
+    "Drama",
+    "Period"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 324,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/lawho-gouranger-naam-rey-et00467852-1766124865.jpg",
+      "type": "original",
+      "width": 576
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00467852-bsqsfqtejh-portrait.jpg",
+      "type": "fallback",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Bengali"
+  ],
+  "name": "Lawho Gouranger Naam Rey",
+  "rating": "UA16",
+  "releaseDate": "2025-12-25",
+  "slug": "lawho-gouranger-naam-rey",
+  "version": 1
+}

@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_kanchana"
+  },
+  "duration": "2 hrs 45 mins",
+  "genres": [
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/kanchana-et00007383-1769579666.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/kanchana-et00007383-1769579666.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Telugu"
+  ],
+  "name": "Kanchana",
+  "rating": "UA",
+  "releaseDate": "2011-07-15",
+  "slug": "kanchana",
+  "version": 1
+}

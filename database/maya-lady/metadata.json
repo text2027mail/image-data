@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_mayalady"
+  },
+  "duration": "2 hrs 8 mins",
+  "genres": [
+    "Comedy",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/maya-lady-et00524575-1793260888.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/maya-lady-et00524575-1793260888.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Telugu"
+  ],
+  "name": "Maya Lady",
+  "rating": "UA13",
+  "releaseDate": "2026-11-13",
+  "slug": "maya-lady",
+  "version": 1
+}

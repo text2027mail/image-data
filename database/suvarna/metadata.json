@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_suvarna",
+    "moviesdb": "ET00493219"
+  },
+  "duration": "1 hr 42 mins",
+  "genres": [
+    "Horror",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/suvarna-et00493219-1774684201.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00493219-azjnbsumyx-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Telugu"
+  ],
+  "name": "Suvarna",
+  "rating": "UA16",
+  "releaseDate": "2026-04-03",
+  "slug": "suvarna",
+  "version": 1
+}

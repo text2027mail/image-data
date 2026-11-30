@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_thenmavinkombath"
+  },
+  "duration": "2 hrs 44 mins",
+  "genres": [
+    "Comedy",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 291,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/thenmavin-kombath-et00520666-1791198472.jpg",
+      "type": "original",
+      "width": 518
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/thenmavin-kombath-et00520666-1791198472.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Malayalam"
+  ],
+  "name": "Thenmavin Kombath",
+  "rating": "U",
+  "releaseDate": "1994-05-13",
+  "slug": "thenmavin-kombath",
+  "version": 1
+}

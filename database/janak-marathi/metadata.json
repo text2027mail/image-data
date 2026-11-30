@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_janak"
+  },
+  "duration": "2 hrs 36 mins",
+  "genres": [
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/janak-marathi-et00522148-1791818194.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/janak-marathi-et00522148-1791818194.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Marathi"
+  ],
+  "name": "Janak (Marathi)",
+  "rating": "UA16",
+  "releaseDate": "2026-11-13",
+  "slug": "janak-marathi",
+  "version": 1
+}

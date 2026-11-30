@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_sardaarji"
+  },
+  "duration": "2 hrs 21 mins",
+  "genres": [
+    "Comedy",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/sardaar-ji-et00030874-14-10-2020-02-18-29.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/sardaar-ji-et00030874-14-10-2020-02-18-29.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Punjabi"
+  ],
+  "name": "Sardaar Ji",
+  "rating": "U",
+  "releaseDate": "2015-06-26",
+  "slug": "sardaar-ji",
+  "version": 1
+}

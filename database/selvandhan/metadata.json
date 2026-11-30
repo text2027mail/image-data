@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_selvandhan"
+  },
+  "duration": "2 hrs 43 mins",
+  "genres": [
+    "Action",
+    "Drama",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/selvandhan-et00032656-24-06-2020-03-42-18.jpg",
+      "type": "fallback",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/selvandhan-et00032656-24-06-2020-03-42-18.jpg",
+      "type": "fallback",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Tamil"
+  ],
+  "name": "Selvandhan",
+  "rating": "U",
+  "releaseDate": "2015-08-07",
+  "slug": "selvandhan",
+  "version": 1
+}

@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_abhayam"
+  },
+  "duration": "1 hr 53 mins",
+  "genres": [
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/abhayam-et00521281-1791371303.jpg",
+      "type": "fallback",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/abhayam-et00521281-1791371303.jpg",
+      "type": "fallback",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Gujarati"
+  ],
+  "name": "Abhayam",
+  "rating": "UA13",
+  "releaseDate": "2026-10-09",
+  "slug": "abhayam",
+  "version": 1
+}

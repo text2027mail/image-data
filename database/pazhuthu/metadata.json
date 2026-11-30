@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_pazhuthu",
+    "moviesdb": "ET00482386"
+  },
+  "duration": "1 hr 40 mins",
+  "genres": [
+    "Drama",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/pazhuthu-et00482386-1768818003.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00482386-xyfsduurtl-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Malayalam"
+  ],
+  "name": "Pazhuthu",
+  "rating": "UA13",
+  "releaseDate": "2026-01-22",
+  "slug": "pazhuthu",
+  "version": 1
+}

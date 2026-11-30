@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_kokadeutanatiaruhati2"
+  },
+  "duration": "2 hrs 40 mins",
+  "genres": [
+    "Drama",
+    "Family"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/koka-deuta-nati-aru-hati-2-et00505083-1782562254.jpg",
+      "type": "fallback",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/koka-deuta-nati-aru-hati-2-et00505083-1782562254.jpg",
+      "type": "fallback",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Assamese"
+  ],
+  "name": "Koka Deuta Nati Aru Hati 2",
+  "rating": "UA13",
+  "releaseDate": "2026-07-03",
+  "slug": "koka-deuta-nati-aru-hati-2",
+  "version": 1
+}

@@ -1,0 +1,30 @@
+{
+  "codes": {
+    "moviesdb": "ET00469681"
+  },
+  "duration": null,
+  "genres": [],
+  "images": {
+    "landscape": {
+      "derived": true,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00469681-qydkuaaglq-portrait.jpg",
+      "type": "poster-bars",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00469681-qydkuaaglq-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [],
+  "name": "Baahubali: The Eternal War - Part 1",
+  "rating": null,
+  "releaseDate": null,
+  "slug": "baahubali-the-eternal-war-part-1",
+  "version": 1
+}

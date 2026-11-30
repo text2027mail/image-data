@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_thaapi"
+  },
+  "duration": "2 hrs 20 mins",
+  "genres": [
+    "Action",
+    "Drama",
+    "Sports"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/thaapi-et00520741-1791200181.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/thaapi-et00520741-1791200181.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Punjabi"
+  ],
+  "name": "Thaapi",
+  "rating": "UA13",
+  "releaseDate": "2026-10-16",
+  "slug": "thaapi",
+  "version": 1
+}

@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_thechronologyofwater",
+    "moviesdb": "ET00476275"
+  },
+  "duration": "2 hrs 10 mins",
+  "genres": [
+    "Drama",
+    "Psychological"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/the-chronology-of-water-et00476275-1767863209.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00476275-yymuenputp-portrait.jpg",
+      "type": "fallback",
+      "width": 400
+    }
+  },
+  "languages": [
+    "English"
+  ],
+  "name": "The Chronology of Water",
+  "rating": "A",
+  "releaseDate": "2026-01-09",
+  "slug": "the-chronology-of-water",
+  "version": 1
+}

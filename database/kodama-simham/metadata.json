@@ -1,0 +1,38 @@
+{
+  "codes": {
+    "bms": "_t_kodamasimham"
+  },
+  "duration": "2 hrs 23 mins",
+  "genres": [
+    "Action",
+    "Adventure",
+    "Drama",
+    "Thriller",
+    "Western"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 324,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/kodama-simham-et00471072-1763357258.jpg",
+      "type": "original",
+      "width": 576
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/kodama-simham-et00471072-1763357258.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Telugu"
+  ],
+  "name": "Kodama Simham",
+  "rating": "U",
+  "releaseDate": "1990-08-09",
+  "slug": "kodama-simham",
+  "version": 1
+}

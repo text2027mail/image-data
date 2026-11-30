@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_maharaja"
+  },
+  "duration": "2 hrs 22 mins",
+  "genres": [
+    "Action",
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/maharaja-et00399737-1719557119.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/maharaja-et00399737-1719557119.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Tamil"
+  ],
+  "name": "Maharaja",
+  "rating": "UA",
+  "releaseDate": "2024-06-14",
+  "slug": "maharaja",
+  "version": 1
+}

@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_vandebharatviausa",
+    "moviesdb": "ET00470174"
+  },
+  "duration": "2 hrs 7 mins",
+  "genres": [
+    "Comedy",
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/vande-bharat-via-usa-et00470174-1767603576.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00470174-ezuzhgchat-portrait.jpg",
+      "type": "fallback",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Gujarati"
+  ],
+  "name": "Vande Bharat Via USA",
+  "rating": "UA13",
+  "releaseDate": "2025-12-25",
+  "slug": "vande-bharat-via-usa",
+  "version": 1
+}

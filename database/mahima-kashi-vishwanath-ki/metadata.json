@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_mahimakashivishwanathki"
+  },
+  "duration": "2 hrs 48 mins",
+  "genres": [
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 291,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/mahima-kashi-vishwanath-ki-et00487176-1770984946.jpg",
+      "type": "original",
+      "width": 518
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/mahima-kashi-vishwanath-ki-et00487176-1770984946.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "Mahima Kashi Vishwanath Ki",
+  "rating": "U",
+  "releaseDate": "2003-01-01",
+  "slug": "mahima-kashi-vishwanath-ki",
+  "version": 1
+}

@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_baapya",
+    "moviesdb": "ET00492989"
+  },
+  "duration": "2 hrs 27 mins",
+  "genres": [
+    "Comedy",
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 324,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/baapya-et00492989-1774523862.jpg",
+      "type": "original",
+      "width": 576
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 486,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00492989-cuwxbpbqys-portrait.jpg",
+      "type": "original",
+      "width": 324
+    }
+  },
+  "languages": [
+    "Marathi"
+  ],
+  "name": "Baapya",
+  "rating": "UA16",
+  "releaseDate": "2026-05-15",
+  "slug": "baapya",
+  "version": 1
+}

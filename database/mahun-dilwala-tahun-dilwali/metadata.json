@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_mahundilwalatahundilwali",
+    "moviesdb": "ET00501898"
+  },
+  "duration": "2 hrs 36 mins",
+  "genres": [
+    "Comedy",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 291,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/mahun-dilwala-tahun-dilwali-et00501898-1780632057.jpg",
+      "type": "original",
+      "width": 518
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 540,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00501898-hypslkmytj-portrait.jpg",
+      "type": "original",
+      "width": 360
+    }
+  },
+  "languages": [
+    "Chattisgarhi"
+  ],
+  "name": "Mahun Dilwala Tahun Dilwali",
+  "rating": "UA13",
+  "releaseDate": "2026-06-12",
+  "slug": "mahun-dilwala-tahun-dilwali",
+  "version": 1
+}

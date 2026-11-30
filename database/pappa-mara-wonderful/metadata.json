@@ -1,0 +1,38 @@
+{
+  "codes": {
+    "bms": "_t_pappamarawonderful",
+    "moviesdb": "ET00501987"
+  },
+  "duration": "2 hrs 12 mins",
+  "genres": [
+    "Comedy",
+    "Family",
+    "Romantic",
+    "Suspense"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 324,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/pappa-mara-wonderful-et00501987-1780901431.jpg",
+      "type": "original",
+      "width": 576
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00501987-thqkvwsatr-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Gujarati"
+  ],
+  "name": "Pappa Mara Wonderful",
+  "rating": "UA13",
+  "releaseDate": "2026-06-12",
+  "slug": "pappa-mara-wonderful",
+  "version": 1
+}

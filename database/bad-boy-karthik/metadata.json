@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_badboykarthik",
+    "moviesdb": "ET00469978"
+  },
+  "duration": "2 hrs 22 mins",
+  "genres": [
+    "Action",
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/bad-boy-karthik-et00469978-1762494697.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00469978-satgmvgcrq-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Telugu"
+  ],
+  "name": "Bad Boy Karthik",
+  "rating": "UA16",
+  "releaseDate": "2026-04-17",
+  "slug": "bad-boy-karthik",
+  "version": 1
+}

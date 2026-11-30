@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_padayappa"
+  },
+  "duration": "3 hrs 3 mins",
+  "genres": [
+    "Action",
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/padayappa-et00474812-1765182188.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/padayappa-et00474812-1765182188.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Tamil"
+  ],
+  "name": "Padayappa",
+  "rating": "U",
+  "releaseDate": "1999-04-09",
+  "slug": "padayappa",
+  "version": 1
+}

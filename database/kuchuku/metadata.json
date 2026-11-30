@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_kuchuku",
+    "moviesdb": "ET00426804"
+  },
+  "duration": "2 hrs 30 mins",
+  "genres": [
+    "Drama",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/kuchuku-et00426804-1735286194.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 540,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00426804-umumzmpwvm-portrait.jpg",
+      "type": "original",
+      "width": 360
+    }
+  },
+  "languages": [
+    "Kannada"
+  ],
+  "name": "Kuchuku",
+  "rating": "UA",
+  "releaseDate": "2026-05-22",
+  "slug": "kuchuku",
+  "version": 1
+}

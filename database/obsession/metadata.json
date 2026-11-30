@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_obsession",
+    "moviesdb": "ET00480914"
+  },
+  "duration": "1 hr 50 mins",
+  "genres": [
+    "Horror",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "derived": true,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/obsession-et00480914-1773303630.jpg",
+      "type": "poster-bars",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00480914-tybyavqknb-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "English"
+  ],
+  "name": "Obsession",
+  "rating": "A",
+  "releaseDate": "2026-05-29",
+  "slug": "obsession",
+  "version": 1
+}

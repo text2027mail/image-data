@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_vardaan3"
+  },
+  "duration": "2 hrs 31 mins",
+  "genres": [
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 324,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/vardaan-3-et00438094-1742193892.jpg",
+      "type": "original",
+      "width": 576
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/vardaan-3-et00438094-1742193892.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Sindhi"
+  ],
+  "name": "Vardaan 3",
+  "rating": "UA",
+  "releaseDate": "2025-03-14",
+  "slug": "vardaan-3",
+  "version": 1
+}

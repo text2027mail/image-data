@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_icombycom"
+  },
+  "duration": "1 hr 35 mins",
+  "genres": [
+    "Adventure",
+    "Drama",
+    "Kids"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/icom-by-com-et00520279-1790868901.jpg",
+      "type": "fallback",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/icom-by-com-et00520279-1790868901.jpg",
+      "type": "fallback",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Bengali"
+  ],
+  "name": "Icom By Com",
+  "rating": "U",
+  "releaseDate": "2026-10-02",
+  "slug": "icom-by-com",
+  "version": 1
+}

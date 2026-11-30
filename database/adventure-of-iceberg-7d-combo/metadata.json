@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_adventureoficeberg7dcombo"
+  },
+  "duration": " 15 mins",
+  "genres": [
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/adventure-of-iceberg--combo-et00448286-1748863081.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/adventure-of-iceberg--combo-et00448286-1748863081.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "English 7D"
+  ],
+  "name": "Adventure of Iceberg 7D - Combo",
+  "rating": null,
+  "releaseDate": "2025-06-06",
+  "slug": "adventure-of-iceberg-7d-combo",
+  "version": 1
+}

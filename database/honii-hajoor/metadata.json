@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_honiihajoor"
+  },
+  "duration": "2 hrs 20 mins",
+  "genres": [
+    "Drama",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/honii-hajoor-et00518885-1790236776.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/honii-hajoor-et00518885-1790236776.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Nepali"
+  ],
+  "name": "Honii Hajoor",
+  "rating": "U",
+  "releaseDate": "2026-09-25",
+  "slug": "honii-hajoor",
+  "version": 1
+}

@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_oncemore",
+    "moviesdb": "ET00511335"
+  },
+  "duration": "2 hrs 17 mins",
+  "genres": [
+    "Drama",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/once-more-et00511335-1786084740.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00511335-lwkfpfnccu-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Tamil"
+  ],
+  "name": "Once More",
+  "rating": "UA16",
+  "releaseDate": "2026-08-28",
+  "slug": "once-more",
+  "version": 1
+}

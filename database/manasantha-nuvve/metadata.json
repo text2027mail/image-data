@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_manasanthanuvve"
+  },
+  "duration": "2 hrs 37 mins",
+  "genres": [
+    "Drama",
+    "Family",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/manasantha-nuvve-et00048709-1770014575.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/manasantha-nuvve-et00048709-1770014575.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Telugu"
+  ],
+  "name": "Manasantha Nuvve",
+  "rating": "U",
+  "releaseDate": "2001-10-19",
+  "slug": "manasantha-nuvve",
+  "version": 1
+}

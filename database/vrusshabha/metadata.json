@@ -1,0 +1,41 @@
+{
+  "codes": {
+    "bms": "_t_vrusshabha",
+    "moviesdb": "ET00363514"
+  },
+  "duration": "2 hrs 7 mins",
+  "genres": [
+    "Action",
+    "Fantasy",
+    "Period",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/vrusshabha-et00472719-1764147740.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00363514-laqryfulnn-portrait.jpg",
+      "type": "fallback",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi",
+    "Kannada",
+    "Malayalam",
+    "Telugu"
+  ],
+  "name": "Vrusshabha",
+  "rating": "UA16",
+  "releaseDate": "2025-12-25",
+  "slug": "vrusshabha",
+  "version": 1
+}

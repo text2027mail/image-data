@@ -1,0 +1,30 @@
+{
+  "codes": {
+    "moviesdb": "ET00471221"
+  },
+  "duration": null,
+  "genres": [],
+  "images": {
+    "landscape": {
+      "derived": true,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00471221-pxnkfdxnmz-portrait.jpg",
+      "type": "poster-bars",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00471221-pxnkfdxnmz-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [],
+  "name": "Hind Di Chadar - Guru Ladho Re",
+  "rating": null,
+  "releaseDate": "2025-11-21",
+  "slug": "hind-di-chadar-guru-ladho-re",
+  "version": 1
+}

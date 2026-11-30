@@ -1,0 +1,37 @@
+{
+  "codes": {
+    "bms": "_t_mrutyuchakra"
+  },
+  "duration": "2 hrs 4 mins",
+  "genres": [
+    "Crime",
+    "Mystery",
+    "Supernatural",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/mrutyuchakra-et00516078-1790840444.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/mrutyuchakra-et00516078-1790840444.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Marathi"
+  ],
+  "name": "Mrutyuchakra",
+  "rating": "UA16",
+  "releaseDate": "2026-10-23",
+  "slug": "mrutyuchakra",
+  "version": 1
+}

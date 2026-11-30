@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_ohhmydog"
+  },
+  "duration": "2 hrs 30 mins",
+  "genres": [
+    "Adventure",
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/ohh-my-dog-et00506677-1785839563.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/ohh-my-dog-et00506677-1785839563.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "Ohh My Dog",
+  "rating": "UA13",
+  "releaseDate": "2026-08-07",
+  "slug": "ohh-my-dog",
+  "version": 1
+}

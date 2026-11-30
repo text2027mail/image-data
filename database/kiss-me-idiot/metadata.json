@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_kissmeidiot"
+  },
+  "duration": "2 hrs 19 mins",
+  "genres": [
+    "Drama",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/kiss-me-idiot-et00447998-1748608631.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/kiss-me-idiot-et00447998-1748608631.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Tamil"
+  ],
+  "name": "Kiss Me Idiot",
+  "rating": "UA16",
+  "releaseDate": "2025-09-26",
+  "slug": "kiss-me-idiot",
+  "version": 1
+}

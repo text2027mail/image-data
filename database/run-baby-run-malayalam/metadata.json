@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_runbabyrun"
+  },
+  "duration": "2 hrs 23 mins",
+  "genres": [
+    "Action",
+    "Comedy",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/run-baby-run-et00010807-13-12-2017-05-22-31.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/run-baby-run-et00010807-13-12-2017-05-22-31.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Malayalam"
+  ],
+  "name": "Run Baby Run (Malayalam)",
+  "rating": "U",
+  "releaseDate": "2012-08-29",
+  "slug": "run-baby-run-malayalam",
+  "version": 1
+}

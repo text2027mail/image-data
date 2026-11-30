@@ -1,0 +1,37 @@
+{
+  "codes": {
+    "bms": "_t_christmaskarma",
+    "moviesdb": "ET00463857"
+  },
+  "duration": "1 hr 54 mins",
+  "genres": [
+    "Comedy",
+    "Drama",
+    "Fantasy"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/christmas-karma-et00463857-1758533588.jpg",
+      "type": "fallback",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00463857-kxvvlapuvj-portrait.jpg",
+      "type": "fallback",
+      "width": 400
+    }
+  },
+  "languages": [
+    "English"
+  ],
+  "name": "Christmas Karma",
+  "rating": "UA13",
+  "releaseDate": "2025-12-12",
+  "slug": "christmas-karma",
+  "version": 1
+}

@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_premathodeyyam"
+  },
+  "duration": "1 hr 43 mins",
+  "genres": [
+    "Horror",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/prematho-deyyam-et00465217-1759305000.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/prematho-deyyam-et00465217-1759305000.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Telugu"
+  ],
+  "name": "Prematho Deyyam",
+  "rating": "A",
+  "releaseDate": "2025-10-10",
+  "slug": "prematho-deyyam",
+  "version": 1
+}

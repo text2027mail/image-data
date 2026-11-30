@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_izhakalkkappuram"
+  },
+  "duration": "1 hr 36 mins",
+  "genres": [
+    "Drama",
+    "Family"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/izhakalkkappuram-the-unseen-thread-et00517671-1789642253.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/izhakalkkappuram-the-unseen-thread-et00517671-1789642253.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Malayalam"
+  ],
+  "name": "Izhakalkkappuram (The Unseen Thread)",
+  "rating": "UA 7",
+  "releaseDate": "2026-10-02",
+  "slug": "izhakalkkappuram-the-unseen-thread",
+  "version": 1
+}

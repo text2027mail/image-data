@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_dharmasthalaniyojakavargam"
+  },
+  "duration": "2 hrs 6 mins",
+  "genres": [
+    "Action",
+    "Drama",
+    "Political"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/dharmasthala-niyojakavargam-et00514380-1787833627.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/dharmasthala-niyojakavargam-et00514380-1787833627.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Telugu"
+  ],
+  "name": "Dharmasthala Niyojakavargam",
+  "rating": "UA16",
+  "releaseDate": "2026-09-04",
+  "slug": "dharmasthala-niyojakavargam",
+  "version": 1
+}

@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_kalapi"
+  },
+  "duration": "1 hr 45 mins",
+  "genres": [
+    "Biography",
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/kalapi-et00505367-1782817011.jpg",
+      "type": "fallback",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/kalapi-et00505367-1782817011.jpg",
+      "type": "fallback",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Gujarati"
+  ],
+  "name": "Kalapi",
+  "rating": "UA 7",
+  "releaseDate": "2026-07-03",
+  "slug": "kalapi",
+  "version": 1
+}

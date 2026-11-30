@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_atmaharaamlive",
+    "moviesdb": "ET00472635"
+  },
+  "duration": "2 hrs 7 mins",
+  "genres": [
+    "Comedy",
+    "Horror"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/atmaharaam-live-et00472635-1764136733.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00472635-xrgwpsbfhs-portrait.jpg",
+      "type": "fallback",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "Atmaharaam Live",
+  "rating": "UA16",
+  "releaseDate": "2025-11-28",
+  "slug": "atmaharaam-live",
+  "version": 1
+}

@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_sbm1thepast"
+  },
+  "duration": "2 hrs 4 mins",
+  "genres": [
+    "Action",
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/sbm-1-the-past-et00437135-1741328825.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/sbm-1-the-past-et00437135-1741328825.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Tamil"
+  ],
+  "name": "SBM 1: The Past",
+  "rating": "U",
+  "releaseDate": "2026-12-31",
+  "slug": "sbm-1-the-past",
+  "version": 1
+}

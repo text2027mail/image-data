@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "ET00504811",
+    "moviesdb": "ET00504811"
+  },
+  "duration": "1 hr 45 mins",
+  "genres": [
+    "Comedy",
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/focker-in-law-et00504811-1782391478.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00504811-gmzracwwnx-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "English"
+  ],
+  "name": "Focker-In-Law",
+  "rating": "A",
+  "releaseDate": "2026-11-27",
+  "slug": "focker-in-law",
+  "version": 1
+}

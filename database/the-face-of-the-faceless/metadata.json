@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_thefaceofthefaceless"
+  },
+  "duration": "2 hrs 16 mins",
+  "genres": [
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/the-face-of-the-faceless-et00471727-1763565768.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/the-face-of-the-faceless-et00471727-1763565768.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Tamil",
+    "Telugu"
+  ],
+  "name": "The Face of the Faceless",
+  "rating": "UA16",
+  "releaseDate": "2025-11-21",
+  "slug": "the-face-of-the-faceless",
+  "version": 1
+}

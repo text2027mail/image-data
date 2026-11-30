@@ -1,0 +1,39 @@
+{
+  "codes": {
+    "bms": "ET00491771",
+    "moviesdb": "ET00491771"
+  },
+  "duration": "2 hrs 30 mins",
+  "genres": [
+    "Action",
+    "Adventure",
+    "Drama",
+    "Sci-Fi"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/dune-part-three-et00526290-1794657062.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00491771-klaybfmfdu-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "English",
+    "Hindi"
+  ],
+  "name": "Dune: Part Three",
+  "rating": "UA16",
+  "releaseDate": "2026-12-18",
+  "slug": "dune-part-three",
+  "version": 1
+}

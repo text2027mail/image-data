@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_loveyouraa"
+  },
+  "duration": "2 hrs 2 mins",
+  "genres": [
+    "Comedy",
+    "Horror"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 324,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/love-you-raa-et00014245-1756883357.jpg",
+      "type": "original",
+      "width": 576
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/love-you-raa-et00014245-1756883357.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Telugu"
+  ],
+  "name": "Love You Raa",
+  "rating": "UA",
+  "releaseDate": "2025-09-05",
+  "slug": "love-you-raa",
+  "version": 1
+}

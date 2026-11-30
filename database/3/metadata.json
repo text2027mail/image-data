@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_3"
+  },
+  "duration": "2 hrs 32 mins",
+  "genres": [
+    "Drama",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/3-et00009365-1662450647.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/3-et00009365-1662450647.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Telugu"
+  ],
+  "name": "3",
+  "rating": "U",
+  "releaseDate": "2012-03-30",
+  "slug": "3",
+  "version": 1
+}

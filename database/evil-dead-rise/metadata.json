@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_evildeadrise"
+  },
+  "duration": "1 hr 39 mins",
+  "genres": [
+    "Horror"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/evil-dead-rise-et00349309-1689593817.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/evil-dead-rise-et00349309-1689593817.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "English"
+  ],
+  "name": "Evil Dead Rise",
+  "rating": "A",
+  "releaseDate": "2023-04-21",
+  "slug": "evil-dead-rise",
+  "version": 1
+}

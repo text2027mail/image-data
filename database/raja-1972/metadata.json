@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_raja"
+  },
+  "duration": "2 hrs 46 mins",
+  "genres": [
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/raja-et00076352-24-05-2018-10-14-22.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/raja-et00076352-24-05-2018-10-14-22.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Tamil"
+  ],
+  "name": "Raja (1972)",
+  "rating": "U",
+  "releaseDate": "1972-01-26",
+  "slug": "raja-1972",
+  "version": 1
+}

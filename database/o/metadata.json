@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_o",
+    "moviesdb": "ET00079890"
+  },
+  "duration": "-",
+  "genres": [
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/o-et00023128-1764430696.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00079890-vvvccmanfv-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Tamil"
+  ],
+  "name": "O",
+  "rating": "-",
+  "releaseDate": "2014-07-18",
+  "slug": "o",
+  "version": 1
+}

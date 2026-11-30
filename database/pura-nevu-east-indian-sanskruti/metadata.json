@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_puranevueastindiansanskruti"
+  },
+  "duration": "2 hrs 34 mins",
+  "genres": [
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 324,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/pura-nevu-east-indian-sanskruti-et00466992-1760520773.jpg",
+      "type": "original",
+      "width": 576
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/pura-nevu-east-indian-sanskruti-et00466992-1760520773.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Marathi"
+  ],
+  "name": "Pura Nevu East Indian Sanskruti",
+  "rating": "U",
+  "releaseDate": "2025-10-17",
+  "slug": "pura-nevu-east-indian-sanskruti",
+  "version": 1
+}

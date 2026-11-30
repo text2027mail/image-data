@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_blast",
+    "moviesdb": "ET00500207"
+  },
+  "duration": "2 hrs 24 mins",
+  "genres": [
+    "Action",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/blast-et00500207-1779348836.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 437,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00500207-tyvwyuvtsv-portrait.jpg",
+      "type": "original",
+      "width": 291
+    }
+  },
+  "languages": [
+    "Tamil"
+  ],
+  "name": "Blast",
+  "rating": "UA16",
+  "releaseDate": "2026-05-28",
+  "slug": "blast",
+  "version": 1
+}

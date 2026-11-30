@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_udaipurfileskanhaiyalaltailormurder"
+  },
+  "duration": "2 hrs 5 mins",
+  "genres": [
+    "Crime",
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 324,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/udaipur-files-kanhaiya-lal-tailor-murder-et00440409-1752213211.jpg",
+      "type": "original",
+      "width": 576
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/udaipur-files-kanhaiya-lal-tailor-murder-et00440409-1752213211.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "Udaipur Files: Kanhaiya Lal Tailor Murder",
+  "rating": "A",
+  "releaseDate": "2025-08-08",
+  "slug": "udaipur-files-kanhaiya-lal-tailor-murder",
+  "version": 1
+}

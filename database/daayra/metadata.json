@@ -1,0 +1,38 @@
+{
+  "codes": {
+    "bms": "_t_daayra",
+    "moviesdb": "ET00464392"
+  },
+  "duration": "2 hrs 23 mins",
+  "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/daayra-et00514825-1788165634.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00464392-vblpewyqnm-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi",
+    "Malayalam"
+  ],
+  "name": "Daayra",
+  "rating": "A",
+  "releaseDate": "2026-09-18",
+  "slug": "daayra",
+  "version": 1
+}

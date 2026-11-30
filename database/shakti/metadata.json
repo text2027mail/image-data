@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_shakti",
+    "moviesdb": "ET00488922"
+  },
+  "duration": "2 hrs 9 mins",
+  "genres": [
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "derived": true,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/shakti-et00488922-1771931880.jpg",
+      "type": "poster-bars",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 540,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00488922-tjmdsmpwka-portrait.jpg",
+      "type": "original",
+      "width": 360
+    }
+  },
+  "languages": [
+    "Gujarati"
+  ],
+  "name": "Shakti",
+  "rating": "A",
+  "releaseDate": "2026-02-27",
+  "slug": "shakti",
+  "version": 1
+}

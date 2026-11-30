@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_allthebestpandya"
+  },
+  "duration": "2 hrs 20 mins",
+  "genres": [
+    "Comedy",
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/all-the-best-pandya-et00432831-1740136851.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/all-the-best-pandya-et00432831-1740136851.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Gujarati"
+  ],
+  "name": "All The Best Pandya",
+  "rating": "UA13",
+  "releaseDate": "2025-03-14",
+  "slug": "all-the-best-pandya",
+  "version": 1
+}

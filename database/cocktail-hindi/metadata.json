@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_cocktail"
+  },
+  "duration": "2 hrs 27 mins",
+  "genres": [
+    "Comedy",
+    "Drama",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/cocktail-et00009840-15-05-2018-06-08-58.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/cocktail-et00009840-15-05-2018-06-08-58.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "Cocktail (Hindi)",
+  "rating": "UA",
+  "releaseDate": "2012-07-13",
+  "slug": "cocktail-hindi",
+  "version": 1
+}

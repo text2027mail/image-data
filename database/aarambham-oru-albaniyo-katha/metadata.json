@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_aarambhamorualbaniyokatha"
+  },
+  "duration": "1 hr 48 mins",
+  "genres": [
+    "Drama",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/aarambham-oru-albaniyo-katha-et00521365-1791424771.jpg",
+      "type": "fallback",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/aarambham-oru-albaniyo-katha-et00521365-1791424771.jpg",
+      "type": "fallback",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Malayalam"
+  ],
+  "name": "Aarambham Oru Albaniyo Katha",
+  "rating": "UA13",
+  "releaseDate": "2026-10-09",
+  "slug": "aarambham-oru-albaniyo-katha",
+  "version": 1
+}

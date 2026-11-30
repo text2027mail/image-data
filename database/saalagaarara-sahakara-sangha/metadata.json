@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_saalagaararasahakarasangha",
+    "moviesdb": "ET00512390"
+  },
+  "duration": "2 hrs 9 mins",
+  "genres": [
+    "Comedy",
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 291,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/saalagaarara-sahakara-sangha-et00512390-1786624005.jpg",
+      "type": "original",
+      "width": 518
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 393,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00512390-pmzbzhswvu-portrait.jpg",
+      "type": "original",
+      "width": 261
+    }
+  },
+  "languages": [
+    "Kannada"
+  ],
+  "name": "Saalagaarara Sahakara Sangha",
+  "rating": "A",
+  "releaseDate": "2026-09-11",
+  "slug": "saalagaarara-sahakara-sangha",
+  "version": 1
+}

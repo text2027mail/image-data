@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_ondimuniyumnallapadanum",
+    "moviesdb": "ET00470042"
+  },
+  "duration": "2 hrs 1 min",
+  "genres": [
+    "Comedy",
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/ondimuniyum-nallapadanum-et00470042-1762515554.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00470042-jwzmfmbzja-portrait.jpg",
+      "type": "fallback",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Tamil"
+  ],
+  "name": "Ondimuniyum Nallapadanum",
+  "rating": "U",
+  "releaseDate": "2025-11-28",
+  "slug": "ondimuniyum-nallapadanum",
+  "version": 1
+}

@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_justmarriedcom",
+    "moviesdb": "ET00484290"
+  },
+  "duration": "1 hr 30 mins",
+  "genres": [
+    "Comedy",
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 291,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/just-marriedcom-et00484290-1769832001.jpg",
+      "type": "original",
+      "width": 518
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 486,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00484290-qfpcagdtem-portrait.jpg",
+      "type": "original",
+      "width": 324
+    }
+  },
+  "languages": [
+    "Konkani"
+  ],
+  "name": "Just Married.com",
+  "rating": "UA 7",
+  "releaseDate": "2026-02-06",
+  "slug": "just-married-com",
+  "version": 1
+}

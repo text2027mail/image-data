@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_blackmail"
+  },
+  "duration": "2 hrs 1 min",
+  "genres": [
+    "Drama",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/blackmail-et00452580-1752213135.jpg",
+      "type": "fallback",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/blackmail-et00452580-1752213135.jpg",
+      "type": "fallback",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Tamil"
+  ],
+  "name": "Blackmail",
+  "rating": "UA13",
+  "releaseDate": "2025-09-12",
+  "slug": "blackmail",
+  "version": 1
+}

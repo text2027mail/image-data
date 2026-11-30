@@ -1,0 +1,37 @@
+{
+  "codes": {
+    "bms": "_t_sukhamanosukhamann",
+    "moviesdb": "ET00484537"
+  },
+  "duration": "1 hr 47 mins",
+  "genres": [
+    "Comedy",
+    "Drama",
+    "Fantasy"
+  ],
+  "images": {
+    "landscape": {
+      "derived": true,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/sukhamano-sukhamann-et00484537-1770031537.jpg",
+      "type": "poster-bars",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00484537-wmfcaknhbe-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Malayalam"
+  ],
+  "name": "Sukhamano Sukhamann",
+  "rating": "U",
+  "releaseDate": "2026-02-13",
+  "slug": "sukhamano-sukhamann",
+  "version": 1
+}

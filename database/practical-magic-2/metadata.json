@@ -1,0 +1,37 @@
+{
+  "codes": {
+    "bms": "_t_practicalmagic2",
+    "moviesdb": "ET00496198"
+  },
+  "duration": "2 hrs 9 mins",
+  "genres": [
+    "Comedy",
+    "Fantasy",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/practical-magic-2-et00496198-1786540688.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00496198-hlwsdpplcn-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "English"
+  ],
+  "name": "Practical Magic 2",
+  "rating": "A",
+  "releaseDate": "2026-09-11",
+  "slug": "practical-magic-2",
+  "version": 1
+}

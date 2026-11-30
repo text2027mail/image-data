@@ -1,0 +1,38 @@
+{
+  "codes": {
+    "bms": "_t_mowgli",
+    "moviesdb": "ET00469694"
+  },
+  "duration": "2 hrs 40 mins",
+  "genres": [
+    "Action",
+    "Adventure",
+    "Drama",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/mowgli-2025-et00469694-1765371179.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00469694-tavefgazug-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Telugu"
+  ],
+  "name": "Mowgli (2025)",
+  "rating": "A",
+  "releaseDate": "2025-12-13",
+  "slug": "mowgli-2025",
+  "version": 1
+}

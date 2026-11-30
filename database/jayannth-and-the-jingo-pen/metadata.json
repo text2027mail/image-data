@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_jayannththejingopen"
+  },
+  "duration": "2 hrs 11 mins",
+  "genres": [
+    "Family",
+    "Fantasy"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/jayannth-and-the-jingo-pen-et00526028-1794376831.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/jayannth-and-the-jingo-pen-et00526028-1794376831.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Telugu"
+  ],
+  "name": "Jayannth & the Jingo Pen",
+  "rating": "UA 7",
+  "releaseDate": "2026-11-14",
+  "slug": "jayannth-and-the-jingo-pen",
+  "version": 1
+}

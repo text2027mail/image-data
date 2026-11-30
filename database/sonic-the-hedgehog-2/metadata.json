@@ -1,0 +1,37 @@
+{
+  "codes": {
+    "bms": "_t_sonicthehedgehog2"
+  },
+  "duration": "2 hrs 3 mins",
+  "genres": [
+    "Action",
+    "Adventure",
+    "Animation",
+    "Family"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/sonic-the-hedgehog-2-et00311860-1658323160.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/sonic-the-hedgehog-2-et00311860-1658323160.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "English"
+  ],
+  "name": "Sonic: The Hedgehog 2",
+  "rating": "U",
+  "releaseDate": "2022-04-22",
+  "slug": "sonic-the-hedgehog-2",
+  "version": 1
+}

@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_constable"
+  },
+  "duration": "2 hrs 10 mins",
+  "genres": [
+    "Crime",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/constable-et00453885-1752648431.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/constable-et00453885-1752648431.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Telugu"
+  ],
+  "name": "Constable",
+  "rating": "UA16",
+  "releaseDate": "2025-10-10",
+  "slug": "constable",
+  "version": 1
+}

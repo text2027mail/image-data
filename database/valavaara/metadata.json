@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_valavaara",
+    "moviesdb": "ET00463120"
+  },
+  "duration": "1 hr 53 mins",
+  "genres": [
+    "Drama",
+    "Family"
+  ],
+  "images": {
+    "landscape": {
+      "derived": true,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/valavaara-et00463120-1758175430.jpg",
+      "type": "poster-bars",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00463120-rrgzesjqcj-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Kannada"
+  ],
+  "name": "Valavaara",
+  "rating": "U",
+  "releaseDate": "2026-01-30",
+  "slug": "valavaara",
+  "version": 1
+}

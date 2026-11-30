@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_kalhonaaho"
+  },
+  "duration": "3 hrs 6 mins",
+  "genres": [
+    "Comedy",
+    "Drama",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/kal-ho-naa-ho-et00006642-04-04-2018-01-55-50.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/kal-ho-naa-ho-et00006642-04-04-2018-01-55-50.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "Kal Ho Naa Ho",
+  "rating": "U",
+  "releaseDate": "2003-03-10",
+  "slug": "kal-ho-naa-ho",
+  "version": 1
+}

@@ -1,0 +1,41 @@
+{
+  "codes": {
+    "bms": "_t_cult",
+    "moviesdb": "ET00476255"
+  },
+  "duration": "2 hrs 32 mins",
+  "genres": [
+    "Action",
+    "Drama",
+    "Horror",
+    "Psychological",
+    "Romantic",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/cult-2026-et00476255-1766137386.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 540,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00476255-tftubaejfk-portrait.jpg",
+      "type": "original",
+      "width": 360
+    }
+  },
+  "languages": [
+    "Kannada",
+    "Telugu"
+  ],
+  "name": "Cult (2026)",
+  "rating": "A",
+  "releaseDate": "2026-01-22",
+  "slug": "cult-2026",
+  "version": 1
+}

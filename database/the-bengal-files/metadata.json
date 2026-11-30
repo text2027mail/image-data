@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_thebengalfiles"
+  },
+  "duration": "3 hrs 25 mins",
+  "genres": [
+    "Drama",
+    "Historical"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/the-bengal-files-et00423690-1755498317.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/the-bengal-files-et00423690-1755498317.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "The Bengal Files",
+  "rating": "A",
+  "releaseDate": "2025-09-05",
+  "slug": "the-bengal-files",
+  "version": 1
+}

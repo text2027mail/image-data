@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_fathersday",
+    "moviesdb": "ET00454710"
+  },
+  "duration": "2 hrs 12 mins",
+  "genres": [
+    "Adventure",
+    "Comedy"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/father-s-day-et00454710-1783668384.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00454710-svrlkxbkpt-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Kannada"
+  ],
+  "name": "Father's Day",
+  "rating": "UA 7",
+  "releaseDate": "2026-07-17",
+  "slug": "fathers-day",
+  "version": 1
+}

@@ -1,0 +1,37 @@
+{
+  "codes": {
+    "bms": "_t_thanal"
+  },
+  "duration": "2 hrs 8 mins",
+  "genres": [
+    "Action",
+    "Suspense",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/thanal-et00461835-1757402063.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/thanal-et00461835-1757402063.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi",
+    "Tamil"
+  ],
+  "name": "Thanal",
+  "rating": "UA16",
+  "releaseDate": "2025-09-12",
+  "slug": "thanal",
+  "version": 1
+}

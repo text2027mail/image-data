@@ -1,0 +1,37 @@
+{
+  "codes": {
+    "bms": "_t_kiskiskopyaarkaroon2",
+    "moviesdb": "ET00440208"
+  },
+  "duration": "2 hrs 22 mins",
+  "genres": [
+    "Comedy",
+    "Drama",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/kis-kisko-pyaar-karoon-2-et00440208-1767697663.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00440208-clxyzchdzm-portrait.jpg",
+      "type": "fallback",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "Kis Kisko Pyaar Karoon 2",
+  "rating": "UA16",
+  "releaseDate": "2025-12-12",
+  "slug": "kis-kisko-pyaar-karoon-2",
+  "version": 1
+}

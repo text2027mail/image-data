@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_haseenamaanjaayegi"
+  },
+  "duration": "2 hrs 32 mins",
+  "genres": [
+    "Comedy",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 261,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/haseena-maan-jaayegi-et00500228-1779354558.jpg",
+      "type": "original",
+      "width": 466
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/haseena-maan-jaayegi-et00500228-1779354558.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "Haseena Maan Jaayegi",
+  "rating": "U",
+  "releaseDate": "1999-06-25",
+  "slug": "haseena-maan-jaayegi",
+  "version": 1
+}

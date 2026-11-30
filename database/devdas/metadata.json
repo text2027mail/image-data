@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_devdas"
+  },
+  "duration": "3 hrs 5 mins",
+  "genres": [
+    "Drama",
+    "Period",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/devdas-et00065537-20-11-2017-08-20-18.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/devdas-et00065537-20-11-2017-08-20-18.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "Devdas",
+  "rating": "U",
+  "releaseDate": "2002-07-12",
+  "slug": "devdas",
+  "version": 1
+}

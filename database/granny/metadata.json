@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_granny",
+    "moviesdb": "ET00483507"
+  },
+  "duration": "2 hrs 4 mins",
+  "genres": [
+    "Horror",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/granny-et00483507-1769497836.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00483507-nenlqljgma-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Tamil"
+  ],
+  "name": "Granny",
+  "rating": "UA16",
+  "releaseDate": "2026-01-30",
+  "slug": "granny",
+  "version": 1
+}

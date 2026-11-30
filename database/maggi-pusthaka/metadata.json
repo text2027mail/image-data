@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_maggipusthaka",
+    "moviesdb": "ET00482162"
+  },
+  "duration": "2 hrs 33 mins",
+  "genres": [
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "derived": true,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/maggi-pusthaka-et00482162-1768635259.jpg",
+      "type": "poster-bars",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00482162-xfrsytkfee-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Kannada"
+  ],
+  "name": "Maggi Pusthaka",
+  "rating": "UA16",
+  "releaseDate": "2026-02-13",
+  "slug": "maggi-pusthaka",
+  "version": 1
+}

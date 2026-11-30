@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_oyebhootnike"
+  },
+  "duration": "2 hrs 29 mins",
+  "genres": [
+    "Comedy",
+    "Drama",
+    "Horror"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 324,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/oye-bhootni-ke-et00415593-1732269978.jpg",
+      "type": "original",
+      "width": 576
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/oye-bhootni-ke-et00415593-1732269978.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "Oye Bhootni Ke",
+  "rating": "UA16",
+  "releaseDate": "2025-04-25",
+  "slug": "oye-bhootni-ke",
+  "version": 1
+}

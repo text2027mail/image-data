@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_jijai"
+  },
+  "duration": "1 hr 37 mins",
+  "genres": [
+    "Crime",
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/jijai-et00525919-1794315569.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/jijai-et00525919-1794315569.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Marathi"
+  ],
+  "name": "Jijai",
+  "rating": "A",
+  "releaseDate": "2026-11-20",
+  "slug": "jijai",
+  "version": 1
+}

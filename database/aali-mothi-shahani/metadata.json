@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_aalimothishahani"
+  },
+  "duration": "2 hrs 26 mins",
+  "genres": [
+    "Comedy",
+    "Family",
+    "Fantasy"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/aali-mothi-shahani-et00515242-1788341125.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/aali-mothi-shahani-et00515242-1788341125.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Marathi"
+  ],
+  "name": "Aali Mothi Shahani",
+  "rating": "UA13",
+  "releaseDate": "2026-10-02",
+  "slug": "aali-mothi-shahani",
+  "version": 1
+}

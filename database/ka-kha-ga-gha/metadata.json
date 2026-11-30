@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_kakhagagha",
+    "moviesdb": "ET00486198"
+  },
+  "duration": "1 hr 51 mins",
+  "genres": [
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/ka-kha-ga-gha-et00486198-1770702088.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00486198-fxzctnryxg-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Gujarati"
+  ],
+  "name": "Ka Kha Ga Gha",
+  "rating": "U",
+  "releaseDate": "2026-02-27",
+  "slug": "ka-kha-ga-gha",
+  "version": 1
+}

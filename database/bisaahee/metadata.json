@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_bisaahee"
+  },
+  "duration": "1 hr 46 mins",
+  "genres": [
+    "Horror",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/bisaahee-et00463786-1758521471.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/bisaahee-et00463786-1758521471.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "Bisaahee",
+  "rating": "UA",
+  "releaseDate": "2025-09-25",
+  "slug": "bisaahee",
+  "version": 1
+}

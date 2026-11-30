@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_mirapakaya"
+  },
+  "duration": "2 hrs 36 mins",
+  "genres": [
+    "Action",
+    "Comedy"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/mirapakaya-et00005851-1676872148.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/mirapakaya-et00005851-1676872148.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Telugu"
+  ],
+  "name": "Mirapakaya",
+  "rating": "UA",
+  "releaseDate": "2011-01-13",
+  "slug": "mirapakaya",
+  "version": 1
+}

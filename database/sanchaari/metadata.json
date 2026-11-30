@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_sanchaari"
+  },
+  "duration": "2 hrs 17 mins",
+  "genres": [
+    "Drama",
+    "Fantasy"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/sanchaari-et00519615-1790601084.jpg",
+      "type": "fallback",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/sanchaari-et00519615-1790601084.jpg",
+      "type": "fallback",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Telugu"
+  ],
+  "name": "Sanchaari",
+  "rating": "UA16",
+  "releaseDate": "2026-10-01",
+  "slug": "sanchaari",
+  "version": 1
+}

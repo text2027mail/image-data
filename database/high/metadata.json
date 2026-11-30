@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_high"
+  },
+  "duration": "2 hrs 19 mins",
+  "genres": [
+    "Comedy",
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 324,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/high-et00524564-1793257976.jpg",
+      "type": "original",
+      "width": 576
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/high-et00524564-1793257976.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Telugu"
+  ],
+  "name": "High",
+  "rating": "UA16",
+  "releaseDate": "2026-11-27",
+  "slug": "high",
+  "version": 1
+}

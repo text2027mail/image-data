@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_marmaguhai"
+  },
+  "duration": "1 hr 34 mins",
+  "genres": [
+    "Adventure",
+    "Horror",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 324,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/marma-guhai-et00510436-1785826267.jpg",
+      "type": "original",
+      "width": 576
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/marma-guhai-et00510436-1785826267.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Tamil"
+  ],
+  "name": "Marma Guhai",
+  "rating": "A",
+  "releaseDate": "2026-08-07",
+  "slug": "marma-guhai",
+  "version": 1
+}

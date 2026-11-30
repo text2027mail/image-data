@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_ithaanufriendship",
+    "moviesdb": "ET00485319"
+  },
+  "duration": "1 hr 49 mins",
+  "genres": [
+    "Drama",
+    "Suspense"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 324,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/ithaanu-friendship-et00485319-1770280982.jpg",
+      "type": "original",
+      "width": 576
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00485319-ydtmnazupx-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Malayalam"
+  ],
+  "name": "Ithaanu Friendship",
+  "rating": "UA16",
+  "releaseDate": "2026-02-06",
+  "slug": "ithaanu-friendship",
+  "version": 1
+}

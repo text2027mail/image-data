@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_btsworldtourariranginbuenosairesliveviewing"
+  },
+  "duration": "3 hrs 15 mins",
+  "genres": [
+    "Musical"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/bts-world-tour-arirang-in-buenos-aires-live-viewing-delayed-et00517728-1789634502.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/bts-world-tour-arirang-in-buenos-aires-live-viewing-delayed-et00517728-1789634502.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Korean"
+  ],
+  "name": "BTS World Tour Arirang in Buenos Aires: Live Viewing (Delayed)",
+  "rating": "UA13",
+  "releaseDate": "2026-10-25",
+  "slug": "bts-world-tour-arirang-in-buenos-aires-live-viewing-delayed",
+  "version": 1
+}

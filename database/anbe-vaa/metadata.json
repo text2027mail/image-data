@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_anbevaa"
+  },
+  "duration": "2 hrs 54 mins",
+  "genres": [
+    "Comedy",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/anbe-vaa-et00302312-18-12-2020-11-20-47.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/anbe-vaa-et00302312-18-12-2020-11-20-47.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Tamil"
+  ],
+  "name": "Anbe Vaa",
+  "rating": "U",
+  "releaseDate": "1966-01-01",
+  "slug": "anbe-vaa",
+  "version": 1
+}

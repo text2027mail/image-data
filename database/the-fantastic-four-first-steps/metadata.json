@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_thefantasticfourfirststeps"
+  },
+  "duration": "1 hr 55 mins",
+  "genres": [
+    "Action",
+    "Adventure",
+    "Sci-Fi"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/the-fantastic-four-first-steps-et00454386-1752902991.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/the-fantastic-four-first-steps-et00454386-1752902991.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "English"
+  ],
+  "name": "The Fantastic Four: First Steps",
+  "rating": "UA13",
+  "releaseDate": "2025-07-25",
+  "slug": "the-fantastic-four-first-steps",
+  "version": 1
+}

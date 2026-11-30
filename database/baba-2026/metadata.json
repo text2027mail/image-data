@@ -1,0 +1,30 @@
+{
+  "codes": {
+    "moviesdb": "ET00498904"
+  },
+  "duration": null,
+  "genres": [],
+  "images": {
+    "landscape": {
+      "derived": true,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00498904-jgpayumvun-portrait.jpg",
+      "type": "poster-bars",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00498904-jgpayumvun-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [],
+  "name": "Baba (2026)",
+  "rating": null,
+  "releaseDate": "2026-12-04",
+  "slug": "baba-2026",
+  "version": 1
+}

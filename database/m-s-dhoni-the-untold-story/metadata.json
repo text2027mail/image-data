@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_msdhonitheuntoldstory"
+  },
+  "duration": "3 hrs 5 mins",
+  "genres": [
+    "Biography",
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/ms-dhoni-the-untold-story-et00045306-1683880936.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/ms-dhoni-the-untold-story-et00045306-1683880936.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Telugu"
+  ],
+  "name": "M.S. Dhoni: The Untold Story",
+  "rating": "U",
+  "releaseDate": "2016-09-30",
+  "slug": "m-s-dhoni-the-untold-story",
+  "version": 1
+}

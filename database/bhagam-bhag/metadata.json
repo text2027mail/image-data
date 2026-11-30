@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_bhagambhag"
+  },
+  "duration": "2 hrs 32 mins",
+  "genres": [
+    "Comedy",
+    "Crime",
+    "Mystery"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/bhagam-bhag-et00000066-23-01-2021-08-00-15.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/bhagam-bhag-et00000066-23-01-2021-08-00-15.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "Bhagam Bhag",
+  "rating": "U",
+  "releaseDate": "2006-12-22",
+  "slug": "bhagam-bhag",
+  "version": 1
+}

@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_hikora"
+  },
+  "duration": "2 hrs 12 mins",
+  "genres": [
+    "Drama",
+    "Psychological",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/hikora-et00470000-1762501401.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/hikora-et00470000-1762501401.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Kannada"
+  ],
+  "name": "Hikora",
+  "rating": "UA",
+  "releaseDate": "2025-11-14",
+  "slug": "hikora",
+  "version": 1
+}

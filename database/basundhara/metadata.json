@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_basundhara",
+    "moviesdb": "ET00493772"
+  },
+  "duration": "1 hr 27 mins",
+  "genres": [
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "derived": true,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/basundhara-et00493772-1775061129.jpg",
+      "type": "poster-bars",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00493772-eryvbeubjy-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Bengali"
+  ],
+  "name": "Basundhara",
+  "rating": "U",
+  "releaseDate": "2026-04-03",
+  "slug": "basundhara",
+  "version": 1
+}

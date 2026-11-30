@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_yenennaiedhoseidhai"
+  },
+  "duration": "2 hrs 30 mins",
+  "genres": [
+    "Drama",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/yen-ennai-edho-seidhai-et00510207-1785740755.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/yen-ennai-edho-seidhai-et00510207-1785740755.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Tamil"
+  ],
+  "name": "Yen Ennai Edho Seidhai",
+  "rating": "A",
+  "releaseDate": "2026-09-04",
+  "slug": "yen-ennai-edho-seidhai",
+  "version": 1
+}

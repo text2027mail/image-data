@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_damadummastkalandar",
+    "moviesdb": "ET00500120"
+  },
+  "duration": "2 hrs 29 mins",
+  "genres": [
+    "Action",
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/dama-dum-mast-kalandar-et00500120-1779347523.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00500120-qcskegndmb-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Punjabi"
+  ],
+  "name": "Dama Dum Mast Kalandar",
+  "rating": "UA16",
+  "releaseDate": "2026-05-22",
+  "slug": "dama-dum-mast-kalandar",
+  "version": 1
+}

@@ -1,0 +1,37 @@
+{
+  "codes": {
+    "bms": "_t_angikaaram",
+    "moviesdb": "ET00448626"
+  },
+  "duration": "2 hrs 20 mins",
+  "genres": [
+    "Action",
+    "Drama",
+    "Sports"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/agnikaaram-et00448626-1749109325.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00448626-rryvbgzqzx-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Tamil"
+  ],
+  "name": "Angikaaram",
+  "rating": "U",
+  "releaseDate": "2026-06-26",
+  "slug": "angikaaram",
+  "version": 1
+}

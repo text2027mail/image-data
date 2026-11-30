@@ -1,0 +1,37 @@
+{
+  "codes": {
+    "bms": "_t_ganga"
+  },
+  "duration": "2 hrs 48 mins",
+  "genres": [
+    "Comedy",
+    "Drama",
+    "Horror",
+    "Suspense"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/ganga-et00030041-23-03-2017-06-50-18.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/ganga-et00030041-23-03-2017-06-50-18.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Telugu"
+  ],
+  "name": "Ganga",
+  "rating": "UA",
+  "releaseDate": "2015-04-17",
+  "slug": "ganga",
+  "version": 1
+}

@@ -1,0 +1,37 @@
+{
+  "codes": {
+    "bms": "_t_ghulam"
+  },
+  "duration": "2 hrs 42 mins",
+  "genres": [
+    "Action",
+    "Crime",
+    "Drama",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 324,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/ghulam-et00001348-1741858590.jpg",
+      "type": "original",
+      "width": 576
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/ghulam-et00001348-1741858590.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "Ghulam",
+  "rating": "A",
+  "releaseDate": "1998-06-19",
+  "slug": "ghulam",
+  "version": 1
+}

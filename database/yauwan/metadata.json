@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_yauwan"
+  },
+  "duration": "1 hr 37 mins",
+  "genres": [
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/yauwan-et00446207-1747312219.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/yauwan-et00446207-1747312219.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "Yauwan",
+  "rating": "A",
+  "releaseDate": "2025-05-15",
+  "slug": "yauwan",
+  "version": 1
+}

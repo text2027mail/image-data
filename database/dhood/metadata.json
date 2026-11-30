@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_dhood"
+  },
+  "duration": "1 hr 37 mins",
+  "genres": [
+    "Drama",
+    "Mystery"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/dhood-et00518466-1792394188.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/dhood-et00518466-1792394188.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Rajasthani"
+  ],
+  "name": "Dhood",
+  "rating": "UA13",
+  "releaseDate": "2026-10-23",
+  "slug": "dhood",
+  "version": 1
+}

@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_tn2026",
+    "moviesdb": "ET00494120"
+  },
+  "duration": "2 hrs 18 mins",
+  "genres": [
+    "Action",
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 324,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/tn-2026-et00494120-1775448036.jpg",
+      "type": "original",
+      "width": 576
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 486,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00494120-dqfpcyrjre-portrait.jpg",
+      "type": "original",
+      "width": 324
+    }
+  },
+  "languages": [
+    "Tamil"
+  ],
+  "name": "TN 2026",
+  "rating": "UA13",
+  "releaseDate": "2026-04-10",
+  "slug": "tn-2026",
+  "version": 1
+}

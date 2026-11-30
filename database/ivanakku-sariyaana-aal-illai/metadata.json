@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_ivanakkusariyaanaaalillai"
+  },
+  "duration": "2 hrs 49 mins",
+  "genres": [
+    "Action",
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/ivanakku-sariyaana-aal-illai-et00300948-17-11-2020-07-17-27.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/ivanakku-sariyaana-aal-illai-et00300948-17-11-2020-07-17-27.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Tamil"
+  ],
+  "name": "Ivanakku Sariyaana Aal Illai",
+  "rating": "UA",
+  "releaseDate": "2020-11-20",
+  "slug": "ivanakku-sariyaana-aal-illai",
+  "version": 1
+}

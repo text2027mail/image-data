@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_rcbvsmitataipl2026",
+    "moviesdb": "ET00498718"
+  },
+  "duration": "4 hrs ",
+  "genres": [
+    "Sports"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/rcb-vs-mi-tata-ipl-2026-et00498718-1778244304.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 540,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00498718-pmxzzwfdhb-portrait.jpg",
+      "type": "original",
+      "width": 360
+    }
+  },
+  "languages": [
+    "English"
+  ],
+  "name": "RCB vs MI TATA IPL 2026",
+  "rating": "U",
+  "releaseDate": "2026-05-10",
+  "slug": "rcb-vs-mi-tata-ipl-2026",
+  "version": 1
+}

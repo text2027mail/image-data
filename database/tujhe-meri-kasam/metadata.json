@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_tujhemerikasam"
+  },
+  "duration": "2 hrs 35 mins",
+  "genres": [
+    "Drama",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/tujhe-meri-kasam-et00003246-26-08-2016-11-27-19.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/tujhe-meri-kasam-et00003246-26-08-2016-11-27-19.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "Tujhe Meri Kasam",
+  "rating": "UA",
+  "releaseDate": "2003-01-03",
+  "slug": "tujhe-meri-kasam",
+  "version": 1
+}

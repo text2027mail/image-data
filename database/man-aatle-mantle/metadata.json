@@ -1,0 +1,37 @@
+{
+  "codes": {
+    "bms": "_t_manaatlemantle",
+    "moviesdb": "ET00483831"
+  },
+  "duration": "2 hrs 28 mins",
+  "genres": [
+    "Action",
+    "Drama",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/man-aatle-mantle-et00483831-1769602858.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00483831-pzeqevfmhn-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Marathi"
+  ],
+  "name": "Man Aatle Mantle",
+  "rating": "UA13",
+  "releaseDate": "2026-02-13",
+  "slug": "man-aatle-mantle",
+  "version": 1
+}

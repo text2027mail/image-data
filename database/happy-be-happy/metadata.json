@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_happybehappy"
+  },
+  "duration": "2 hrs 32 mins",
+  "genres": [
+    "Action",
+    "Drama",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/happy-be-happy-et00493711-1775039560.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/happy-be-happy-et00493711-1775039560.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Malayalam"
+  ],
+  "name": "Happy Be Happy",
+  "rating": "U",
+  "releaseDate": "2006-01-27",
+  "slug": "happy-be-happy",
+  "version": 1
+}

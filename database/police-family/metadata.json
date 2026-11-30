@@ -1,0 +1,37 @@
+{
+  "codes": {
+    "bms": "_t_policefamily",
+    "moviesdb": "ET00490237"
+  },
+  "duration": "2 hrs 5 mins",
+  "genres": [
+    "Crime",
+    "Suspense",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/police-family-et00490237-1772691397.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 540,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00490237-vxuqgrudbz-portrait.jpg",
+      "type": "original",
+      "width": 360
+    }
+  },
+  "languages": [
+    "Tamil"
+  ],
+  "name": "Police Family",
+  "rating": "UA16",
+  "releaseDate": "2026-03-13",
+  "slug": "police-family",
+  "version": 1
+}

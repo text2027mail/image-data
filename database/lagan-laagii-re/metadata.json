@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_laganlaagiire",
+    "moviesdb": "ET00480946"
+  },
+  "duration": "2 hrs 46 mins",
+  "genres": [
+    "Comedy",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/lagan-laagii-re-et00480946-1767949198.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00480946-wpkluhnfbv-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Gujarati"
+  ],
+  "name": "Lagan Laagii Re",
+  "rating": "UA13",
+  "releaseDate": "2026-02-06",
+  "slug": "lagan-laagii-re",
+  "version": 1
+}

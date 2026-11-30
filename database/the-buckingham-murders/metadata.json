@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_thebuckinghammurders"
+  },
+  "duration": "1 hr 49 mins",
+  "genres": [
+    "Crime",
+    "Mystery",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/the-buckingham-murders-et00403265-1725256663.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/the-buckingham-murders-et00403265-1725256663.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "The Buckingham Murders",
+  "rating": "A",
+  "releaseDate": "2024-09-13",
+  "slug": "the-buckingham-murders",
+  "version": 1
+}

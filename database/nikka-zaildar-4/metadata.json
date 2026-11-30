@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_nikkazaildar4"
+  },
+  "duration": "2 hrs 16 mins",
+  "genres": [
+    "Comedy",
+    "Drama",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/nikka-zaildar-4-et00389034-1758460850.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/nikka-zaildar-4-et00389034-1758460850.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Punjabi"
+  ],
+  "name": "Nikka Zaildar 4",
+  "rating": "UA13",
+  "releaseDate": "2025-10-02",
+  "slug": "nikka-zaildar-4",
+  "version": 1
+}

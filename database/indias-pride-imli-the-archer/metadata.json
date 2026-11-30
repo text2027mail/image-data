@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_indiasprideimlithearcher"
+  },
+  "duration": "2 hrs 6 mins",
+  "genres": [
+    "Drama",
+    "Sports"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 324,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/india-s-pride-imli--the-archer-et00458835-1760088026.jpg",
+      "type": "original",
+      "width": 576
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/india-s-pride-imli--the-archer-et00458835-1760088026.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "India's Pride: Imli - The Archer",
+  "rating": "U",
+  "releaseDate": "2025-10-17",
+  "slug": "indias-pride-imli-the-archer",
+  "version": 1
+}

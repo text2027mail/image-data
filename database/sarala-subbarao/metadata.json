@@ -1,0 +1,38 @@
+{
+  "codes": {
+    "bms": "_t_saralasubbarao",
+    "moviesdb": "ET00465528"
+  },
+  "duration": "2 hrs 10 mins",
+  "genres": [
+    "Drama",
+    "Family",
+    "Period",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/sarala-subbarao-et00465528-1759729410.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00465528-qfgzntyptc-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Kannada"
+  ],
+  "name": "Sarala Subbarao",
+  "rating": "UA13",
+  "releaseDate": "2026-02-20",
+  "slug": "sarala-subbarao",
+  "version": 1
+}

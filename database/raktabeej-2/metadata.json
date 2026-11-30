@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_raktabeej2"
+  },
+  "duration": "2 hrs 31 mins",
+  "genres": [
+    "Action",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/raktabeej-2-et00451788-1755495573.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/raktabeej-2-et00451788-1755495573.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Bengali"
+  ],
+  "name": "Raktabeej 2",
+  "rating": "UA16",
+  "releaseDate": "2025-09-25",
+  "slug": "raktabeej-2",
+  "version": 1
+}

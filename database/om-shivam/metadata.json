@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_omshivam"
+  },
+  "duration": "1 hr 48 mins",
+  "genres": [
+    "Action",
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/om-shivam-et00453167-1756880074.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/om-shivam-et00453167-1756880074.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Kannada"
+  ],
+  "name": "Om Shivam",
+  "rating": "UA",
+  "releaseDate": "2025-09-05",
+  "slug": "om-shivam",
+  "version": 1
+}

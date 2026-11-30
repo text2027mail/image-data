@@ -1,0 +1,30 @@
+{
+  "codes": {
+    "moviesdb": "ET00498662"
+  },
+  "duration": null,
+  "genres": [],
+  "images": {
+    "landscape": {
+      "derived": true,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00498662-elxzlpdpue-portrait.jpg",
+      "type": "poster-bars",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00498662-elxzlpdpue-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [],
+  "name": "3Moorthilu",
+  "rating": null,
+  "releaseDate": "2027-04-09",
+  "slug": "3moorthilu",
+  "version": 1
+}

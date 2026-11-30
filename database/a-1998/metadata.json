@@ -1,0 +1,37 @@
+{
+  "codes": {
+    "bms": "_t_a"
+  },
+  "duration": "2 hrs 30 mins",
+  "genres": [
+    "Psychological",
+    "Romantic",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/a-1998-et00397695-1715335978.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/a-1998-et00397695-1715335978.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Kannada",
+    "Telugu"
+  ],
+  "name": "A (1998)",
+  "rating": "U",
+  "releaseDate": "1998-02-12",
+  "slug": "a-1998",
+  "version": 1
+}

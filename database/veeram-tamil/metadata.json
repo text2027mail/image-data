@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_veeram"
+  },
+  "duration": "2 hrs 36 mins",
+  "genres": [
+    "Action",
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/veeram-tamil-et00016903-28-10-2020-05-21-49.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/veeram-tamil-et00016903-28-10-2020-05-21-49.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Tamil"
+  ],
+  "name": "Veeram (Tamil)",
+  "rating": "U",
+  "releaseDate": "2014-01-10",
+  "slug": "veeram-tamil",
+  "version": 1
+}

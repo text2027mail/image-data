@@ -1,0 +1,37 @@
+{
+  "codes": {
+    "bms": "_t_ashakalaayiram",
+    "moviesdb": "ET00483527"
+  },
+  "duration": "2 hrs 16 mins",
+  "genres": [
+    "Comedy",
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/ashakal-aayiram-et00483527-1769504191.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 540,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00483527-zbsmqqdsmz-portrait.jpg",
+      "type": "original",
+      "width": 360
+    }
+  },
+  "languages": [
+    "Malayalam",
+    "Tamil"
+  ],
+  "name": "Ashakal Aayiram",
+  "rating": "U",
+  "releaseDate": "2026-02-06",
+  "slug": "ashakal-aayiram",
+  "version": 1
+}

@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_chettumeedhadhayyamnakembhayam",
+    "moviesdb": "ET00360039"
+  },
+  "duration": "1 hr 49 mins",
+  "genres": [
+    "Comedy",
+    "Horror"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 291,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/chettu-meedha-dhayyam-nakem-bhayam-et00360039-1772448468.jpg",
+      "type": "original",
+      "width": 518
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 486,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00360039-twpuxwmdqv-portrait.jpg",
+      "type": "original",
+      "width": 324
+    }
+  },
+  "languages": [
+    "Telugu"
+  ],
+  "name": "Chettu Meedha Dhayyam Nakem Bhayam",
+  "rating": "UA16",
+  "releaseDate": "2026-06-26",
+  "slug": "chettu-meedha-dhayyam-nakem-bhayam",
+  "version": 1
+}

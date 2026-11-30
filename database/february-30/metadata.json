@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_february30",
+    "moviesdb": "ET00487703"
+  },
+  "duration": "1 hr 32 mins",
+  "genres": [
+    "Horror",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/february-30-et00487703-1771396287.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 540,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00487703-wrqadrytzp-portrait.jpg",
+      "type": "original",
+      "width": 360
+    }
+  },
+  "languages": [
+    "Kannada"
+  ],
+  "name": "February 30",
+  "rating": "A",
+  "releaseDate": "2026-02-20",
+  "slug": "february-30",
+  "version": 1
+}

@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_jawan"
+  },
+  "duration": "2 hrs 49 mins",
+  "genres": [
+    "Action",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/jawan-et00330424-1693892482.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/jawan-et00330424-1693892482.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "Jawan",
+  "rating": "UA",
+  "releaseDate": "2023-09-07",
+  "slug": "jawan",
+  "version": 1
+}

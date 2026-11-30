@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_haiwan"
+  },
+  "duration": "2 hrs 17 mins",
+  "genres": [
+    "Suspense",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/haiwan-et00384089-1705573111.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/haiwan-et00384089-1705573111.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "Haiwan",
+  "rating": "UA",
+  "releaseDate": "2024-01-19",
+  "slug": "haiwan",
+  "version": 1
+}

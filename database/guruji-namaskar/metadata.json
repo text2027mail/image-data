@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_gurujinamaskar",
+    "moviesdb": "ET00502536"
+  },
+  "duration": "2 hrs 1 min",
+  "genres": [
+    "Drama",
+    "Social"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/guruji-namaskar-et00502536-1782106067.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00502536-yqankzpvrd-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Odia"
+  ],
+  "name": "Guruji Namaskar",
+  "rating": "U",
+  "releaseDate": "2026-07-10",
+  "slug": "guruji-namaskar",
+  "version": 1
+}

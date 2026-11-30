@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_nadodimanan"
+  },
+  "duration": "3 hrs 40 mins",
+  "genres": [
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/nadodi-manan-et00014148-22-12-2020-01-58-41.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/nadodi-manan-et00014148-22-12-2020-01-58-41.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Tamil"
+  ],
+  "name": "Nadodi Manan",
+  "rating": "U",
+  "releaseDate": "1958-08-22",
+  "slug": "nadodi-manan",
+  "version": 1
+}

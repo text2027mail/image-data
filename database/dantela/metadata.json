@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_dantela"
+  },
+  "duration": "3 hrs 23 mins",
+  "genres": [
+    "Horror",
+    "Mystery",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 324,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/dantela-et00459149-1755774380.jpg",
+      "type": "original",
+      "width": 576
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/dantela-et00459149-1755774380.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Chattisgarhi"
+  ],
+  "name": "Dantela",
+  "rating": "UA16",
+  "releaseDate": "2025-08-29",
+  "slug": "dantela",
+  "version": 1
+}

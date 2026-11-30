@@ -1,0 +1,37 @@
+{
+  "codes": {
+    "bms": "_t_motorcycle",
+    "moviesdb": "ET00467719"
+  },
+  "duration": "2 hrs 8 mins",
+  "genres": [
+    "Comedy",
+    "Drama",
+    "Family"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/motorcycle-et00467719-1765779237.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00467719-ndlpzgsgas-portrait.jpg",
+      "type": "fallback",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Odia"
+  ],
+  "name": "Motorcycle",
+  "rating": "UA13",
+  "releaseDate": "2025-12-19",
+  "slug": "motorcycle",
+  "version": 1
+}

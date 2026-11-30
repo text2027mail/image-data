@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_nafratein"
+  },
+  "duration": "1 hr 58 mins",
+  "genres": [
+    "Action",
+    "Drama",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/nafratein-et00450498-1750336205.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/nafratein-et00450498-1750336205.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "Nafratein",
+  "rating": "UA16",
+  "releaseDate": "2025-06-27",
+  "slug": "nafratein",
+  "version": 1
+}

@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_aajoardhangini",
+    "moviesdb": "ET00503612"
+  },
+  "duration": "2 hrs 25 mins",
+  "genres": [
+    "Drama",
+    "Family"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/aajo-ardhangini-et00503612-1781687007.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 540,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00503612-ccqclmrjft-portrait.jpg",
+      "type": "original",
+      "width": 360
+    }
+  },
+  "languages": [
+    "Bengali"
+  ],
+  "name": "Aajo Ardhangini",
+  "rating": "UA16",
+  "releaseDate": "2026-07-10",
+  "slug": "aajo-ardhangini",
+  "version": 1
+}

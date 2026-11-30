@@ -1,0 +1,39 @@
+{
+  "codes": {
+    "bms": "_t_damru",
+    "moviesdb": "ET00506275"
+  },
+  "duration": "2 hrs 40 mins",
+  "genres": [
+    "Action",
+    "Comedy",
+    "Drama",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/damru-et00073773-09-04-2018-11-43-34.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 486,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00506275-xxatmfdadj-portrait.jpg",
+      "type": "original",
+      "width": 324
+    }
+  },
+  "languages": [
+    "Bhojpuri",
+    "Gujarati"
+  ],
+  "name": "Damru",
+  "rating": "UA13",
+  "releaseDate": "2026-10-23",
+  "slug": "damru",
+  "version": 1
+}

@@ -1,0 +1,37 @@
+{
+  "codes": {
+    "bms": "_t_nirdhar",
+    "moviesdb": "ET00472164"
+  },
+  "duration": "1 hr 47 mins",
+  "genres": [
+    "Drama",
+    "Social",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/nirdhar-et00472164-1763983647.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00472164-ymmnvadgsh-portrait.jpg",
+      "type": "fallback",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Marathi"
+  ],
+  "name": "Nirdhar",
+  "rating": "UA 7",
+  "releaseDate": "2025-11-28",
+  "slug": "nirdhar",
+  "version": 1
+}

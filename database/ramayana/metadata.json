@@ -1,0 +1,42 @@
+{
+  "codes": {
+    "bms": "ET00451914",
+    "moviesdb": "ET00451914"
+  },
+  "duration": "3 hrs 15 mins",
+  "genres": [
+    "Action",
+    "Adventure",
+    "Drama",
+    "Mythological"
+  ],
+  "images": {
+    "landscape": {
+      "derived": true,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/namit-malhotra-s-ramayana-et00451914-1792999949.jpg",
+      "type": "poster-bars",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00451914-zymuzuclzq-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi",
+    "Kannada",
+    "Malayalam",
+    "Tamil",
+    "Telugu"
+  ],
+  "name": "Ramayana",
+  "rating": "U",
+  "releaseDate": "2026-11-05",
+  "slug": "ramayana",
+  "version": 1
+}

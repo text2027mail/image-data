@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_partyanimals"
+  },
+  "duration": "2 hrs 13 mins",
+  "genres": [
+    "Comedy"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 291,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/party-animals-et00519397-1794978798.jpg",
+      "type": "original",
+      "width": 518
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/party-animals-et00519397-1794978798.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "Party Animals",
+  "rating": "A",
+  "releaseDate": "2026-11-20",
+  "slug": "party-animals",
+  "version": 1
+}

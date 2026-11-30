@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_egoraman",
+    "moviesdb": "ET00500581"
+  },
+  "duration": "1 hr 57 mins",
+  "genres": [
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 324,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/ego-raman-et00500581-1779699941.jpg",
+      "type": "original",
+      "width": 576
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 540,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00500581-whfhdeqlas-portrait.jpg",
+      "type": "original",
+      "width": 360
+    }
+  },
+  "languages": [
+    "Tamil"
+  ],
+  "name": "Ego Raman",
+  "rating": "U",
+  "releaseDate": "2026-05-29",
+  "slug": "ego-raman",
+  "version": 1
+}

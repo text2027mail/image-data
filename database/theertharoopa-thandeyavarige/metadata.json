@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_theertharoopathandeyavarige"
+  },
+  "duration": "2 hrs 29 mins",
+  "genres": [
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/theertharoopa-thandeyavarige-et00476344-1765797326.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/theertharoopa-thandeyavarige-et00476344-1765797326.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Kannada"
+  ],
+  "name": "Theertharoopa Thandeyavarige",
+  "rating": "UA13",
+  "releaseDate": "2026-01-01",
+  "slug": "theertharoopa-thandeyavarige",
+  "version": 1
+}

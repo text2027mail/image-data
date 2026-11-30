@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_tibro"
+  },
+  "duration": "1 hr 45 mins",
+  "genres": [
+    "Action",
+    "Crime",
+    "Drama",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/tibro-et00526409-1795416017.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/tibro-et00526409-1795416017.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [],
+  "name": "Tibro",
+  "rating": "A",
+  "releaseDate": "2026-11-27",
+  "slug": "tibro",
+  "version": 1
+}

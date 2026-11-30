@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_kgf"
+  },
+  "duration": "2 hrs 34 mins",
+  "genres": [
+    "Action",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/kgf-et00061448-06-11-2020-11-59-33.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/kgf-et00061448-06-11-2020-11-59-33.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Kannada",
+    "Telugu"
+  ],
+  "name": "KGF",
+  "rating": "UA",
+  "releaseDate": "2018-12-21",
+  "slug": "kgf",
+  "version": 1
+}

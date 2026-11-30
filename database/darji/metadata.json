@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_darji",
+    "moviesdb": "ET00490677"
+  },
+  "duration": "2 hrs 7 mins",
+  "genres": [
+    "Drama",
+    "Family"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/darji-et00490677-1773061323.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 540,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00490677-laummvhaja-portrait.jpg",
+      "type": "original",
+      "width": 360
+    }
+  },
+  "languages": [
+    "Kannada"
+  ],
+  "name": "Darji",
+  "rating": "U",
+  "releaseDate": "2026-03-13",
+  "slug": "darji",
+  "version": 1
+}

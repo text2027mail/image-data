@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_unbrokentheunmuktchandstory"
+  },
+  "duration": "1 hr 31 mins",
+  "genres": [
+    "Documentary",
+    "Sports"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/unbroken-the-unmukt-chand-story-et00460553-1756722991.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/unbroken-the-unmukt-chand-story-et00460553-1756722991.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "English",
+    "Hindi"
+  ],
+  "name": "Unbroken: The Unmukt Chand Story",
+  "rating": "U",
+  "releaseDate": "2025-09-12",
+  "slug": "unbroken-the-unmukt-chand-story",
+  "version": 1
+}

@@ -1,0 +1,41 @@
+{
+  "codes": {
+    "bms": "_t_theodyssey",
+    "moviesdb": "ET00452034"
+  },
+  "duration": "2 hrs 55 mins",
+  "genres": [
+    "Action",
+    "Adventure",
+    "Drama",
+    "Fantasy"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/the-odyssey-et00480917-1778421834.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00452034-qrgdyxqlhb-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "English",
+    "Hindi",
+    "Tamil",
+    "Telugu"
+  ],
+  "name": "The Odyssey",
+  "rating": "A",
+  "releaseDate": "2026-07-17",
+  "slug": "the-odyssey",
+  "version": 1
+}

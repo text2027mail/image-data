@@ -1,0 +1,37 @@
+{
+  "codes": {
+    "bms": "_t_sarkaridamad",
+    "moviesdb": "ET00475589"
+  },
+  "duration": "2 hrs 49 mins",
+  "genres": [
+    "Comedy",
+    "Drama",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "derived": true,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/sarkari-damad-et00475589-1765444326.jpg",
+      "type": "poster-bars",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00475589-lwwzztghrw-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Chattisgarhi"
+  ],
+  "name": "Sarkari Damad",
+  "rating": "UA13",
+  "releaseDate": "2026-02-06",
+  "slug": "sarkari-damad",
+  "version": 1
+}

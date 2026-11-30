@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_gaheroaaishq",
+    "moviesdb": "ET00500636"
+  },
+  "duration": "2 hrs 1 min",
+  "genres": [
+    "Drama",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "derived": true,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/gahero-aa-ishq-et00500636-1779711597.jpg",
+      "type": "poster-bars",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00500636-vfxtehreya-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Sindhi"
+  ],
+  "name": "Gahero-aa-Ishq",
+  "rating": "UA13",
+  "releaseDate": "2026-05-29",
+  "slug": "gahero-aa-ishq",
+  "version": 1
+}

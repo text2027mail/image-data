@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_aakashhenonadirnaam",
+    "moviesdb": "ET00493767"
+  },
+  "duration": "1 hr 56 mins",
+  "genres": [
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "derived": true,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/aakash-heno-nadir-naam-et00493767-1775050132.jpg",
+      "type": "poster-bars",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00493767-xznvkdfhxk-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Assamese"
+  ],
+  "name": "Aakash Heno Nadir Naam",
+  "rating": "UA13",
+  "releaseDate": "2026-04-03",
+  "slug": "aakash-heno-nadir-naam",
+  "version": 1
+}

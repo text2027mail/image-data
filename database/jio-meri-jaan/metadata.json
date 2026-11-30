@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_jiomerijaan"
+  },
+  "duration": "2 hrs 24 mins",
+  "genres": [
+    "Action",
+    "Drama",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 324,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/jio-meri-jaan-et00522911-1792240422.jpg",
+      "type": "original",
+      "width": 576
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/jio-meri-jaan-et00522911-1792240422.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Bhojpuri"
+  ],
+  "name": "Jio Meri Jaan",
+  "rating": "UA",
+  "releaseDate": "2026-10-16",
+  "slug": "jio-meri-jaan",
+  "version": 1
+}

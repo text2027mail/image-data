@@ -1,0 +1,40 @@
+{
+  "codes": {
+    "bms": "_t_mandaadi",
+    "moviesdb": "ET00442702"
+  },
+  "duration": "2 hrs 34 mins",
+  "genres": [
+    "Action",
+    "Drama",
+    "Sports"
+  ],
+  "images": {
+    "landscape": {
+      "derived": true,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/mandaadi-et00442702-1784270048.jpg",
+      "type": "poster-bars",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 437,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00442702-ndpkdjzunf-portrait.jpg",
+      "type": "original",
+      "width": 291
+    }
+  },
+  "languages": [
+    "Hindi",
+    "Kannada",
+    "Tamil",
+    "Telugu"
+  ],
+  "name": "Mandaadi",
+  "rating": "UA16",
+  "releaseDate": "2026-09-10",
+  "slug": "mandaadi",
+  "version": 1
+}

@@ -1,0 +1,38 @@
+{
+  "codes": {
+    "bms": "_t_gathavaibhavam",
+    "moviesdb": "ET00470805"
+  },
+  "duration": "2 hrs 4 mins",
+  "genres": [
+    "Drama",
+    "Fantasy",
+    "Period",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/gatha-vaibhavam-et00470805-1763010151.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00470805-lkscjfflky-portrait.jpg",
+      "type": "fallback",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Telugu"
+  ],
+  "name": "Gatha Vaibhavam",
+  "rating": "UA16",
+  "releaseDate": "2026-01-01",
+  "slug": "gatha-vaibhavam",
+  "version": 1
+}

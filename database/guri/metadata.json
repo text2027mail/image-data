@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_guri"
+  },
+  "duration": "2 hrs 6 mins",
+  "genres": [
+    "Comedy",
+    "Suspense",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/guri-et00461480-1757313943.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/guri-et00461480-1757313943.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Kannada"
+  ],
+  "name": "Guri",
+  "rating": "UA13",
+  "releaseDate": "2025-09-12",
+  "slug": "guri",
+  "version": 1
+}

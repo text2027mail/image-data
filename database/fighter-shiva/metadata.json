@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_fightershiva",
+    "moviesdb": "ET00476021"
+  },
+  "duration": "2 hrs 12 mins",
+  "genres": [
+    "Action",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/fighter-shiva-et00476021-1765777523.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00476021-puyycxrakh-portrait.jpg",
+      "type": "fallback",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Telugu"
+  ],
+  "name": "Fighter Shiva",
+  "rating": "A",
+  "releaseDate": "2025-12-19",
+  "slug": "fighter-shiva",
+  "version": 1
+}

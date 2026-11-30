@@ -1,0 +1,30 @@
+{
+  "codes": {
+    "moviesdb": "ET00422302"
+  },
+  "duration": null,
+  "genres": [],
+  "images": {
+    "landscape": {
+      "derived": true,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00422302-sxxpxbgcxr-portrait.jpg",
+      "type": "poster-bars",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00422302-sxxpxbgcxr-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [],
+  "name": "Ekhane Ondhokar",
+  "rating": null,
+  "releaseDate": null,
+  "slug": "ekhane-ondhokar",
+  "version": 1
+}

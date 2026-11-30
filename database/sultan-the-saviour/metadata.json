@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_sultanthesaviour"
+  },
+  "duration": "2 hrs 16 mins",
+  "genres": [
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/sultan-the-saviour-et00074574-23-04-2018-04-47-38.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/sultan-the-saviour-et00074574-23-04-2018-04-47-38.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Bengali"
+  ],
+  "name": "Sultan - The Saviour",
+  "rating": "UA",
+  "releaseDate": "2018-06-15",
+  "slug": "sultan-the-saviour",
+  "version": 1
+}

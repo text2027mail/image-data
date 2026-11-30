@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_meeladunnabi"
+  },
+  "duration": "1 hr 58 mins",
+  "genres": [
+    "Documentary"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/meeladun-nabi-et00466110-1759989293.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/meeladun-nabi-et00466110-1759989293.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Tamil"
+  ],
+  "name": "Meeladun Nabi",
+  "rating": "U",
+  "releaseDate": "2025-10-30",
+  "slug": "meeladun-nabi",
+  "version": 1
+}

@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_kamaro2"
+  },
+  "duration": "2 hrs 9 mins",
+  "genres": [
+    "Horror",
+    "Suspense"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/kamaro2-et00444633-1756103630.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/kamaro2-et00444633-1756103630.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Kannada"
+  ],
+  "name": "Kamaro2",
+  "rating": "UA",
+  "releaseDate": "2025-08-22",
+  "slug": "kamaro2",
+  "version": 1
+}

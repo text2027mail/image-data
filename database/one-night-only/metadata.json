@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_onenightonly",
+    "moviesdb": "ET00501502"
+  },
+  "duration": "1 hr 42 mins",
+  "genres": [
+    "Comedy",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "derived": true,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/one-night-only-et00501502-1780387223.jpg",
+      "type": "poster-bars",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 540,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00501502-xxvnedqmrx-portrait.jpg",
+      "type": "original",
+      "width": 360
+    }
+  },
+  "languages": [
+    "English"
+  ],
+  "name": "One Night Only",
+  "rating": "A",
+  "releaseDate": "2026-08-14",
+  "slug": "one-night-only",
+  "version": 1
+}

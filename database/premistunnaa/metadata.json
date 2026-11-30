@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_premistunnaa"
+  },
+  "duration": "2 hrs 58 mins",
+  "genres": [
+    "Drama",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/premistunnaa-et00468493-1761822506.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/premistunnaa-et00468493-1761822506.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Telugu"
+  ],
+  "name": "Premistunnaa",
+  "rating": "A",
+  "releaseDate": "2025-11-07",
+  "slug": "premistunnaa",
+  "version": 1
+}

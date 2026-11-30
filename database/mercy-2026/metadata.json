@@ -1,0 +1,41 @@
+{
+  "codes": {
+    "bms": "_t_mercy",
+    "moviesdb": "ET00492689"
+  },
+  "duration": "1 hr 40 mins",
+  "genres": [
+    "Action",
+    "Crime",
+    "Drama",
+    "Family",
+    "Sci-Fi",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/mercy-et00482345-1768804368.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00492689-dlhalnpfae-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "English",
+    "Hindi"
+  ],
+  "name": "Mercy (2026)",
+  "rating": "UA16",
+  "releaseDate": "2026-04-24",
+  "slug": "mercy-2026",
+  "version": 1
+}

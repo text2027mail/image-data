@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_tarimarilaganio"
+  },
+  "duration": "2 hrs 18 mins",
+  "genres": [
+    "Comedy",
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 324,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/tari-mari-laganiyo-et00521202-1791448911.jpg",
+      "type": "original",
+      "width": 576
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/tari-mari-laganiyo-et00521202-1791448911.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Gujarati"
+  ],
+  "name": "Tari Mari Laganio",
+  "rating": "U",
+  "releaseDate": "2026-10-30",
+  "slug": "tari-mari-laganio",
+  "version": 1
+}

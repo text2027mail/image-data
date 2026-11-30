@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_lailamajnu"
+  },
+  "duration": "2 hrs 20 mins",
+  "genres": [
+    "Drama",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/laila-majnu-et00070957-14-02-2018-12-45-46.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/laila-majnu-et00070957-14-02-2018-12-45-46.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "Laila Majnu",
+  "rating": "UA",
+  "releaseDate": "2018-09-07",
+  "slug": "laila-majnu",
+  "version": 1
+}

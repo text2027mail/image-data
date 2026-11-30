@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_kabhihaankabhinaa"
+  },
+  "duration": "2 hrs 31 mins",
+  "genres": [
+    "Musical",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/kabhi-haan-kabhi-naa-et00065532-20-11-2017-08-10-57.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/kabhi-haan-kabhi-naa-et00065532-20-11-2017-08-10-57.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "Kabhi Haan Kabhi Naa",
+  "rating": "UA",
+  "releaseDate": "1994-02-25",
+  "slug": "kabhi-haan-kabhi-naa",
+  "version": 1
+}

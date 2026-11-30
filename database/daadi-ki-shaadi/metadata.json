@@ -1,0 +1,37 @@
+{
+  "codes": {
+    "bms": "_t_daadikishaadi",
+    "moviesdb": "ET00495169"
+  },
+  "duration": "2 hrs 30 mins",
+  "genres": [
+    "Comedy",
+    "Drama",
+    "Family"
+  ],
+  "images": {
+    "landscape": {
+      "derived": true,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/daadi-ki-shaadi-et00495169-1776081340.jpg",
+      "type": "poster-bars",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 486,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00495169-mmmuaatspm-portrait.jpg",
+      "type": "original",
+      "width": 324
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "Daadi Ki Shaadi",
+  "rating": "U",
+  "releaseDate": "2026-05-08",
+  "slug": "daadi-ki-shaadi",
+  "version": 1
+}

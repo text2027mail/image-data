@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_deewanapan"
+  },
+  "duration": "2 hrs 40 mins",
+  "genres": [
+    "Action",
+    "Comedy",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/deewanapan-et00070582-07-02-2018-08-01-57.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/deewanapan-et00070582-07-02-2018-08-01-57.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Bhojpuri"
+  ],
+  "name": "Deewanapan",
+  "rating": "UA",
+  "releaseDate": "2018-02-09",
+  "slug": "deewanapan",
+  "version": 1
+}

@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_skyforce"
+  },
+  "duration": "2 hrs 5 mins",
+  "genres": [
+    "Action",
+    "Historical",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/sky-force-et00371539-1737535327.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/sky-force-et00371539-1737535327.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "Sky Force",
+  "rating": "UA13",
+  "releaseDate": "2025-01-24",
+  "slug": "sky-force",
+  "version": 1
+}

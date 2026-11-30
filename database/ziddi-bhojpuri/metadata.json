@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_ziddi"
+  },
+  "duration": "-",
+  "genres": [
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 324,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/ziddi-bhojpuri-et00080803-05-01-2021-12-32-43.jpg",
+      "type": "original",
+      "width": 576
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/ziddi-bhojpuri-et00080803-05-01-2021-12-32-43.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Bhojpuri"
+  ],
+  "name": "Ziddi (Bhojpuri)",
+  "rating": null,
+  "releaseDate": "2016-07-15",
+  "slug": "ziddi-bhojpuri",
+  "version": 1
+}

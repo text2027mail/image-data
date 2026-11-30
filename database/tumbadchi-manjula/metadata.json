@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_tumbadchimanjula",
+    "moviesdb": "ET00496931"
+  },
+  "duration": "2 hrs 32 mins",
+  "genres": [
+    "Comedy",
+    "Horror"
+  ],
+  "images": {
+    "landscape": {
+      "derived": true,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/tumbadchi-manjula-et00496931-1779696093.jpg",
+      "type": "poster-bars",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 486,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00496931-tltenbtdua-portrait.jpg",
+      "type": "original",
+      "width": 324
+    }
+  },
+  "languages": [
+    "Marathi"
+  ],
+  "name": "Tumbadchi Manjula",
+  "rating": "UA16",
+  "releaseDate": "2026-06-05",
+  "slug": "tumbadchi-manjula",
+  "version": 1
+}

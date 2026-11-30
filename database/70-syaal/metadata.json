@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_70syaal"
+  },
+  "duration": "2 hrs 13 mins",
+  "genres": [
+    "Horror",
+    "Mystery",
+    "Supernatural"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/70-syaal-et00522086-1791817357.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/70-syaal-et00522086-1791817357.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Punjabi"
+  ],
+  "name": "70 Syaal",
+  "rating": "UA16",
+  "releaseDate": "2026-11-20",
+  "slug": "70-syaal",
+  "version": 1
+}

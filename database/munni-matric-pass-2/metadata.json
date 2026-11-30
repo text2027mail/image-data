@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_munnimatricpass2"
+  },
+  "duration": "2 hrs 5 mins",
+  "genres": [
+    "Adult",
+    "Drama",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/munni-matric-pass-2-et00040129-15-12-2020-06-55-01.jpg",
+      "type": "fallback",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/munni-matric-pass-2-et00040129-15-12-2020-06-55-01.jpg",
+      "type": "fallback",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "Munni Matric Pass 2",
+  "rating": "A",
+  "releaseDate": "2016-03-18",
+  "slug": "munni-matric-pass-2",
+  "version": 1
+}

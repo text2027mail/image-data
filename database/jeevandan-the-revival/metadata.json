@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_jeevandantherevival",
+    "moviesdb": "ET00485266"
+  },
+  "duration": "1 hr 33 mins",
+  "genres": [
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/jeevandan--the-revival-et00485266-1770287865.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00485266-nwwzpglema-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Odia"
+  ],
+  "name": "Jeevandan - The Revival",
+  "rating": "UA 7",
+  "releaseDate": "2026-02-06",
+  "slug": "jeevandan-the-revival",
+  "version": 1
+}

@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_prakambanam",
+    "moviesdb": "ET00476257"
+  },
+  "duration": "2 hrs 8 mins",
+  "genres": [
+    "Comedy",
+    "Horror"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/prakambanam-et00476257-1765778072.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 540,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00476257-qanxegnnln-portrait.jpg",
+      "type": "original",
+      "width": 360
+    }
+  },
+  "languages": [
+    "Malayalam"
+  ],
+  "name": "Prakambanam",
+  "rating": "UA13",
+  "releaseDate": "2026-01-30",
+  "slug": "prakambanam",
+  "version": 1
+}

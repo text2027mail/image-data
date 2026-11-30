@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_thambi"
+  },
+  "duration": "2 hrs 29 mins",
+  "genres": [
+    "Drama",
+    "Family"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/thambi-2005-et00131860-1776244406.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/thambi-2005-et00131860-1776244406.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Tamil"
+  ],
+  "name": "Thambi (2005)",
+  "rating": "UA",
+  "releaseDate": "2006-02-22",
+  "slug": "thambi-2005",
+  "version": 1
+}

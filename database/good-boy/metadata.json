@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_goodboy"
+  },
+  "duration": "1 hr 13 mins",
+  "genres": [
+    "Comedy",
+    "Horror",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/good-boy-et00459131-1759146868.jpg",
+      "type": "fallback",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/good-boy-et00459131-1759146868.jpg",
+      "type": "fallback",
+      "width": 400
+    }
+  },
+  "languages": [
+    "English"
+  ],
+  "name": "Good Boy",
+  "rating": null,
+  "releaseDate": "2025-10-31",
+  "slug": "good-boy",
+  "version": 1
+}

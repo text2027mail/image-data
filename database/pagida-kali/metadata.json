@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_pagidakali",
+    "moviesdb": "ET00493686"
+  },
+  "duration": "2 hrs 14 mins",
+  "genres": [
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/pagida-kali-et00493686-1775030714.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 540,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00493686-hbldmwzehs-portrait.jpg",
+      "type": "original",
+      "width": 360
+    }
+  },
+  "languages": [
+    "Malayalam"
+  ],
+  "name": "Pagida Kali",
+  "rating": "A",
+  "releaseDate": "2026-04-03",
+  "slug": "pagida-kali",
+  "version": 1
+}

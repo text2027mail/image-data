@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "_t_ramanagara"
+  },
+  "duration": "2 hrs 19 mins",
+  "genres": [
+    "Action",
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/ramanagara-et00460757-1756811319.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/ramanagara-et00460757-1756811319.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Kannada"
+  ],
+  "name": "Ramanagara",
+  "rating": "UA13",
+  "releaseDate": "2025-09-12",
+  "slug": "ramanagara",
+  "version": 1
+}

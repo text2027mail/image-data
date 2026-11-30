@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "_t_kuchsapneyapne"
+  },
+  "duration": "2 hrs 3 mins",
+  "genres": [
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/kuch-sapney-apne-et00429491-1737016914.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/kuch-sapney-apne-et00429491-1737016914.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "Kuch Sapney Apne",
+  "rating": "UA16",
+  "releaseDate": "2025-02-21",
+  "slug": "kuch-sapney-apne",
+  "version": 1
+}

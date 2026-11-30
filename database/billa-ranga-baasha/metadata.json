@@ -1,0 +1,30 @@
+{
+  "codes": {
+    "moviesdb": "ET00113257"
+  },
+  "duration": null,
+  "genres": [],
+  "images": {
+    "landscape": {
+      "derived": true,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00113257-zzwjrlhztk-portrait.jpg",
+      "type": "poster-bars",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 486,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00113257-zzwjrlhztk-portrait.jpg",
+      "type": "original",
+      "width": 324
+    }
+  },
+  "languages": [],
+  "name": "Billa Ranga Baasha",
+  "rating": null,
+  "releaseDate": null,
+  "slug": "billa-ranga-baasha",
+  "version": 1
+}

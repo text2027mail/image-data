@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_david",
+    "moviesdb": "ET00493105"
+  },
+  "duration": "1 hr 50 mins",
+  "genres": [
+    "Suspense",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/david-2026-et00493105-1774610279.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 437,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00493105-dewjsccget-portrait.jpg",
+      "type": "original",
+      "width": 291
+    }
+  },
+  "languages": [
+    "Bengali"
+  ],
+  "name": "David (2026)",
+  "rating": "A",
+  "releaseDate": "2026-04-03",
+  "slug": "david-2026",
+  "version": 1
+}

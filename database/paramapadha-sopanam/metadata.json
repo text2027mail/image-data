@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_paramapadhasopanam",
+    "moviesdb": "ET00451074"
+  },
+  "duration": "1 hr 46 mins",
+  "genres": [
+    "Action",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "derived": true,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/paramapadha-sopanam-et00451074-1750832153.jpg",
+      "type": "poster-bars",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00451074-wpwjssbzke-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Telugu"
+  ],
+  "name": "Paramapadha Sopanam",
+  "rating": "UA16",
+  "releaseDate": "2026-04-24",
+  "slug": "paramapadha-sopanam",
+  "version": 1
+}

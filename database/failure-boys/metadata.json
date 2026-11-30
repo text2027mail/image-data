@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_failureboys",
+    "moviesdb": "ET00474136"
+  },
+  "duration": "2 hrs 7 mins",
+  "genres": [
+    "Drama",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 291,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/failure-boys-et00474136-1764912102.jpg",
+      "type": "original",
+      "width": 518
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00474136-dfvbasgbmw-portrait.jpg",
+      "type": "fallback",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Telugu"
+  ],
+  "name": "Failure Boys",
+  "rating": "UA16",
+  "releaseDate": "2025-12-19",
+  "slug": "failure-boys",
+  "version": 1
+}

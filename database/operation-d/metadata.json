@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_operationd",
+    "moviesdb": "ET00481972"
+  },
+  "duration": "2 hrs 29 mins",
+  "genres": [
+    "Mystery",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/operation-d-et00481972-1768530346.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 540,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00481972-xnunultwwe-portrait.jpg",
+      "type": "original",
+      "width": 360
+    }
+  },
+  "languages": [
+    "Kannada"
+  ],
+  "name": "Operation D",
+  "rating": "UA13",
+  "releaseDate": "2026-05-08",
+  "slug": "operation-d",
+  "version": 1
+}

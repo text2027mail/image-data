@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_toystory"
+  },
+  "duration": "1 hr 21 mins",
+  "genres": [
+    "Adventure",
+    "Animation",
+    "Comedy"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/toy-story-et00065662-19-11-2020-06-59-03.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/toy-story-et00065662-19-11-2020-06-59-03.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "English"
+  ],
+  "name": "Toy Story",
+  "rating": "U",
+  "releaseDate": "1995-11-22",
+  "slug": "toy-story",
+  "version": 1
+}

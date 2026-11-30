@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "_t_thebhootnii"
+  },
+  "duration": "2 hrs 10 mins",
+  "genres": [
+    "Comedy",
+    "Horror",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 324,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/the-bhootnii-et00435722-1745214773.jpg",
+      "type": "original",
+      "width": 576
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/the-bhootnii-et00435722-1745214773.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Hindi"
+  ],
+  "name": "The Bhootnii",
+  "rating": "UA16",
+  "releaseDate": "2025-05-01",
+  "slug": "the-bhootnii",
+  "version": 1
+}
