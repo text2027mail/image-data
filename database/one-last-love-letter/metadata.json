@@ -25,7 +25,9 @@
       "width": 400
     }
   },
-  "languages": [],
+  "languages": [
+    "Japanese"
+  ],
   "name": "One Last Love Letter",
   "rating": "UA13",
   "releaseDate": "2026-12-12",
