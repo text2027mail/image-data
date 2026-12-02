@@ -107354,21 +107354,21 @@
       "slug": "trailers-screening-show"
     },
     "train": {
-      "bmsCode": null,
+      "bmsCode": "ET00522201",
       "landscape": {
-        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00522201-fn",
         "file": "landscape-poster.jpg",
         "height": 360,
-        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00522201-fntwqblplr-portrait.jpg",
-        "quality": 81,
-        "size": 20418,
-        "sizeKB": 19.94,
-        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00522201-fntwqblplr-portrait.jpg",
-        "type": "poster-bars",
+        "quality": 64,
+        "resolvedUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/train-et00522201-1791948883.jpg",
+        "size": 20380,
+        "sizeKB": 19.9,
+        "sourceHash": "fdc33f0d224ed717c113b29da7a1e178fb401710c3b81d147610142f4de770ed",
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/train-et00522201-1791948883.jpg",
+        "type": "original",
         "width": 640
       },
-      "landscapeUrl": "",
-      "metadataHash": "aab8da2161338ecd762b35168e16fbf59ea32104ac83c54c4a0e27e83c55c1ef",
+      "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/train-et00522201-1791948883.jpg",
+      "metadataHash": "f829369338076d1e85eca366e54599ffded04bdcda0837109c69599c92bc968e",
       "moviesdbCode": "ET00522201",
       "name": "Train",
       "poster": {

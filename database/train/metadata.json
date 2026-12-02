@@ -1,16 +1,20 @@
 {
   "codes": {
+    "bms": "ET00522201",
     "moviesdb": "ET00522201"
   },
-  "duration": null,
-  "genres": [],
+  "duration": "2 hrs 27 mins",
+  "genres": [
+    "Action",
+    "Thriller"
+  ],
   "images": {
     "landscape": {
-      "derived": true,
+      "derived": false,
       "file": "landscape-poster.jpg",
       "height": 360,
-      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00522201-fntwqblplr-portrait.jpg",
-      "type": "poster-bars",
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/train-et00522201-1791948883.jpg",
+      "type": "original",
       "width": 640
     },
     "poster": {
@@ -23,7 +27,7 @@
   },
   "languages": [],
   "name": "Train",
-  "rating": null,
+  "rating": "UA16",
   "releaseDate": "2026-12-04",
   "slug": "train",
   "version": 1
