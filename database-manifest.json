@@ -5487,21 +5487,21 @@
       "slug": "alexander"
     },
     "alias-rukmini": {
-      "bmsCode": null,
+      "bmsCode": "ET00521603",
       "landscape": {
-        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00521603-hd",
         "file": "landscape-poster.jpg",
         "height": 360,
-        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00521603-hdxtbxujys-portrait.jpg",
-        "quality": 73,
-        "size": 20125,
-        "sizeKB": 19.65,
-        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00521603-hdxtbxujys-portrait.jpg",
-        "type": "poster-bars",
+        "quality": 31,
+        "resolvedUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/alias-rukmini-et00521603-1792393208.jpg",
+        "size": 20189,
+        "sizeKB": 19.72,
+        "sourceHash": "b4e5431eac3f830351a274406ca83ed125d27bb247e4215f07d0720662f947b5",
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/alias-rukmini-et00521603-1792393208.jpg",
+        "type": "original",
         "width": 640
       },
-      "landscapeUrl": "",
-      "metadataHash": "97a4c3809728362e9cb99f75c35547914a3a0086a826e8b3a52f64b630a3f9e1",
+      "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/alias-rukmini-et00521603-1792393208.jpg",
+      "metadataHash": "0c7bce797dd722385d86479d91daee52ab931c3e0f2d3327afadcf713a09a38e",
       "moviesdbCode": "ET00521603",
       "name": "Alias Rukmini",
       "poster": {
@@ -29296,6 +29296,38 @@
       "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/dum-laga-ke-haisha-et00025350-11-11-2020-04-48-22.jpg",
       "slug": "dum-laga-ke-haisha"
     },
+    "dune": {
+      "bmsCode": "ET00122526",
+      "landscape": {
+        "file": "landscape-poster.jpg",
+        "height": 360,
+        "quality": 84,
+        "resolvedUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/dune-et00316559-20-10-2021-09-57-54.jpg",
+        "size": 20466,
+        "sizeKB": 19.99,
+        "sourceHash": "55352649e8687e89160365da3bc5c34378082eae6db31776f67bbb4034bca386",
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/dune-et00316559-20-10-2021-09-57-54.jpg",
+        "type": "original",
+        "width": 640
+      },
+      "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/dune-et00316559-20-10-2021-09-57-54.jpg",
+      "metadataHash": "7656fe5ed6f38dccefa269671495c8996ba26f9ef2c883ad2184376e018e824c",
+      "moviesdbCode": null,
+      "name": "Dune",
+      "poster": {
+        "file": "poster.jpg",
+        "height": 600,
+        "quality": 95,
+        "size": 18176,
+        "sizeKB": 17.75,
+        "sourceHash": "99ae42cd4c617d1de887c2ecbdb7695332b8fbe07b7a54517819ab31f92ae008",
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/dune-et00316559-20-10-2021-09-57-54.jpg",
+        "type": "original",
+        "width": 400
+      },
+      "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/dune-et00316559-20-10-2021-09-57-54.jpg",
+      "slug": "dune"
+    },
     "dune-part-three": {
       "bmsCode": "ET00491771",
       "landscape": {
@@ -29327,6 +29359,38 @@
       },
       "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00491771-klaybfmfdu-portrait.jpg",
       "slug": "dune-part-three"
+    },
+    "dune-part-two": {
+      "bmsCode": "ET00331567",
+      "landscape": {
+        "file": "landscape-poster.jpg",
+        "height": 360,
+        "quality": 89,
+        "resolvedUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/dune-part-two-et00387000-1707575826.jpg",
+        "size": 20002,
+        "sizeKB": 19.53,
+        "sourceHash": "f13f8626c076cb4dbb6b9f8164cfc888d25f7343dccdbe546a4fc8c5203816f9",
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/dune-part-two-et00387000-1707575826.jpg",
+        "type": "original",
+        "width": 640
+      },
+      "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/dune-part-two-et00387000-1707575826.jpg",
+      "metadataHash": "97c4b69132bcda36cc69e6c7d42d8a5537ed568863a7a1a47b6b326bdaf41486",
+      "moviesdbCode": null,
+      "name": "Dune: Part Two",
+      "poster": {
+        "file": "poster.jpg",
+        "height": 600,
+        "quality": 95,
+        "size": 16276,
+        "sizeKB": 15.89,
+        "sourceHash": "80de19fe2da9f6e8d5490c8405e6aafd5acda02f75b2fff486e03ba878352322",
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/dune-part-two-et00387000-1707575826.jpg",
+        "type": "original",
+        "width": 400
+      },
+      "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/dune-part-two-et00387000-1707575826.jpg",
+      "slug": "dune-part-two"
     },
     "durlabh-prasad-ki-dusri-shadi": {
       "bmsCode": "_t_durlabhprasadkidusrishadi",
@@ -39680,6 +39744,38 @@
       },
       "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/hello-kadam-et00458871-1755668370.jpg",
       "slug": "hello-kadam"
+    },
+    "hello-kadhal": {
+      "bmsCode": "ET00522212",
+      "landscape": {
+        "file": "landscape-poster.jpg",
+        "height": 360,
+        "quality": 47,
+        "resolvedUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/hello-kadhal-et00522212-1791875912.jpg",
+        "size": 20340,
+        "sizeKB": 19.86,
+        "sourceHash": "f4b0c9b4e4d7a13a2655fd85d6b28180f5a11aff37cd3a45b060296c91c5d82d",
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/hello-kadhal-et00522212-1791875912.jpg",
+        "type": "original",
+        "width": 640
+      },
+      "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/hello-kadhal-et00522212-1791875912.jpg",
+      "metadataHash": "48c12924d830f819a0c580a7b11e9ef57af447d817c6d02fd9f342eefa62e1ee",
+      "moviesdbCode": null,
+      "name": "Hello Kadhal",
+      "poster": {
+        "file": "poster.jpg",
+        "height": 600,
+        "quality": 86,
+        "size": 20057,
+        "sizeKB": 19.59,
+        "sourceHash": "159e660073d193975704559bc4a25e054bf5cdbd601591a484c59bdf00909f6b",
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/hello-kadhal-et00522212-1791875912.jpg",
+        "type": "original",
+        "width": 400
+      },
+      "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/hello-kadhal-et00522212-1791875912.jpg",
+      "slug": "hello-kadhal"
     },
     "hello-knock-knock-kaun-hai": {
       "bmsCode": "_t_helloknockknockkaunhai",
@@ -59750,6 +59846,38 @@
       "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00493726-xuvrlbhlme-portrait.jpg",
       "slug": "madhuvidhu"
     },
+    "madura-mosadi": {
+      "bmsCode": "ET00526525",
+      "landscape": {
+        "file": "landscape-poster.jpg",
+        "height": 360,
+        "quality": 34,
+        "resolvedUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/madura-mosadi-et00526525-1796300013.jpg",
+        "size": 20128,
+        "sizeKB": 19.66,
+        "sourceHash": "f3a96c8c59884b1b33eda91e0b189371e46594d9164ea919daeaa9964bb26a25",
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/madura-mosadi-et00526525-1796300013.jpg",
+        "type": "original",
+        "width": 640
+      },
+      "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/madura-mosadi-et00526525-1796300013.jpg",
+      "metadataHash": "60a6db49cf7444ffed3499485065aa2975963ce2cd387d35bbd1c2318b6807cf",
+      "moviesdbCode": null,
+      "name": "Madura Mosadi",
+      "poster": {
+        "file": "poster.jpg",
+        "height": 600,
+        "quality": 80,
+        "size": 20161,
+        "sizeKB": 19.69,
+        "sourceHash": "75cbe4ba435eaa4f91b492c81c3ec8f56a8d1eac47b1c0a223fbe538860d7a29",
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/madura-mosadi-et00526525-1796300013.jpg",
+        "type": "original",
+        "width": 400
+      },
+      "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/madura-mosadi-et00526525-1796300013.jpg",
+      "slug": "madura-mosadi"
+    },
     "madurai-16": {
       "bmsCode": "_t_madurai16",
       "landscape": {
@@ -61536,21 +61664,21 @@
       "slug": "makalasainya"
     },
     "makkal-kaavalan": {
-      "bmsCode": null,
+      "bmsCode": "ET00519986",
       "landscape": {
-        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00519986-ga",
         "file": "landscape-poster.jpg",
         "height": 360,
-        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00519986-gaxfwrndky-portrait.jpg",
-        "quality": 85,
-        "size": 20188,
-        "sizeKB": 19.71,
-        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00519986-gaxfwrndky-portrait.jpg",
-        "type": "poster-bars",
+        "quality": 63,
+        "resolvedUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/makkal-kaavalan-et00519986-1796282982.jpg",
+        "size": 20318,
+        "sizeKB": 19.84,
+        "sourceHash": "ba28054dd594f6d00ab434b21554d788f700e25aa9386999119a23e54a1e041c",
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/makkal-kaavalan-et00519986-1796282982.jpg",
+        "type": "original",
         "width": 640
       },
-      "landscapeUrl": "",
-      "metadataHash": "bb8bdd98312040af1ebb47c5837644e1c5f1f8766075ab2f700b73117f043e28",
+      "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/makkal-kaavalan-et00519986-1796282982.jpg",
+      "metadataHash": "c2ede1a3c3b849a625879eb77dc3b64fee7c10fcf95bfc91c108ba458efa3a9f",
       "moviesdbCode": "ET00519986",
       "name": "Makkal Kaavalan",
       "poster": {
@@ -62686,21 +62814,21 @@
       "slug": "manu"
     },
     "many-many-happy-returns": {
-      "bmsCode": null,
+      "bmsCode": "ET00525283",
       "landscape": {
-        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00525283-pt",
         "file": "landscape-poster.jpg",
-        "height": 360,
-        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00525283-ptgtdluunm-portrait.jpg",
-        "quality": 66,
-        "size": 20337,
-        "sizeKB": 19.86,
-        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00525283-ptgtdluunm-portrait.jpg",
-        "type": "poster-bars",
-        "width": 640
+        "height": 324,
+        "quality": 28,
+        "resolvedUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/many-many-happy-returns-et00525283-1793718077.jpg",
+        "size": 20351,
+        "sizeKB": 19.87,
+        "sourceHash": "be0e8f80a77240316ae155ff878338ef0a4e167a8e616d026f0e682bdec76097",
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/many-many-happy-returns-et00525283-1793718077.jpg",
+        "type": "original",
+        "width": 576
       },
-      "landscapeUrl": "",
-      "metadataHash": "8eee166e93e76848942bc2b169528fb83d1318387869f55cc2e79fd0b7fcf721",
+      "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/many-many-happy-returns-et00525283-1793718077.jpg",
+      "metadataHash": "56d3a7e85003bf179e187ccf95d9c2e417a28025dd1d8c21fa4f7b495220c280",
       "moviesdbCode": "ET00525283",
       "name": "Many Many Happy Returns",
       "poster": {
@@ -64057,21 +64185,21 @@
       "slug": "mayan"
     },
     "mayan-beyond-the-shadows": {
-      "bmsCode": null,
+      "bmsCode": "ET00526481",
       "landscape": {
-        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526481-ay",
         "file": "landscape-poster.jpg",
-        "height": 360,
-        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526481-aybughfpak-portrait.jpg",
-        "quality": 82,
-        "size": 20243,
-        "sizeKB": 19.77,
-        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526481-aybughfpak-portrait.jpg",
-        "type": "poster-bars",
-        "width": 640
+        "height": 324,
+        "quality": 29,
+        "resolvedUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/mayan--beyond-the-shadows-et00526481-1796107377.jpg",
+        "size": 20352,
+        "sizeKB": 19.88,
+        "sourceHash": "75f6bd4a127a99dd1381526958b9042c1ad29f4ab597d1998b1004998d3d2130",
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/mayan--beyond-the-shadows-et00526481-1796107377.jpg",
+        "type": "original",
+        "width": 576
       },
-      "landscapeUrl": "",
-      "metadataHash": "ee7271000c239ff798e8ee0f389ea60f2525930cb349bad4e1a4db85f53959ba",
+      "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/mayan--beyond-the-shadows-et00526481-1796107377.jpg",
+      "metadataHash": "c326589ccc1b8373afac85a64a29713692ada008106770bd412f165e9badfc15",
       "moviesdbCode": "ET00526481",
       "name": "Mayan - Beyond The Shadows",
       "poster": {
@@ -78902,21 +79030,21 @@
       "slug": "piya-piya-bole-jiya"
     },
     "pizza-boys": {
-      "bmsCode": null,
+      "bmsCode": "ET00526491",
       "landscape": {
-        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526491-gr",
         "file": "landscape-poster.jpg",
         "height": 360,
-        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526491-grnynfeznz-portrait.jpg",
-        "quality": 78,
-        "size": 20369,
-        "sizeKB": 19.89,
-        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526491-grnynfeznz-portrait.jpg",
-        "type": "poster-bars",
+        "quality": 25,
+        "resolvedUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/pizza-boys-et00526491-1796037532.jpg",
+        "size": 20186,
+        "sizeKB": 19.71,
+        "sourceHash": "91570dd4ccd3ed0ba7c3b2247d363cf32e9c7cc80a1ed8e1a3cc23c2a739099c",
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/pizza-boys-et00526491-1796037532.jpg",
+        "type": "original",
         "width": 640
       },
-      "landscapeUrl": "",
-      "metadataHash": "d948bb4bc19a05c1f41dbe31f01bed0f18632b5ab7435aa7885a4f75cbabb98a",
+      "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/pizza-boys-et00526491-1796037532.jpg",
+      "metadataHash": "81f7a521f3b49ff8219f5758fdca8ea5806e98b47fa7a7e7c7492d98ac7674dd",
       "moviesdbCode": "ET00526491",
       "name": "Pizza Boys",
       "poster": {
@@ -113009,21 +113137,21 @@
       "slug": "vinnaithaandi-varuvaayaa-2"
     },
     "violent-night-2": {
-      "bmsCode": null,
+      "bmsCode": "ET00506950",
       "landscape": {
-        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00506950-dh",
         "file": "landscape-poster.jpg",
-        "height": 360,
-        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00506950-dhluqvnlvw-portrait.jpg",
-        "quality": 77,
-        "size": 20409,
-        "sizeKB": 19.93,
-        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00506950-dhluqvnlvw-portrait.jpg",
-        "type": "poster-bars",
-        "width": 640
+        "height": 324,
+        "quality": 29,
+        "resolvedUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/violent-night-2-et00506950-1786427045.jpg",
+        "size": 20295,
+        "sizeKB": 19.82,
+        "sourceHash": "b32bac62cab555ce9286344acafeb47f5821256100d31380aba83e6402a1e2ee",
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/violent-night-2-et00506950-1786427045.jpg",
+        "type": "original",
+        "width": 576
       },
-      "landscapeUrl": "",
-      "metadataHash": "31947b3f166654eacaf5f4aba2b96e1e9412a4271494eea6ec1a1602ea7d480f",
+      "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/violent-night-2-et00506950-1786427045.jpg",
+      "metadataHash": "66f56018ee0c92dfe3ad98eb059e201dac517f5d25048895b49d475f8e7e98b8",
       "moviesdbCode": "ET00506950",
       "name": "Violent Night 2",
       "poster": {
@@ -113488,21 +113616,21 @@
       "slug": "vrushabha"
     },
     "vrushakarma": {
-      "bmsCode": null,
+      "bmsCode": "ET00472260",
       "landscape": {
-        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00472260-et",
         "file": "landscape-poster.jpg",
         "height": 360,
-        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00472260-etbfuzeqzc-portrait.jpg",
-        "quality": 76,
-        "size": 19835,
-        "sizeKB": 19.37,
-        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00472260-etbfuzeqzc-portrait.jpg",
-        "type": "poster-bars",
+        "quality": 34,
+        "resolvedUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/vrushakarma-et00472260-1792574134.jpg",
+        "size": 20199,
+        "sizeKB": 19.73,
+        "sourceHash": "e515dc48fea69d4b644236dcc42ead29192f6770ab46a6a5cd07ed19ea045405",
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/vrushakarma-et00472260-1792574134.jpg",
+        "type": "original",
         "width": 640
       },
-      "landscapeUrl": "",
-      "metadataHash": "e54b62e1613394874ceb8aea6fe50f619f71373cd80cf14d77e4d142c68d7a84",
+      "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/vrushakarma-et00472260-1792574134.jpg",
+      "metadataHash": "b5334a4c8f4b15d360841b007f6dfbad3b97dd081bf9906ae8a0ead9cde6d13c",
       "moviesdbCode": "ET00472260",
       "name": "Vrushakarma",
       "poster": {

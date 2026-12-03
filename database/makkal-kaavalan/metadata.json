@@ -1,16 +1,21 @@
 {
   "codes": {
+    "bms": "ET00519986",
     "moviesdb": "ET00519986"
   },
-  "duration": null,
-  "genres": [],
+  "duration": "-",
+  "genres": [
+    "Action",
+    "Drama",
+    "Thriller"
+  ],
   "images": {
     "landscape": {
-      "derived": true,
+      "derived": false,
       "file": "landscape-poster.jpg",
       "height": 360,
-      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00519986-gaxfwrndky-portrait.jpg",
-      "type": "poster-bars",
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/makkal-kaavalan-et00519986-1796282982.jpg",
+      "type": "original",
       "width": 640
     },
     "poster": {

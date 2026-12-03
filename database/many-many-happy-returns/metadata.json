@@ -1,17 +1,22 @@
 {
   "codes": {
+    "bms": "ET00525283",
     "moviesdb": "ET00525283"
   },
-  "duration": null,
-  "genres": [],
+  "duration": "2 hrs 38 mins",
+  "genres": [
+    "Comedy",
+    "Drama",
+    "Romantic"
+  ],
   "images": {
     "landscape": {
-      "derived": true,
+      "derived": false,
       "file": "landscape-poster.jpg",
-      "height": 360,
-      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00525283-ptgtdluunm-portrait.jpg",
-      "type": "poster-bars",
-      "width": 640
+      "height": 324,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/many-many-happy-returns-et00525283-1793718077.jpg",
+      "type": "original",
+      "width": 576
     },
     "poster": {
       "file": "poster.jpg",
@@ -23,7 +28,7 @@
   },
   "languages": [],
   "name": "Many Many Happy Returns",
-  "rating": null,
+  "rating": "UA16",
   "releaseDate": "2026-12-04",
   "slug": "many-many-happy-returns",
   "version": 1

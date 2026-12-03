@@ -1,0 +1,33 @@
+{
+  "codes": {
+    "bms": "ET00526525"
+  },
+  "duration": "2 hrs 14 mins",
+  "genres": [
+    "Drama",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/madura-mosadi-et00526525-1796300013.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/madura-mosadi-et00526525-1796300013.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [],
+  "name": "Madura Mosadi",
+  "rating": "UA16",
+  "releaseDate": "2026-12-04",
+  "slug": "madura-mosadi",
+  "version": 1
+}
