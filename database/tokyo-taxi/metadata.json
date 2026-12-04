@@ -1,6 +1,6 @@
 {
   "codes": {
-    "bms": "_t_tokyotaxi"
+    "bms": "ET00526378"
   },
   "duration": "1 hr 44 mins",
   "genres": [
@@ -24,7 +24,9 @@
       "width": 400
     }
   },
-  "languages": [],
+  "languages": [
+    "Japanese"
+  ],
   "name": "Tokyo Taxi",
   "rating": "UA16",
   "releaseDate": "2026-11-13",
