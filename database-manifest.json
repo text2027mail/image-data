@@ -2360,6 +2360,38 @@
       "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/aadinath-ek-yoddha-et00417183-1729687861.jpg",
       "slug": "aadinath-ek-yoddha"
     },
+    "aadishakti": {
+      "bmsCode": "ET00526517",
+      "landscape": {
+        "file": "landscape-poster.jpg",
+        "height": 360,
+        "quality": 26,
+        "resolvedUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/aadishakti-et00526517-1796210589.jpg",
+        "size": 20315,
+        "sizeKB": 19.84,
+        "sourceHash": "a30ac0b444a36df21519dde8447857c32b1617a1104000154aa0113c9a9aa2d8",
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/aadishakti-et00526517-1796210589.jpg",
+        "type": "original",
+        "width": 640
+      },
+      "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/aadishakti-et00526517-1796210589.jpg",
+      "metadataHash": "91a2d2dc24531790a55b320f8d33027a5b2167ed0c01907f68e63033dc1995e6",
+      "moviesdbCode": null,
+      "name": "Aadishakti",
+      "poster": {
+        "file": "poster.jpg",
+        "height": 600,
+        "quality": 76,
+        "size": 19923,
+        "sizeKB": 19.46,
+        "sourceHash": "7330ddc362bc06439d3ebd5770a81804eb2c24b4dd3a75aa2fcd0003b2d9d0dc",
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/aadishakti-et00526517-1796210589.jpg",
+        "type": "original",
+        "width": 400
+      },
+      "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/aadishakti-et00526517-1796210589.jpg",
+      "slug": "aadishakti"
+    },
     "aadu-3": {
       "bmsCode": "_t_aadu3",
       "landscape": {
@@ -8832,6 +8864,38 @@
       },
       "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/aridra-et00458787-1755588964.jpg",
       "slug": "aridra"
+    },
+    "arikomban": {
+      "bmsCode": null,
+      "landscape": {
+        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526546-fy",
+        "file": "landscape-poster.jpg",
+        "height": 360,
+        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526546-fykbetwrcg-portrait.jpg",
+        "quality": 69,
+        "size": 20322,
+        "sizeKB": 19.85,
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526546-fykbetwrcg-portrait.jpg",
+        "type": "poster-bars",
+        "width": 640
+      },
+      "landscapeUrl": "",
+      "metadataHash": "d2402e09cfd6d2c75b73137e5340aae03e1b7438b40f2dfc68ee5898bddc33f4",
+      "moviesdbCode": "ET00526546",
+      "name": "Arikomban",
+      "poster": {
+        "file": "poster.jpg",
+        "height": 540,
+        "quality": 27,
+        "size": 20074,
+        "sizeKB": 19.6,
+        "sourceHash": "17c28c113e9bf4c7cb1d04e9dc3602fcf396c8e3e1b02729e898272a864d9172",
+        "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526546-fykbetwrcg-portrait.jpg",
+        "type": "original",
+        "width": 360
+      },
+      "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526546-fykbetwrcg-portrait.jpg",
+      "slug": "arikomban"
     },
     "arivaan": {
       "bmsCode": "_t_arivaan",
@@ -49957,6 +50021,38 @@
       },
       "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/kalyanam-kamaniyam-jeevitam-et00507281-1784368018.jpg",
       "slug": "kalyanam-kamaniyam-jeevitam"
+    },
+    "kalyani": {
+      "bmsCode": null,
+      "landscape": {
+        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526545-pk",
+        "file": "landscape-poster.jpg",
+        "height": 360,
+        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526545-pkhnnjeuvw-portrait.jpg",
+        "quality": 56,
+        "size": 20282,
+        "sizeKB": 19.81,
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526545-pkhnnjeuvw-portrait.jpg",
+        "type": "poster-bars",
+        "width": 640
+      },
+      "landscapeUrl": "",
+      "metadataHash": "abd06ced3c53ad0ebaed2c8f1bb8e4c0b2fb6f0d7ace94aec4dc7174db19a701",
+      "moviesdbCode": "ET00526545",
+      "name": "Kalyani",
+      "poster": {
+        "file": "poster.jpg",
+        "height": 486,
+        "quality": 26,
+        "size": 20085,
+        "sizeKB": 19.61,
+        "sourceHash": "0d97bee991da037f938623e101a17dcc97b1f823317246c35e75bc781bca5bd8",
+        "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526545-pkhnnjeuvw-portrait.jpg",
+        "type": "original",
+        "width": 324
+      },
+      "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526545-pkhnnjeuvw-portrait.jpg",
+      "slug": "kalyani"
     },
     "kama-and-the-digital-sutras": {
       "bmsCode": "_t_kamaandthedigitalsutras",
