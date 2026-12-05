@@ -1,0 +1,30 @@
+{
+  "codes": {
+    "moviesdb": "ET00526514"
+  },
+  "duration": null,
+  "genres": [],
+  "images": {
+    "landscape": {
+      "derived": true,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526514-trwxlzmcjx-portrait.jpg",
+      "type": "poster-bars",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526514-trwxlzmcjx-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [],
+  "name": "Dildar",
+  "rating": null,
+  "releaseDate": "2027-01-01",
+  "slug": "dildar",
+  "version": 1
+}

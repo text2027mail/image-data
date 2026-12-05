@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "ET00526500"
+  },
+  "duration": "1 hr 25 mins",
+  "genres": [
+    "Action",
+    "Sci-Fi",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/above-the-below-et00526500-1796195756.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/above-the-below-et00526500-1796195756.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [],
+  "name": "Above the Below",
+  "rating": "A",
+  "releaseDate": "2026-12-04",
+  "slug": "above-the-below",
+  "version": 1
+}

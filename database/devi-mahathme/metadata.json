@@ -1,16 +1,21 @@
 {
   "codes": {
+    "bms": "ET00518679",
     "moviesdb": "ET00518679"
   },
-  "duration": null,
-  "genres": [],
+  "duration": "1 hr 46 mins",
+  "genres": [
+    "Comedy",
+    "Drama",
+    "Thriller"
+  ],
   "images": {
     "landscape": {
-      "derived": true,
+      "derived": false,
       "file": "landscape-poster.jpg",
       "height": 360,
-      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00518679-udvmpybqfl-portrait.jpg",
-      "type": "poster-bars",
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/devi-mahatme-et00518679-1790148562.jpg",
+      "type": "original",
       "width": 640
     },
     "poster": {
@@ -23,7 +28,7 @@
   },
   "languages": [],
   "name": "Devi Mahathme",
-  "rating": null,
+  "rating": "UA13",
   "releaseDate": "2026-12-04",
   "slug": "devi-mahathme",
   "version": 1

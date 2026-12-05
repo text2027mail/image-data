@@ -1,16 +1,21 @@
 {
   "codes": {
+    "bms": "ET00524625",
     "moviesdb": "ET00524625"
   },
-  "duration": null,
-  "genres": [],
+  "duration": "2 hrs 15 mins",
+  "genres": [
+    "Comedy",
+    "Family",
+    "Romantic"
+  ],
   "images": {
     "landscape": {
-      "derived": true,
+      "derived": false,
       "file": "landscape-poster.jpg",
       "height": 360,
-      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00524625-qyhhblqcuc-portrait.jpg",
-      "type": "poster-bars",
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/marriage-party-et00524625-1793281437.jpg",
+      "type": "original",
       "width": 640
     },
     "poster": {
@@ -23,7 +28,7 @@
   },
   "languages": [],
   "name": "Marriage Party",
-  "rating": null,
+  "rating": "UA16",
   "releaseDate": "2026-12-04",
   "slug": "marriage-party",
   "version": 1

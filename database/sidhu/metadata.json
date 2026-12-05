@@ -1,16 +1,21 @@
 {
   "codes": {
+    "bms": "ET00522784",
     "moviesdb": "ET00522784"
   },
-  "duration": null,
-  "genres": [],
+  "duration": "2 hrs ",
+  "genres": [
+    "Family",
+    "Mystery",
+    "Thriller"
+  ],
   "images": {
     "landscape": {
-      "derived": true,
+      "derived": false,
       "file": "landscape-poster.jpg",
       "height": 360,
-      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00522784-qdlvnbvfej-portrait.jpg",
-      "type": "poster-bars",
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/sidhu-et00522784-1796214990.jpg",
+      "type": "original",
       "width": 640
     },
     "poster": {
@@ -23,7 +28,7 @@
   },
   "languages": [],
   "name": "Sidhu",
-  "rating": null,
+  "rating": "UA13",
   "releaseDate": "2026-12-04",
   "slug": "sidhu",
   "version": 1
