@@ -1,0 +1,33 @@
+{
+  "codes": {
+    "bms": "ET00526499"
+  },
+  "duration": "2 hrs 26 mins",
+  "genres": [
+    "Drama",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/kabaddi-5-et00526499-1796138512.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/kabaddi-5-et00526499-1796138512.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [],
+  "name": "Kabaddi 5",
+  "rating": "UA16",
+  "releaseDate": "2026-12-04",
+  "slug": "kabaddi-5",
+  "version": 1
+}

@@ -49128,6 +49128,38 @@
       "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00483897-nvyukxesbl-portrait.jpg",
       "slug": "kab-hohi-milan"
     },
+    "kabaddi-5": {
+      "bmsCode": "ET00526499",
+      "landscape": {
+        "file": "landscape-poster.jpg",
+        "height": 360,
+        "quality": 33,
+        "resolvedUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/kabaddi-5-et00526499-1796138512.jpg",
+        "size": 20294,
+        "sizeKB": 19.82,
+        "sourceHash": "369c7f47ad2bb9b8b437c533447b4b5055f0d1e54adf2ca8ac6df71156072c85",
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/kabaddi-5-et00526499-1796138512.jpg",
+        "type": "original",
+        "width": 640
+      },
+      "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/kabaddi-5-et00526499-1796138512.jpg",
+      "metadataHash": "ca8af6b67f929a607385ee26e0a93b12c8664ae4fd225478a1ed3b7c872972e6",
+      "moviesdbCode": null,
+      "name": "Kabaddi 5",
+      "poster": {
+        "file": "poster.jpg",
+        "height": 600,
+        "quality": 79,
+        "size": 20463,
+        "sizeKB": 19.98,
+        "sourceHash": "32a6742c67b8d804d8f1f465d9490e455aa835a9687b6901f7140d0fba2215cd",
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/kabaddi-5-et00526499-1796138512.jpg",
+        "type": "original",
+        "width": 400
+      },
+      "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/kabaddi-5-et00526499-1796138512.jpg",
+      "slug": "kabaddi-5"
+    },
     "kabanda": {
       "bmsCode": "_t_kabanda",
       "landscape": {
