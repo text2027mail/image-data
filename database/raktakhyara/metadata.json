@@ -1,17 +1,22 @@
 {
   "codes": {
+    "bms": "ET00525612",
     "moviesdb": "ET00525612"
   },
-  "duration": null,
-  "genres": [],
+  "duration": "2 hrs 26 mins",
+  "genres": [
+    "Drama",
+    "Family",
+    "Thriller"
+  ],
   "images": {
     "landscape": {
-      "derived": true,
+      "derived": false,
       "file": "landscape-poster.jpg",
-      "height": 360,
-      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00525612-cmnuzefftt-portrait.jpg",
-      "type": "poster-bars",
-      "width": 640
+      "height": 324,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/raktakhyara-et00525612-1796120224.jpg",
+      "type": "original",
+      "width": 576
     },
     "poster": {
       "file": "poster.jpg",
@@ -23,7 +28,7 @@
   },
   "languages": [],
   "name": "Raktakhyara",
-  "rating": null,
+  "rating": "A",
   "releaseDate": "2026-12-04",
   "slug": "raktakhyara",
   "version": 1
