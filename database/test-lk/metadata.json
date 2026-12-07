@@ -1,6 +1,6 @@
 {
   "codes": {
-    "bms": "_t_testlk"
+    "bms": "ET00507070"
   },
   "duration": "2 hrs ",
   "genres": [
@@ -24,7 +24,8 @@
     }
   },
   "languages": [
-    "Bengali"
+    "Bengali",
+    "Hindi"
   ],
   "name": "Test LK",
   "rating": "U",

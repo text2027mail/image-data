@@ -25,7 +25,9 @@
       "width": 400
     }
   },
-  "languages": [],
+  "languages": [
+    "English"
+  ],
   "name": "Violent Night 2",
   "rating": "A",
   "releaseDate": "2026-12-04",

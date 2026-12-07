@@ -24,7 +24,9 @@
       "width": 400
     }
   },
-  "languages": [],
+  "languages": [
+    "Telugu"
+  ],
   "name": "Hello Prema",
   "rating": "UA16",
   "releaseDate": "2026-12-04",

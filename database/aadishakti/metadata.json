@@ -23,7 +23,9 @@
       "width": 400
     }
   },
-  "languages": [],
+  "languages": [
+    "Assamese"
+  ],
   "name": "Aadishakti",
   "rating": "UA13",
   "releaseDate": "2026-12-04",

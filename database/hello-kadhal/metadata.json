@@ -24,7 +24,9 @@
       "width": 400
     }
   },
-  "languages": [],
+  "languages": [
+    "Tamil"
+  ],
   "name": "Hello Kadhal",
   "rating": "UA16",
   "releaseDate": "2026-12-04",

@@ -27,7 +27,10 @@
       "width": 400
     }
   },
-  "languages": [],
+  "languages": [
+    "Tamil",
+    "Telugu"
+  ],
   "name": "Vrushakarma",
   "rating": "UA16",
   "releaseDate": "2026-12-04",

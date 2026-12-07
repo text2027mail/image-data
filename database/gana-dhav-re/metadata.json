@@ -1,6 +1,6 @@
 {
   "codes": {
-    "bms": "_t_ganadhavre"
+    "bms": "ET00526274"
   },
   "duration": "2 hrs 14 mins",
   "genres": [
@@ -25,7 +25,9 @@
       "width": 400
     }
   },
-  "languages": [],
+  "languages": [
+    "Marathi"
+  ],
   "name": "Gana Dhav Re",
   "rating": "UA13",
   "releaseDate": "2026-11-27",

@@ -3,7 +3,7 @@
     "bms": "ET00519986",
     "moviesdb": "ET00519986"
   },
-  "duration": "-",
+  "duration": "2 hrs 26 mins",
   "genres": [
     "Action",
     "Drama",
@@ -26,9 +26,11 @@
       "width": 400
     }
   },
-  "languages": [],
+  "languages": [
+    "Tamil"
+  ],
   "name": "Makkal Kaavalan",
-  "rating": null,
+  "rating": "UA16",
   "releaseDate": "2026-12-04",
   "slug": "makkal-kaavalan",
   "version": 1

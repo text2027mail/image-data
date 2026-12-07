@@ -25,7 +25,9 @@
       "width": 400
     }
   },
-  "languages": [],
+  "languages": [
+    "Bengali"
+  ],
   "name": "Baba (2026)",
   "rating": "UA13",
   "releaseDate": "2026-12-04",

@@ -26,7 +26,9 @@
       "width": 400
     }
   },
-  "languages": [],
+  "languages": [
+    "English"
+  ],
   "name": "Dune: Part Two",
   "rating": "UA",
   "releaseDate": "2024-03-01",
