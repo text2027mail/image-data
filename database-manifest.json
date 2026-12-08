@@ -23621,7 +23621,7 @@
         "width": 640
       },
       "landscapeUrl": "",
-      "metadataHash": "201658cda2e89f79c6f576b72ce5211e9bca7bab2bb454f3180c146f5b0e0ec0",
+      "metadataHash": "5a19abdc206acc4afc49954e7e6d33de8876feb724ef20d060d8528ef3b8b268",
       "moviesdbCode": "ET00526484",
       "name": "Dantakathe",
       "poster": {
@@ -49271,7 +49271,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/kabaddi-5-et00526499-1796138512.jpg",
-      "metadataHash": "ca8af6b67f929a607385ee26e0a93b12c8664ae4fd225478a1ed3b7c872972e6",
+      "metadataHash": "64bf52a0678544817b93fd90a46a2bccd0ecf02e6f6b0e84afd533dc05776ac2",
       "moviesdbCode": null,
       "name": "Kabaddi 5",
       "poster": {
@@ -65273,7 +65273,7 @@
       "slug": "mehar"
     },
     "meherbaan": {
-      "bmsCode": "_t_meherbaan",
+      "bmsCode": "ET00509771",
       "landscape": {
         "file": "landscape-poster.jpg",
         "height": 324,
@@ -65287,7 +65287,7 @@
         "width": 576
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/meherbaan-et00509771-1785409202.jpg",
-      "metadataHash": "805aa9cda740f86e4374d99b94e0d840aadbf6ad9dbf16ff76172eaa6943df0d",
+      "metadataHash": "94e1666040085ecef260a8dd7612244cc10aabe59e1fd63a6f01e8db9b664540",
       "moviesdbCode": null,
       "name": "Meherbaan",
       "poster": {
@@ -66022,7 +66022,7 @@
         "width": 640
       },
       "landscapeUrl": "",
-      "metadataHash": "84bd07b4b1366c953ce13cd5dcd03cc41219d61cbce94fcc8067e5e7457970f1",
+      "metadataHash": "40ef134c53e795a01e746376184a029302b49caad293af4905990c2e3308f036",
       "moviesdbCode": "ET00526437",
       "name": "Messsi (Love from India)",
       "poster": {
@@ -95543,7 +95543,7 @@
       "slug": "sidhu"
     },
     "sidhu-gadi-love-story": {
-      "bmsCode": "_t_sidhugadilovestory",
+      "bmsCode": "ET00526449",
       "landscape": {
         "fallbackReason": "explicit-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/sidhu-gadi-lo",
         "file": "landscape-poster.jpg",
@@ -95556,7 +95556,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/sidhu-gadi-love-story-et00526449-1795627903.jpg",
-      "metadataHash": "7be11ebd0091e6eeed10a11260518a5898fbab8c64bfde869896a4c9117173a1",
+      "metadataHash": "ba6feb204ced8d8789b676ca4e0e61f1391a104880342d0ed52b4cb15da5b871",
       "moviesdbCode": null,
       "name": "Sidhu Gadi Love Story",
       "poster": {

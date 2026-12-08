@@ -24,7 +24,9 @@
       "width": 400
     }
   },
-  "languages": [],
+  "languages": [
+    "Nepali"
+  ],
   "name": "Kabaddi 5",
   "rating": "UA16",
   "releaseDate": "2026-12-04",
