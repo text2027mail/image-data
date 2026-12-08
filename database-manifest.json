@@ -19583,6 +19583,38 @@
       "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/chao-et00507120-1783923928.jpg",
       "slug": "chao"
     },
+    "chaobagee-laibak": {
+      "bmsCode": null,
+      "landscape": {
+        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526554-rh",
+        "file": "landscape-poster.jpg",
+        "height": 360,
+        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526554-rhbatxuzpb-portrait.jpg",
+        "quality": 80,
+        "size": 20151,
+        "sizeKB": 19.68,
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526554-rhbatxuzpb-portrait.jpg",
+        "type": "poster-bars",
+        "width": 640
+      },
+      "landscapeUrl": "",
+      "metadataHash": "10012fcefc80f7f4c86e176625db3b9cf087a957f0aab0ca15d08fe524995287",
+      "moviesdbCode": "ET00526554",
+      "name": "Chaobagee Laibak",
+      "poster": {
+        "file": "poster.jpg",
+        "height": 600,
+        "quality": 35,
+        "size": 20258,
+        "sizeKB": 19.78,
+        "sourceHash": "583e2439b0bdcb2cde19e2cc0717ede40cffd4508f3627ff7e147f706df423d2",
+        "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526554-rhbatxuzpb-portrait.jpg",
+        "type": "original",
+        "width": 400
+      },
+      "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526554-rhbatxuzpb-portrait.jpg",
+      "slug": "chaobagee-laibak"
+    },
     "chaphu": {
       "bmsCode": "_t_chaphu",
       "landscape": {
@@ -20221,6 +20253,38 @@
       },
       "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00448417-gkrnmsvmac-portrait.jpg",
       "slug": "chennai-love-story"
+    },
+    "cheranaattu-yaanai-thantham": {
+      "bmsCode": null,
+      "landscape": {
+        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526556-dh",
+        "file": "landscape-poster.jpg",
+        "height": 360,
+        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526556-dhnycyapen-portrait.jpg",
+        "quality": 75,
+        "size": 20427,
+        "sizeKB": 19.95,
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526556-dhnycyapen-portrait.jpg",
+        "type": "poster-bars",
+        "width": 640
+      },
+      "landscapeUrl": "",
+      "metadataHash": "e1889f641c8ade2fca5ac3a004e13b289385b21666d74da07e01cf7981067d4e",
+      "moviesdbCode": "ET00526556",
+      "name": "Cheranaattu Yaanai Thantham",
+      "poster": {
+        "file": "poster.jpg",
+        "height": 600,
+        "quality": 26,
+        "size": 20339,
+        "sizeKB": 19.86,
+        "sourceHash": "91fe8d4175b77c6cada8cec5f242b1c6bad01bfc6840c7819013ad5984cc9d0c",
+        "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526556-dhnycyapen-portrait.jpg",
+        "type": "original",
+        "width": 400
+      },
+      "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526556-dhnycyapen-portrait.jpg",
+      "slug": "cheranaattu-yaanai-thantham"
     },
     "cherukkanum-pennum": {
       "bmsCode": "_t_cherukkanumpennum",
@@ -25075,6 +25139,38 @@
       },
       "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/delivery-boy-2-et00446557-1756104457.jpg",
       "slug": "delivery-boy-2"
+    },
+    "deluxe": {
+      "bmsCode": null,
+      "landscape": {
+        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526553-yc",
+        "file": "landscape-poster.jpg",
+        "height": 360,
+        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526553-ycxsllblpw-portrait.jpg",
+        "quality": 81,
+        "size": 20391,
+        "sizeKB": 19.91,
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526553-ycxsllblpw-portrait.jpg",
+        "type": "poster-bars",
+        "width": 640
+      },
+      "landscapeUrl": "",
+      "metadataHash": "59504e5cb2cd17876b3ff315c206bb6d2b27b41acb7bd1889d4e8756c7dbf04e",
+      "moviesdbCode": "ET00526553",
+      "name": "Deluxe",
+      "poster": {
+        "file": "poster.jpg",
+        "height": 600,
+        "quality": 32,
+        "size": 20114,
+        "sizeKB": 19.64,
+        "sourceHash": "9e51fd0468d569f5ba5b0c93b3ccaff50d1adc72df69f1aca2624e89d86eb824",
+        "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526553-ycxsllblpw-portrait.jpg",
+        "type": "original",
+        "width": 400
+      },
+      "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526553-ycxsllblpw-portrait.jpg",
+      "slug": "deluxe"
     },
     "demon-slayer-kimetsu-no-yaiba-infinity-castle": {
       "bmsCode": "_t_demonslayerkimetsunoyaibainfinitycastle",
@@ -58635,6 +58731,38 @@
       "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/love-in-vietnam-et00399084-1755852046.jpg",
       "slug": "love-in-vietnam"
     },
+    "love-lo-seetha": {
+      "bmsCode": "ET00526519",
+      "landscape": {
+        "file": "landscape-poster.jpg",
+        "height": 291,
+        "quality": 26,
+        "resolvedUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/love-lo-seetha-et00526519-1796299777.jpg",
+        "size": 20351,
+        "sizeKB": 19.87,
+        "sourceHash": "437e0fce59a21b66047b8fb86241b254a05c7bc0acc679c9263844bbd6fb50af",
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/love-lo-seetha-et00526519-1796299777.jpg",
+        "type": "original",
+        "width": 518
+      },
+      "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/love-lo-seetha-et00526519-1796299777.jpg",
+      "metadataHash": "d3d6c5583d056fe64e0680b821d521eb5489f81fb82fc743a6eca568023fa275",
+      "moviesdbCode": null,
+      "name": "Love Lo Seetha",
+      "poster": {
+        "file": "poster.jpg",
+        "height": 600,
+        "quality": 58,
+        "size": 20280,
+        "sizeKB": 19.8,
+        "sourceHash": "a338bb328da8bc52db89709cdc4220635298baf42d901fac8287f233da513c36",
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/love-lo-seetha-et00526519-1796299777.jpg",
+        "type": "original",
+        "width": 400
+      },
+      "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/love-lo-seetha-et00526519-1796299777.jpg",
+      "slug": "love-lo-seetha"
+    },
     "love-lock": {
       "bmsCode": null,
       "landscape": {
@@ -66615,6 +66743,38 @@
       "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00417686-tjxkldhhyn-portrait.jpg",
       "slug": "mirzapur-the-movie"
     },
+    "mismatch": {
+      "bmsCode": null,
+      "landscape": {
+        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526552-xd",
+        "file": "landscape-poster.jpg",
+        "height": 360,
+        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526552-xddmzxtzqw-portrait.jpg",
+        "quality": 88,
+        "size": 20203,
+        "sizeKB": 19.73,
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526552-xddmzxtzqw-portrait.jpg",
+        "type": "poster-bars",
+        "width": 640
+      },
+      "landscapeUrl": "",
+      "metadataHash": "e5bcefbccf57736aafc102904b5df908e2128bd864b0a4b9400561797fc83599",
+      "moviesdbCode": "ET00526552",
+      "name": "Mismatch",
+      "poster": {
+        "file": "poster.jpg",
+        "height": 600,
+        "quality": 57,
+        "size": 20247,
+        "sizeKB": 19.77,
+        "sourceHash": "0c701cea08d922f794efba926696a61dbb04086c4967588f2b64dbc0a63a8faf",
+        "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526552-xddmzxtzqw-portrait.jpg",
+        "type": "original",
+        "width": 400
+      },
+      "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526552-xddmzxtzqw-portrait.jpg",
+      "slug": "mismatch"
+    },
     "misri": {
       "bmsCode": "_t_misri",
       "landscape": {
@@ -69483,21 +69643,21 @@
       "slug": "musalodiki-dasara-pandaga"
     },
     "mushroom": {
-      "bmsCode": null,
+      "bmsCode": "ET00526397",
       "landscape": {
-        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526397-tw",
         "file": "landscape-poster.jpg",
         "height": 360,
-        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526397-twrcxepqxk-portrait.jpg",
-        "quality": 80,
-        "size": 19981,
-        "sizeKB": 19.51,
-        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526397-twrcxepqxk-portrait.jpg",
-        "type": "poster-bars",
+        "quality": 28,
+        "resolvedUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/mushroom-et00526397-1795867644.jpg",
+        "size": 20313,
+        "sizeKB": 19.84,
+        "sourceHash": "7e4ee43393561f37cc3f7b7e1a67f26f52e2bbc70be72e22ff821ab7205810c3",
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/mushroom-et00526397-1795867644.jpg",
+        "type": "original",
         "width": 640
       },
-      "landscapeUrl": "",
-      "metadataHash": "824e485dc28f6b11d1d479feb70d3ca12f5872eec6754359b411a092506faa97",
+      "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/mushroom-et00526397-1795867644.jpg",
+      "metadataHash": "ac5feff0982ac78054cc4621e6e46af6843a9d46211d0a01eecebde58b61bb18",
       "moviesdbCode": "ET00526397",
       "name": "Mushroom",
       "poster": {
@@ -70503,6 +70663,38 @@
       },
       "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/nadodi-manan-et00014148-22-12-2020-01-58-41.jpg",
       "slug": "nadodi-manan"
+    },
+    "nadrusa": {
+      "bmsCode": null,
+      "landscape": {
+        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526557-fa",
+        "file": "landscape-poster.jpg",
+        "height": 360,
+        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526557-fawegcjyul-portrait.jpg",
+        "quality": 95,
+        "size": 10281,
+        "sizeKB": 10.04,
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526557-fawegcjyul-portrait.jpg",
+        "type": "poster-bars",
+        "width": 640
+      },
+      "landscapeUrl": "",
+      "metadataHash": "3aefd8813f0b92c9214e5d16bea54104b2e0be92f2bee610475876240c5acfdb",
+      "moviesdbCode": "ET00526557",
+      "name": "Nadrusa",
+      "poster": {
+        "file": "poster.jpg",
+        "height": 600,
+        "quality": 95,
+        "size": 19341,
+        "sizeKB": 18.89,
+        "sourceHash": "4c9cc29b0c418dd24420e383aa7a08e3dd77f48de55cf63f9a39ea1c9c277823",
+        "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526557-fawegcjyul-portrait.jpg",
+        "type": "original",
+        "width": 400
+      },
+      "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526557-fawegcjyul-portrait.jpg",
+      "slug": "nadrusa"
     },
     "nafratein": {
       "bmsCode": "_t_nafratein",
@@ -86954,6 +87146,38 @@
       "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00486452-zbktvajhmv-portrait.jpg",
       "slug": "ready-or-not-2-here-i-come"
     },
+    "reason-chapter-one": {
+      "bmsCode": null,
+      "landscape": {
+        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526555-xn",
+        "file": "landscape-poster.jpg",
+        "height": 360,
+        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526555-xnzkjntsbm-portrait.jpg",
+        "quality": 87,
+        "size": 20256,
+        "sizeKB": 19.78,
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526555-xnzkjntsbm-portrait.jpg",
+        "type": "poster-bars",
+        "width": 640
+      },
+      "landscapeUrl": "",
+      "metadataHash": "51778c74174cc8e0c13948232daf6336ce70215609e08705832380ed55485243",
+      "moviesdbCode": "ET00526555",
+      "name": "Reason Chapter One",
+      "poster": {
+        "file": "poster.jpg",
+        "height": 600,
+        "quality": 46,
+        "size": 20464,
+        "sizeKB": 19.98,
+        "sourceHash": "de63d83ba9e9d8dcab75b52c4d7b00d0c2f03364a13dea03ef9e802ca277e5d1",
+        "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526555-xnzkjntsbm-portrait.jpg",
+        "type": "original",
+        "width": 400
+      },
+      "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526555-xnzkjntsbm-portrait.jpg",
+      "slug": "reason-chapter-one"
+    },
     "rebel": {
       "bmsCode": "_t_rebel",
       "landscape": {
@@ -92987,21 +93211,21 @@
       "slug": "seetha-prayanam-krishna-tho"
     },
     "seethannapetagate": {
-      "bmsCode": null,
+      "bmsCode": "ET00526451",
       "landscape": {
-        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526451-qd",
         "file": "landscape-poster.jpg",
         "height": 360,
-        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526451-qdrzrhwwmq-portrait.jpg",
-        "quality": 77,
-        "size": 20242,
-        "sizeKB": 19.77,
-        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526451-qdrzrhwwmq-portrait.jpg",
-        "type": "poster-bars",
+        "quality": 32,
+        "resolvedUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/seethamma-gate-et00526451-1795674494.jpg",
+        "size": 20053,
+        "sizeKB": 19.58,
+        "sourceHash": "6e9bd283e2df855a38c998357fd0f0addd6ce8cd449014167c53ccbd2c58e3c7",
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/seethamma-gate-et00526451-1795674494.jpg",
+        "type": "original",
         "width": 640
       },
-      "landscapeUrl": "",
-      "metadataHash": "b1e6482ca8f1ec660cbef727e0c25a03a23f8c02b3c6cc0564458ffe89afcdcb",
+      "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/seethamma-gate-et00526451-1795674494.jpg",
+      "metadataHash": "0b63892a94b9be5004bf377c0565489aec9c2a3a0449c6f1cfd56e2e9c252883",
       "moviesdbCode": "ET00526451",
       "name": "Seethannapetagate",
       "poster": {
@@ -102629,6 +102853,38 @@
       },
       "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00451881-kgtcdnvnal-portrait.jpg",
       "slug": "the-cat-in-the-hat"
+    },
+    "the-check-post": {
+      "bmsCode": null,
+      "landscape": {
+        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526551-nv",
+        "file": "landscape-poster.jpg",
+        "height": 360,
+        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526551-nvyusdjxhk-portrait.jpg",
+        "quality": 89,
+        "size": 19618,
+        "sizeKB": 19.16,
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526551-nvyusdjxhk-portrait.jpg",
+        "type": "poster-bars",
+        "width": 640
+      },
+      "landscapeUrl": "",
+      "metadataHash": "19780db4551f9b3236d9a81f2c2aa4d8a54c64ac06916e2d36a200ab52b3aaea",
+      "moviesdbCode": "ET00526551",
+      "name": "The Check Post",
+      "poster": {
+        "file": "poster.jpg",
+        "height": 600,
+        "quality": 60,
+        "size": 20054,
+        "sizeKB": 19.58,
+        "sourceHash": "7b19608f6aec77ac3c46d4d79bb8e6a4840e0c8cb7a9319bafae7ac369032f24",
+        "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526551-nvyusdjxhk-portrait.jpg",
+        "type": "original",
+        "width": 400
+      },
+      "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526551-nvyusdjxhk-portrait.jpg",
+      "slug": "the-check-post"
     },
     "the-chronology-of-water": {
       "bmsCode": "_t_thechronologyofwater",

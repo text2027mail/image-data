@@ -1,16 +1,20 @@
 {
   "codes": {
+    "bms": "ET00526451",
     "moviesdb": "ET00526451"
   },
-  "duration": null,
-  "genres": [],
+  "duration": "2 hrs 8 mins",
+  "genres": [
+    "Action",
+    "Drama"
+  ],
   "images": {
     "landscape": {
-      "derived": true,
+      "derived": false,
       "file": "landscape-poster.jpg",
       "height": 360,
-      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526451-qdrzrhwwmq-portrait.jpg",
-      "type": "poster-bars",
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/seethamma-gate-et00526451-1795674494.jpg",
+      "type": "original",
       "width": 640
     },
     "poster": {
@@ -23,7 +27,7 @@
   },
   "languages": [],
   "name": "Seethannapetagate",
-  "rating": null,
+  "rating": "A",
   "releaseDate": "2026-12-04",
   "slug": "seethannapetagate",
   "version": 1
