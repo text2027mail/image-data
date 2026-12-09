@@ -9,16 +9,16 @@
       "derived": true,
       "file": "landscape-poster.jpg",
       "height": 360,
-      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526557-fawegcjyul-portrait.jpg",
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526557-hckljunauf-portrait.jpg",
       "type": "poster-bars",
       "width": 640
     },
     "poster": {
       "file": "poster.jpg",
-      "height": 600,
-      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526557-fawegcjyul-portrait.jpg",
+      "height": 540,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526557-hckljunauf-portrait.jpg",
       "type": "original",
-      "width": 400
+      "width": 360
     }
   },
   "languages": [],

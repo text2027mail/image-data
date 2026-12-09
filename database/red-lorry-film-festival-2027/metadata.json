@@ -1,0 +1,36 @@
+{
+  "codes": {
+    "bms": "ET00526586"
+  },
+  "duration": "-",
+  "genres": [
+    "Action",
+    "Horror",
+    "Romantic",
+    "Sci-Fi",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/red-lorry-film-festival-2027-et00526586-1796726239.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/red-lorry-film-festival-2027-et00526586-1796726239.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [],
+  "name": "Red Lorry Film Festival 2027",
+  "rating": null,
+  "releaseDate": "2027-03-19",
+  "slug": "red-lorry-film-festival-2027",
+  "version": 1
+}

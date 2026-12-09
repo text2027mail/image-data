@@ -1,16 +1,20 @@
 {
   "codes": {
+    "bms": "ET00526487",
     "moviesdb": "ET00526487"
   },
-  "duration": null,
-  "genres": [],
+  "duration": "1 hr 58 mins",
+  "genres": [
+    "Drama",
+    "Romantic"
+  ],
   "images": {
     "landscape": {
-      "derived": true,
+      "derived": false,
       "file": "landscape-poster.jpg",
       "height": 360,
-      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526487-zzblshebsm-portrait.jpg",
-      "type": "poster-bars",
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/santiranis-yeknabi-2-et00526487-1796023071.jpg",
+      "type": "original",
       "width": 640
     },
     "poster": {
@@ -23,7 +27,7 @@
   },
   "languages": [],
   "name": "Santiranis Yeknabi 2",
-  "rating": null,
+  "rating": "UA13",
   "releaseDate": "2026-12-03",
   "slug": "santiranis-yeknabi-2",
   "version": 1

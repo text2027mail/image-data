@@ -1,16 +1,19 @@
 {
   "codes": {
+    "bms": "ET00514117",
     "moviesdb": "ET00514117"
   },
-  "duration": null,
-  "genres": [],
+  "duration": "2 hrs 5 mins",
+  "genres": [
+    "Drama"
+  ],
   "images": {
     "landscape": {
-      "derived": true,
+      "derived": false,
       "file": "landscape-poster.jpg",
       "height": 360,
-      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00514117-wbqqbljjej-portrait.jpg",
-      "type": "poster-bars",
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/amba-et00514117-1795518025.jpg",
+      "type": "original",
       "width": 640
     },
     "poster": {
@@ -23,7 +26,7 @@
   },
   "languages": [],
   "name": "Amba",
-  "rating": null,
+  "rating": "UA16",
   "releaseDate": "2026-12-11",
   "slug": "amba",
   "version": 1
