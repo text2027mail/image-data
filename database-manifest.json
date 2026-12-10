@@ -19455,6 +19455,37 @@
       "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/chandrahaasa-et00522234-1791888587.jpg",
       "slug": "chandrahaasa"
     },
+    "chandramukhi": {
+      "bmsCode": "ET00005371",
+      "landscape": {
+        "fallbackReason": "explicit-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/chandramukhi-",
+        "file": "landscape-poster.jpg",
+        "height": 360,
+        "quality": 91,
+        "size": 19930,
+        "sizeKB": 19.46,
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/chandramukhi-et00301006-1796642253.jpg",
+        "type": "fallback",
+        "width": 640
+      },
+      "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/chandramukhi-et00301006-1796642253.jpg",
+      "metadataHash": "89f056d0ea5304f879004c6d9da34d363e98554705f82b14b15cfe271b071346",
+      "moviesdbCode": null,
+      "name": "Chandramukhi",
+      "poster": {
+        "fallbackReason": "no-poster-url",
+        "file": "poster.jpg",
+        "height": 600,
+        "quality": 67,
+        "size": 20305,
+        "sizeKB": 19.83,
+        "sourceUrl": "",
+        "type": "fallback",
+        "width": 400
+      },
+      "posterUrl": "",
+      "slug": "chandramukhi"
+    },
     "chandrappann": {
       "bmsCode": "_t_chandrappann",
       "landscape": {
@@ -29759,21 +29790,21 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/dune-et00316559-20-10-2021-09-57-54.jpg",
-      "metadataHash": "eb670942074d063ad42e0022554c83d5e515e5198bd219c788c37050a1998a3e",
+      "metadataHash": "83a48b8630dbf6a43d85adc0a66bab5b03d8edde63f2630c1d1a3668da4520fe",
       "moviesdbCode": null,
       "name": "Dune",
       "poster": {
+        "fallbackReason": "no-poster-url",
         "file": "poster.jpg",
         "height": 600,
-        "quality": 95,
-        "size": 18176,
-        "sizeKB": 17.75,
-        "sourceHash": "99ae42cd4c617d1de887c2ecbdb7695332b8fbe07b7a54517819ab31f92ae008",
-        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/dune-et00316559-20-10-2021-09-57-54.jpg",
-        "type": "original",
+        "quality": 76,
+        "size": 20293,
+        "sizeKB": 19.82,
+        "sourceUrl": "",
+        "type": "fallback",
         "width": 400
       },
-      "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/dune-et00316559-20-10-2021-09-57-54.jpg",
+      "posterUrl": "",
       "slug": "dune"
     },
     "dune-part-three": {
@@ -29823,21 +29854,21 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/dune-part-two-et00387000-1707575826.jpg",
-      "metadataHash": "e929cf7531c403613e2c5b94f360523f5dc2a470e4e556649213808f12aa868e",
+      "metadataHash": "322d1800cdd3ba6d738ca8b345e15858c98ed98063f4baabd883944ec0b9d692",
       "moviesdbCode": null,
       "name": "Dune: Part Two",
       "poster": {
+        "fallbackReason": "no-poster-url",
         "file": "poster.jpg",
         "height": 600,
-        "quality": 95,
-        "size": 16276,
-        "sizeKB": 15.89,
-        "sourceHash": "80de19fe2da9f6e8d5490c8405e6aafd5acda02f75b2fff486e03ba878352322",
-        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/dune-part-two-et00387000-1707575826.jpg",
-        "type": "original",
+        "quality": 68,
+        "size": 20290,
+        "sizeKB": 19.81,
+        "sourceUrl": "",
+        "type": "fallback",
         "width": 400
       },
-      "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/dune-part-two-et00387000-1707575826.jpg",
+      "posterUrl": "",
       "slug": "dune-part-two"
     },
     "durlabh-prasad-ki-dusri-shadi": {

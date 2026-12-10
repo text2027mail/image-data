@@ -1,0 +1,33 @@
+{
+  "codes": {
+    "bms": "ET00005371"
+  },
+  "duration": "2 hrs 46 mins",
+  "genres": [
+    "Comedy",
+    "Horror"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/chandramukhi-et00301006-1796642253.jpg",
+      "type": "fallback",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": null,
+      "type": "fallback",
+      "width": 400
+    }
+  },
+  "languages": [],
+  "name": "Chandramukhi",
+  "rating": "UA",
+  "releaseDate": "2005-04-14",
+  "slug": "chandramukhi",
+  "version": 1
+}
