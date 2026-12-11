@@ -1,16 +1,21 @@
 {
   "codes": {
+    "bms": "ET00526482",
     "moviesdb": "ET00526482"
   },
-  "duration": null,
-  "genres": [],
+  "duration": "2 hrs 15 mins",
+  "genres": [
+    "Drama",
+    "Family",
+    "Period"
+  ],
   "images": {
     "landscape": {
-      "derived": true,
+      "derived": false,
       "file": "landscape-poster.jpg",
       "height": 360,
-      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526482-bkkksnshxg-portrait.jpg",
-      "type": "poster-bars",
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/gursheed-mohamad-singh-et00526482-1795946042.jpg",
+      "type": "original",
       "width": 640
     },
     "poster": {
@@ -23,7 +28,7 @@
   },
   "languages": [],
   "name": "Gursheed Mohamad Singh",
-  "rating": null,
+  "rating": "UA16",
   "releaseDate": "2026-12-11",
   "slug": "gursheed-mohamad-singh",
   "version": 1

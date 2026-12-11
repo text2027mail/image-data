@@ -1,16 +1,21 @@
 {
   "codes": {
+    "bms": "ET00526465",
     "moviesdb": "ET00526465"
   },
-  "duration": null,
-  "genres": [],
+  "duration": "-",
+  "genres": [
+    "Drama",
+    "Family",
+    "Romantic"
+  ],
   "images": {
     "landscape": {
-      "derived": true,
+      "derived": false,
       "file": "landscape-poster.jpg",
       "height": 360,
-      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526465-jfdkchrwur-portrait.jpg",
-      "type": "poster-bars",
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/paradox-harikatha-et00526465-1795777696.jpg",
+      "type": "original",
       "width": 640
     },
     "poster": {

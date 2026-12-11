@@ -21,7 +21,7 @@
     "poster": {
       "file": "poster.jpg",
       "height": 600,
-      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/mookuthi-amman-2-et00517348-1789471085.jpg",
+      "sourceUrl": null,
       "type": "fallback",
       "width": 400
     }

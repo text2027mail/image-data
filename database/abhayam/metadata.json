@@ -18,7 +18,7 @@
     "poster": {
       "file": "poster.jpg",
       "height": 600,
-      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/abhayam-et00521281-1791371303.jpg",
+      "sourceUrl": null,
       "type": "fallback",
       "width": 400
     }

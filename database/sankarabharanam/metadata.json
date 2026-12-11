@@ -1,0 +1,33 @@
+{
+  "codes": {
+    "bms": "ET00488627"
+  },
+  "duration": "2 hrs 23 mins",
+  "genres": [
+    "Drama",
+    "Musical"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/sankarabharanam-telugu-et00488627-1771833608.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/sankarabharanam-telugu-et00488627-1771833608.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [],
+  "name": "Sankarabharanam",
+  "rating": "U",
+  "releaseDate": "1980-02-02",
+  "slug": "sankarabharanam",
+  "version": 1
+}

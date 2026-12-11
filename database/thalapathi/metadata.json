@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "bms": "ET00001742"
+  },
+  "duration": "2 hrs 37 mins",
+  "genres": [
+    "Action",
+    "Crime",
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/thalapathi-et00001742-1733908154.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/thalapathi-et00001742-1733908154.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [],
+  "name": "Thalapathi",
+  "rating": "UA",
+  "releaseDate": "1991-11-05",
+  "slug": "thalapathi",
+  "version": 1
+}

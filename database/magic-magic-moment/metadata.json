@@ -1,0 +1,33 @@
+{
+  "codes": {
+    "bms": "ET00526596"
+  },
+  "duration": "2 hrs 14 mins",
+  "genres": [
+    "Comedy",
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 324,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/magic-magic-moment-et00526596-1796806269.jpg",
+      "type": "original",
+      "width": 576
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/magic-magic-moment-et00526596-1796806269.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [],
+  "name": "Magic Magic Moment",
+  "rating": "U",
+  "releaseDate": "2026-12-11",
+  "slug": "magic-magic-moment",
+  "version": 1
+}

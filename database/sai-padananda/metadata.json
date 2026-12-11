@@ -1,0 +1,32 @@
+{
+  "codes": {
+    "bms": "ET00526600"
+  },
+  "duration": "1 hr 48 mins",
+  "genres": [
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/sai-padananda-et00526600-1796828748.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/sai-padananda-et00526600-1796828748.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [],
+  "name": "Sai Padananda",
+  "rating": "UA 7",
+  "releaseDate": "2026-12-11",
+  "slug": "sai-padananda",
+  "version": 1
+}

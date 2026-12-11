@@ -1,16 +1,20 @@
 {
   "codes": {
+    "bms": "ET00526556",
     "moviesdb": "ET00526556"
   },
-  "duration": null,
-  "genres": [],
+  "duration": "1 hr 56 mins",
+  "genres": [
+    "Action",
+    "Romantic"
+  ],
   "images": {
     "landscape": {
-      "derived": true,
+      "derived": false,
       "file": "landscape-poster.jpg",
       "height": 360,
-      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526556-dhnycyapen-portrait.jpg",
-      "type": "poster-bars",
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/cheranaattu-yaanai-thantham-et00526556-1796621333.jpg",
+      "type": "original",
       "width": 640
     },
     "poster": {
@@ -23,7 +27,7 @@
   },
   "languages": [],
   "name": "Cheranaattu Yaanai Thantham",
-  "rating": null,
+  "rating": "A",
   "releaseDate": "2026-12-11",
   "slug": "cheranaattu-yaanai-thantham",
   "version": 1

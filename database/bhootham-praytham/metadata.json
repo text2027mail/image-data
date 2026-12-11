@@ -1,16 +1,20 @@
 {
   "codes": {
+    "bms": "ET00479426",
     "moviesdb": "ET00479426"
   },
-  "duration": null,
-  "genres": [],
+  "duration": "1 hr 59 mins",
+  "genres": [
+    "Comedy",
+    "Horror"
+  ],
   "images": {
     "landscape": {
-      "derived": true,
+      "derived": false,
       "file": "landscape-poster.jpg",
       "height": 360,
-      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00479426-gkyhmzsqyx-portrait.jpg",
-      "type": "poster-bars",
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/bhootham-praytham-et00479426-1793086248.jpg",
+      "type": "original",
       "width": 640
     },
     "poster": {
@@ -23,7 +27,7 @@
   },
   "languages": [],
   "name": "Bhootham Praytham",
-  "rating": null,
+  "rating": "UA16",
   "releaseDate": "2026-12-11",
   "slug": "bhootham-praytham",
   "version": 1

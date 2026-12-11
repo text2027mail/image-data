@@ -18,7 +18,7 @@
     "poster": {
       "file": "poster.jpg",
       "height": 600,
-      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/aryabhatt-ka-zero-et00508907-1784880665.jpg",
+      "sourceUrl": null,
       "type": "fallback",
       "width": 400
     }

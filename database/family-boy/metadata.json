@@ -1,17 +1,23 @@
 {
   "codes": {
+    "bms": "ET00526579",
     "moviesdb": "ET00526579"
   },
-  "duration": null,
-  "genres": [],
+  "duration": "2 hrs 2 mins",
+  "genres": [
+    "Action",
+    "Drama",
+    "Family",
+    "Thriller"
+  ],
   "images": {
     "landscape": {
-      "derived": true,
+      "derived": false,
       "file": "landscape-poster.jpg",
-      "height": 360,
-      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526579-nfnmpnfuck-portrait.jpg",
-      "type": "poster-bars",
-      "width": 640
+      "height": 291,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/family-boy-et00526579-1796716497.jpg",
+      "type": "original",
+      "width": 518
     },
     "poster": {
       "file": "poster.jpg",
@@ -23,7 +29,7 @@
   },
   "languages": [],
   "name": "Family Boy",
-  "rating": null,
+  "rating": "UA13",
   "releaseDate": "2026-12-11",
   "slug": "family-boy",
   "version": 1

@@ -19,7 +19,7 @@
     "poster": {
       "file": "poster.jpg",
       "height": 600,
-      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/aarambham-oru-albaniyo-katha-et00521365-1791424771.jpg",
+      "sourceUrl": null,
       "type": "fallback",
       "width": 400
     }

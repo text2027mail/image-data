@@ -22,8 +22,8 @@
     "poster": {
       "file": "poster.jpg",
       "height": 600,
-      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/red-lorry-film-festival-2027-et00526586-1796726239.jpg",
-      "type": "original",
+      "sourceUrl": null,
+      "type": "fallback",
       "width": 400
     }
   },

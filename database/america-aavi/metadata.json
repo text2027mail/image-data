@@ -1,16 +1,20 @@
 {
   "codes": {
+    "bms": "ET00526589",
     "moviesdb": "ET00526589"
   },
-  "duration": null,
-  "genres": [],
+  "duration": "2 hrs 34 mins",
+  "genres": [
+    "Comedy",
+    "Horror"
+  ],
   "images": {
     "landscape": {
-      "derived": true,
+      "derived": false,
       "file": "landscape-poster.jpg",
       "height": 360,
-      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526589-grjaqgqhus-portrait.jpg",
-      "type": "poster-bars",
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/america-aavi-et00526589-1796811242.jpg",
+      "type": "original",
       "width": 640
     },
     "poster": {
@@ -23,7 +27,7 @@
   },
   "languages": [],
   "name": "America Aavi",
-  "rating": null,
+  "rating": "UA16",
   "releaseDate": "2026-12-11",
   "slug": "america-aavi",
   "version": 1

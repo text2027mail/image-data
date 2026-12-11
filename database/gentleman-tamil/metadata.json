@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "ET00118035"
+  },
+  "duration": "2 hrs 35 mins",
+  "genres": [
+    "Action",
+    "Crime",
+    "Mystery",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 291,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/gentleman-tamil-et00118035-1796035957.jpg",
+      "type": "original",
+      "width": 518
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/gentleman-tamil-et00118035-1796035957.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [],
+  "name": "Gentleman (Tamil)",
+  "rating": "U",
+  "releaseDate": "1993-07-13",
+  "slug": "gentleman-tamil",
+  "version": 1
+}
