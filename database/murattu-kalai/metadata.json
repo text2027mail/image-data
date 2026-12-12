@@ -19,7 +19,7 @@
     "poster": {
       "file": "poster.jpg",
       "height": 600,
-      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/murattu-kalai-et00526575-1796724120.jpg",
+      "sourceUrl": null,
       "type": "fallback",
       "width": 400
     }

@@ -1,17 +1,21 @@
 {
   "codes": {
+    "bms": "ET00526568",
     "moviesdb": "ET00526568"
   },
-  "duration": null,
-  "genres": [],
+  "duration": "2 hrs 11 mins",
+  "genres": [
+    "Comedy",
+    "Romantic"
+  ],
   "images": {
     "landscape": {
-      "derived": true,
+      "derived": false,
       "file": "landscape-poster.jpg",
-      "height": 360,
-      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526568-refzvytvha-portrait.jpg",
-      "type": "poster-bars",
-      "width": 640
+      "height": 324,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/haioi-dhaba-et00526568-1796646707.jpg",
+      "type": "original",
+      "width": 576
     },
     "poster": {
       "file": "poster.jpg",
@@ -23,7 +27,7 @@
   },
   "languages": [],
   "name": "Haioi Dhaba",
-  "rating": null,
+  "rating": "UA13",
   "releaseDate": "2026-12-11",
   "slug": "haioi-dhaba",
   "version": 1
