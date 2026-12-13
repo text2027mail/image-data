@@ -1,16 +1,21 @@
 {
   "codes": {
+    "bms": "ET00526588",
     "moviesdb": "ET00526588"
   },
-  "duration": null,
-  "genres": [],
+  "duration": "1 hr 51 mins",
+  "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+  ],
   "images": {
     "landscape": {
-      "derived": true,
+      "derived": false,
       "file": "landscape-poster.jpg",
       "height": 360,
-      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526588-qxzuefzkmu-portrait.jpg",
-      "type": "poster-bars",
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/geng-gila-gila-et00526588-1796732526.jpg",
+      "type": "original",
       "width": 640
     },
     "poster": {
@@ -23,7 +28,7 @@
   },
   "languages": [],
   "name": "Geng Gila Gila",
-  "rating": null,
+  "rating": "UA16",
   "releaseDate": "2026-12-11",
   "slug": "geng-gila-gila",
   "version": 1

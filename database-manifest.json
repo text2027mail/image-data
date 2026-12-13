@@ -12697,21 +12697,21 @@
       "slug": "bapache-putache-navim"
     },
     "bapu-no-aasaro": {
-      "bmsCode": null,
+      "bmsCode": "ET00526543",
       "landscape": {
-        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526543-sf",
         "file": "landscape-poster.jpg",
-        "height": 360,
-        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526543-sfzuvcvzum-portrait.jpg",
-        "quality": 68,
-        "size": 20196,
-        "sizeKB": 19.72,
-        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526543-sfzuvcvzum-portrait.jpg",
-        "type": "poster-bars",
-        "width": 640
+        "height": 324,
+        "quality": 25,
+        "resolvedUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/bapu-no-aasaro-et00526543-1796383180.jpg",
+        "size": 20050,
+        "sizeKB": 19.58,
+        "sourceHash": "7e1a440e73580af77019d5ebdd9933af37035abaf779f321a49fc72365701ad9",
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/bapu-no-aasaro-et00526543-1796383180.jpg",
+        "type": "original",
+        "width": 576
       },
-      "landscapeUrl": "",
-      "metadataHash": "f6fb0e541644f878640a178f30f00f1d09ec236ebd5fe0845fb4fe3a44b9f39d",
+      "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/bapu-no-aasaro-et00526543-1796383180.jpg",
+      "metadataHash": "2b9c0d6c2b93b1da4898454738574cf7816b1f245213d5ba85db6bcccfa80a66",
       "moviesdbCode": "ET00526543",
       "name": "Bapu No Aasaro",
       "poster": {
@@ -18229,21 +18229,21 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/bts-world-tour-arirang-in-kaohsiung-live-viewing-et00526257-1794489704.jpg",
-      "metadataHash": "8480a48ce5c8c6904bd772c74816777c2171fadbb6c2c61f2bc7b816ddb7f451",
+      "metadataHash": "1fd18647c1f22409b6ccd0ac1cc1ed8b95396ca7cff9da6d13f35de8b96d88ed",
       "moviesdbCode": null,
       "name": "BTS World Tour Arirang in Kaohsiung: Live Viewing",
       "poster": {
-        "fallbackReason": "404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/bts-world-tour-arirang-in-kaohsiung-live-viewing-et00",
+        "fallbackReason": "no-poster-url",
         "file": "poster.jpg",
         "height": 600,
         "quality": 44,
         "size": 20343,
         "sizeKB": 19.87,
-        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/bts-world-tour-arirang-in-kaohsiung-live-viewing-et00526257-1794489704.jpg",
+        "sourceUrl": "",
         "type": "fallback",
         "width": 400
       },
-      "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/bts-world-tour-arirang-in-kaohsiung-live-viewing-et00526257-1794489704.jpg",
+      "posterUrl": "",
       "slug": "bts-world-tour-arirang-in-kaohsiung-live-viewing"
     },
     "bts-world-tour-arirang-in-sao-paulo-live-viewing-delayed": {
@@ -22570,21 +22570,21 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/crazy-kalyanam-et00521061-1791344922.jpg",
-      "metadataHash": "e20366689ac66e0ca33c6dd5091a3f488351aec2df46b419988da515bdaf9694",
+      "metadataHash": "032f5ea17d7aa20c2d90b518d5172b322e214c9e72aba13ddaba25a6222c940b",
       "moviesdbCode": null,
       "name": "Crazy Kalyanam",
       "poster": {
-        "fallbackReason": "404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/crazy-kalyanam-et00521061-1791344922.jpg",
+        "fallbackReason": "no-poster-url",
         "file": "poster.jpg",
         "height": 600,
         "quality": 65,
         "size": 20429,
         "sizeKB": 19.95,
-        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/crazy-kalyanam-et00521061-1791344922.jpg",
+        "sourceUrl": "",
         "type": "fallback",
         "width": 400
       },
-      "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/crazy-kalyanam-et00521061-1791344922.jpg",
+      "posterUrl": "",
       "slug": "crazy-kalyanam"
     },
     "crime-101": {
@@ -35860,21 +35860,21 @@
       "slug": "gems"
     },
     "geng-gila-gila": {
-      "bmsCode": null,
+      "bmsCode": "ET00526588",
       "landscape": {
-        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526588-qx",
         "file": "landscape-poster.jpg",
         "height": 360,
-        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526588-qxzuefzkmu-portrait.jpg",
-        "quality": 64,
-        "size": 20451,
-        "sizeKB": 19.97,
-        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526588-qxzuefzkmu-portrait.jpg",
-        "type": "poster-bars",
+        "quality": 25,
+        "resolvedUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/geng-gila-gila-et00526588-1796732526.jpg",
+        "size": 20427,
+        "sizeKB": 19.95,
+        "sourceHash": "b735590f8e9d88335c20a6c92ef621d7629cc8167bf680a6035f567ccda10822",
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/geng-gila-gila-et00526588-1796732526.jpg",
+        "type": "original",
         "width": 640
       },
-      "landscapeUrl": "",
-      "metadataHash": "4310084e31bb24e3cce5956e634d382361826c9e076d1e2331dc66f5067a06fd",
+      "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/geng-gila-gila-et00526588-1796732526.jpg",
+      "metadataHash": "048870a4c5cdeff3244013f268360f15c6359de161d309d02ee9e2530492e0a2",
       "moviesdbCode": "ET00526588",
       "name": "Geng Gila Gila",
       "poster": {
@@ -48732,21 +48732,21 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/ET00031253.jpg",
-      "metadataHash": "ed471b6c22edcb3effcc82924ca915321fb0f112e48e63b472cd7a416f0883ef",
+      "metadataHash": "7a62b334cbc51772fee29afe390197d51320acdf19bd7cf75beacf72f43b823d",
       "moviesdbCode": null,
       "name": "Jurassic World",
       "poster": {
-        "fallbackReason": "404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/ET00031253.jpg",
+        "fallbackReason": "no-poster-url",
         "file": "poster.jpg",
         "height": 600,
         "quality": 67,
         "size": 20303,
         "sizeKB": 19.83,
-        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/ET00031253.jpg",
+        "sourceUrl": "",
         "type": "fallback",
         "width": 400
       },
-      "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/ET00031253.jpg",
+      "posterUrl": "",
       "slug": "jurassic-world"
     },
     "jurassic-world-rebirth": {
@@ -50667,21 +50667,21 @@
       "slug": "kalyanam-kamaniyam-jeevitam"
     },
     "kalyani": {
-      "bmsCode": null,
+      "bmsCode": "ET00526545",
       "landscape": {
-        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526545-pk",
         "file": "landscape-poster.jpg",
-        "height": 360,
-        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526545-pkhnnjeuvw-portrait.jpg",
-        "quality": 56,
-        "size": 20282,
-        "sizeKB": 19.81,
-        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526545-pkhnnjeuvw-portrait.jpg",
-        "type": "poster-bars",
-        "width": 640
+        "height": 324,
+        "quality": 29,
+        "resolvedUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/kalyani-et00526545-1796450129.jpg",
+        "size": 20369,
+        "sizeKB": 19.89,
+        "sourceHash": "3b920e40cb5022e64ac17ecf93b8b70ce7618f20a56004837c53fd951b4c0b0b",
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/kalyani-et00526545-1796450129.jpg",
+        "type": "original",
+        "width": 576
       },
-      "landscapeUrl": "",
-      "metadataHash": "abd06ced3c53ad0ebaed2c8f1bb8e4c0b2fb6f0d7ace94aec4dc7174db19a701",
+      "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/kalyani-et00526545-1796450129.jpg",
+      "metadataHash": "d266d9c25915dbceb7b36dd13d60a242bebccefb314eb6a5728a9287e23591f1",
       "moviesdbCode": "ET00526545",
       "name": "Kalyani",
       "poster": {
@@ -70015,21 +70015,21 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/munnabhai-mbbs-et00009380-1795611928.jpg",
-      "metadataHash": "b0c2bf6c950e189b7ed3cc5cedf9922ac3f8d6d2323079fe514239fabe87ca44",
+      "metadataHash": "c2e32c57c18d9b6ff9cea335f978a8adedb5265d477cfef3bcede702a5303792",
       "moviesdbCode": null,
       "name": "Munnabhai M.B.B.S.",
       "poster": {
-        "fallbackReason": "no-poster-url",
         "file": "poster.jpg",
         "height": 600,
-        "quality": 62,
-        "size": 20298,
-        "sizeKB": 19.82,
-        "sourceUrl": "",
-        "type": "fallback",
+        "quality": 92,
+        "size": 20221,
+        "sizeKB": 19.75,
+        "sourceHash": "905649ae3f9376e02211458ab9ea2e6bee9e99180c69b855f15e47ecddb7e006",
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/munnabhai-mbbs-et00009380-1796910732.jpg",
+        "type": "original",
         "width": 400
       },
-      "posterUrl": "",
+      "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/munnabhai-mbbs-et00009380-1796910732.jpg",
       "slug": "munnabhai-m-b-b-s"
     },
     "munni-matric-pass-2": {
@@ -70173,21 +70173,21 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/murattu-kalai-et00526575-1796724120.jpg",
-      "metadataHash": "7ee1dbd34e1f99f0edc8bed6701f60122dcba4bd67246896971ee1f3853c90b3",
+      "metadataHash": "80cb280b5e6a37026e6bddd52c007ccfebc716cae96ad1491a42e722005f0216",
       "moviesdbCode": null,
       "name": "Murattu Kalai",
       "poster": {
-        "fallbackReason": "no-poster-url",
         "file": "poster.jpg",
         "height": 600,
-        "quality": 68,
-        "size": 20434,
-        "sizeKB": 19.96,
-        "sourceUrl": "",
-        "type": "fallback",
+        "quality": 70,
+        "size": 20379,
+        "sizeKB": 19.9,
+        "sourceHash": "91aebfcf4c30e5ed022e77ff6e2099830e0cff192ee06785263bea8def831dd5",
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/murattu-kalai-et00526575-1796892440.jpg",
+        "type": "original",
         "width": 400
       },
-      "posterUrl": "",
+      "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/murattu-kalai-et00526575-1796892440.jpg",
       "slug": "murattu-kalai"
     },
     "murder-at-koh-e-fiza": {
@@ -71658,21 +71658,21 @@
       "slug": "nalliravu-raja-azhaippu"
     },
     "nam-gani-b-com-pass-2": {
-      "bmsCode": null,
+      "bmsCode": "ET00523109",
       "landscape": {
-        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00523109-av",
         "file": "landscape-poster.jpg",
         "height": 360,
-        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00523109-avfrwrmznb-portrait.jpg",
-        "quality": 68,
-        "size": 20480,
-        "sizeKB": 20.0,
-        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00523109-avfrwrmznb-portrait.jpg",
-        "type": "poster-bars",
+        "quality": 40,
+        "resolvedUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/nam-gani-b-com-pass-2-et00523109-1792563607.jpg",
+        "size": 20451,
+        "sizeKB": 19.97,
+        "sourceHash": "c60a492104a26e83f9040cdb5a97455bf031675252f2cc1a7126298cfd652d74",
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/nam-gani-b-com-pass-2-et00523109-1792563607.jpg",
+        "type": "original",
         "width": 640
       },
-      "landscapeUrl": "",
-      "metadataHash": "13cbaacf2e108f21b9d0152194e05e036f4505cdb96cbb9ab913c077ecc794b2",
+      "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/nam-gani-b-com-pass-2-et00523109-1792563607.jpg",
+      "metadataHash": "5892fcc1f6f446ad77821dc5bec768ed1e9924ab6e3347c36f7bf220e7897eb4",
       "moviesdbCode": "ET00523109",
       "name": "Nam Gani B Com Pass 2",
       "poster": {
@@ -84607,21 +84607,21 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/ET00007719.jpg",
-      "metadataHash": "2d9948070e7b27f38309482ab4198c76c4e3ffd0eafb0ef251c586b075e811db",
+      "metadataHash": "89c51533a9d35c8d6e52f1b3b4050c632029ef3664e29f9fdba9fb0fa0566442",
       "moviesdbCode": null,
       "name": "Raaz 3",
       "poster": {
-        "fallbackReason": "404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/ET00007719.jpg",
+        "fallbackReason": "no-poster-url",
         "file": "poster.jpg",
         "height": 600,
         "quality": 75,
         "size": 20444,
         "sizeKB": 19.96,
-        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/ET00007719.jpg",
+        "sourceUrl": "",
         "type": "fallback",
         "width": 400
       },
-      "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/ET00007719.jpg",
+      "posterUrl": "",
       "slug": "raaz-3"
     },
     "rab-ne-bana-di-jodi": {
@@ -93773,21 +93773,21 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/scene-et00516631-1789033182.jpg",
-      "metadataHash": "0d464d3deb2734a3d56689e4aa93548ccf9f787a1139c19b18acf65ef6fbf7b8",
+      "metadataHash": "9e2c8ad2f0e22d05e730f0533288c6299f0dcfe13aa71f5505528601943bcab8",
       "moviesdbCode": null,
       "name": "Scene",
       "poster": {
-        "fallbackReason": "no-poster-url",
         "file": "poster.jpg",
         "height": 600,
-        "quality": 75,
-        "size": 20256,
-        "sizeKB": 19.78,
-        "sourceUrl": "",
-        "type": "fallback",
+        "quality": 71,
+        "size": 20447,
+        "sizeKB": 19.97,
+        "sourceHash": "583f84be706436e777694949b1fd463ae1c19a497cf579388cdd57ba20437fc3",
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/scene-et00516631-1793771165.jpg",
+        "type": "original",
         "width": 400
       },
-      "posterUrl": "",
+      "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/scene-et00516631-1793771165.jpg",
       "slug": "scene"
     },
     "school-chale-hum": {
@@ -96059,21 +96059,21 @@
       "slug": "shree-ramarajya"
     },
     "shree-shyam-tu-hi-sahara": {
-      "bmsCode": null,
+      "bmsCode": "ET00526479",
       "landscape": {
-        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526479-yz",
         "file": "landscape-poster.jpg",
         "height": 360,
-        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526479-yzhheqnmzp-portrait.jpg",
-        "quality": 77,
-        "size": 20313,
-        "sizeKB": 19.84,
-        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526479-yzhheqnmzp-portrait.jpg",
-        "type": "poster-bars",
+        "quality": 34,
+        "resolvedUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/shree-shyam-tu-hi-sahara-et00526480-1795861086.jpg",
+        "size": 20285,
+        "sizeKB": 19.81,
+        "sourceHash": "3e71f3b87737b805e51a920d802039e97d6f3d8ea85a4b28def672a4ffa07651",
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/shree-shyam-tu-hi-sahara-et00526480-1795861086.jpg",
+        "type": "original",
         "width": 640
       },
-      "landscapeUrl": "",
-      "metadataHash": "3f3023c13b9f898e344ae529e44371eeb27070d6e2e6609549801b18992b61a7",
+      "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/shree-shyam-tu-hi-sahara-et00526480-1795861086.jpg",
+      "metadataHash": "68bf5a0b005e9038d2e1b1a6951d53f9f5d2706f8614f64cb1d49ffbf0e87b81",
       "moviesdbCode": "ET00526479",
       "name": "Shree Shyam Tu Hi Sahara",
       "poster": {
