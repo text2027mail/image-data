@@ -20,7 +20,7 @@
     "poster": {
       "file": "poster.jpg",
       "height": 600,
-      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/aaranya-kaandam-et00007209-28-04-2020-07-50-18.jpg",
+      "sourceUrl": null,
       "type": "fallback",
       "width": 400
     }

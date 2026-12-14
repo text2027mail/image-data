@@ -18,7 +18,7 @@
     "poster": {
       "file": "poster.jpg",
       "height": 600,
-      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/fifa-world-cup-2026-quarter-final--norway-vs-england-et00506651-1783505197.jpg",
+      "sourceUrl": null,
       "type": "fallback",
       "width": 400
     }

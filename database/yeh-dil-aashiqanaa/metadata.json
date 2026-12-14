@@ -21,7 +21,7 @@
     "poster": {
       "file": "poster.jpg",
       "height": 600,
-      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/yeh-dil-aashiqanaa-et00486139-1770652951.jpg",
+      "sourceUrl": null,
       "type": "fallback",
       "width": 400
     }

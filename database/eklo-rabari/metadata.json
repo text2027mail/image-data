@@ -18,7 +18,7 @@
     "poster": {
       "file": "poster.jpg",
       "height": 600,
-      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/eklo-rabari-et00486728-1770817822.jpg",
+      "sourceUrl": null,
       "type": "fallback",
       "width": 400
     }

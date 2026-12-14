@@ -19,7 +19,7 @@
     "poster": {
       "file": "poster.jpg",
       "height": 600,
-      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/thadai-athai-udai-et00467796-1761133981.jpg",
+      "sourceUrl": null,
       "type": "fallback",
       "width": 400
     }

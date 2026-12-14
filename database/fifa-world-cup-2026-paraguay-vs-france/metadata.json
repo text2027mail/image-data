@@ -18,7 +18,7 @@
     "poster": {
       "file": "poster.jpg",
       "height": 600,
-      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/fifa-world-cup-2026--paraguay-vs-france-et00505778-1782997898.jpg",
+      "sourceUrl": null,
       "type": "fallback",
       "width": 400
     }

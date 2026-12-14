@@ -20,7 +20,7 @@
     "poster": {
       "file": "poster.jpg",
       "height": 600,
-      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/sabse-bada-mawali-et00099475-22-12-2020-05-30-33.jpg",
+      "sourceUrl": null,
       "type": "fallback",
       "width": 400
     }

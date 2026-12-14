@@ -20,7 +20,7 @@
     "poster": {
       "file": "poster.jpg",
       "height": 600,
-      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/selvandhan-et00032656-24-06-2020-03-42-18.jpg",
+      "sourceUrl": null,
       "type": "fallback",
       "width": 400
     }

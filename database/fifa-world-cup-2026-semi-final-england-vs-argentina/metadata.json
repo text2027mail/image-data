@@ -18,7 +18,7 @@
     "poster": {
       "file": "poster.jpg",
       "height": 600,
-      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/fifa-world-cup-2026-semi-final--england-vs-argentina-et00507241-1783852214.jpg",
+      "sourceUrl": null,
       "type": "fallback",
       "width": 400
     }

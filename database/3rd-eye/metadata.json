@@ -20,7 +20,7 @@
     "poster": {
       "file": "poster.jpg",
       "height": 600,
-      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/3rd-eye-et00101882-1757916649.jpg",
+      "sourceUrl": null,
       "type": "fallback",
       "width": 400
     }
