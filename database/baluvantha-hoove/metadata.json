@@ -1,0 +1,32 @@
+{
+  "codes": {
+    "bms": "ET00357978"
+  },
+  "duration": "1 hr 30 mins",
+  "genres": [
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/baluvantha-hoove-et00357978-1682345533.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/baluvantha-hoove-et00357978-1682345533.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [],
+  "name": "Baluvantha Hoove",
+  "rating": "U",
+  "releaseDate": "2026-12-11",
+  "slug": "baluvantha-hoove",
+  "version": 1
+}

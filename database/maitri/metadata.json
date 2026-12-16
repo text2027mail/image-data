@@ -1,6 +1,6 @@
 {
   "codes": {
-    "bms": "_t_maitri"
+    "bms": "ET00515366"
   },
   "duration": "2 hrs 18 mins",
   "genres": [
@@ -18,8 +18,8 @@
     "poster": {
       "file": "poster.jpg",
       "height": 600,
-      "sourceUrl": null,
-      "type": "fallback",
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/maitri-et00515366-1788435417.jpg",
+      "type": "original",
       "width": 400
     }
   },

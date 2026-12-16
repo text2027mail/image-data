@@ -9,14 +9,14 @@
       "derived": true,
       "file": "landscape-poster.jpg",
       "height": 360,
-      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00480377-zftlermsbr-portrait.jpg",
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00480377-sagxmuzyxp-portrait.jpg",
       "type": "poster-bars",
       "width": 640
     },
     "poster": {
       "file": "poster.jpg",
       "height": 600,
-      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00480377-zftlermsbr-portrait.jpg",
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00480377-sagxmuzyxp-portrait.jpg",
       "type": "original",
       "width": 400
     }
@@ -24,7 +24,7 @@
   "languages": [],
   "name": "Veer Murarbaji",
   "rating": null,
-  "releaseDate": null,
+  "releaseDate": "2027-02-19",
   "slug": "veer-murarbaji",
   "version": 1
 }

@@ -1,17 +1,22 @@
 {
   "codes": {
+    "bms": "ET00526464",
     "moviesdb": "ET00526464"
   },
-  "duration": null,
-  "genres": [],
+  "duration": "-",
+  "genres": [
+    "Comedy",
+    "Fantasy",
+    "Horror"
+  ],
   "images": {
     "landscape": {
-      "derived": true,
+      "derived": false,
       "file": "landscape-poster.jpg",
-      "height": 360,
-      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526464-wavxvgqmac-portrait.jpg",
-      "type": "poster-bars",
-      "width": 640
+      "height": 324,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/love-bite-et00526464-1795770117.jpg",
+      "type": "original",
+      "width": 576
     },
     "poster": {
       "file": "poster.jpg",
