@@ -1,0 +1,30 @@
+{
+  "codes": {
+    "moviesdb": "ET00526678"
+  },
+  "duration": null,
+  "genres": [],
+  "images": {
+    "landscape": {
+      "derived": true,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526678-wfjbnxwdwu-portrait.jpg",
+      "type": "poster-bars",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 486,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526678-wfjbnxwdwu-portrait.jpg",
+      "type": "original",
+      "width": 324
+    }
+  },
+  "languages": [],
+  "name": "Hamar Bhai Bhai Ke Maya",
+  "rating": null,
+  "releaseDate": "2026-12-18",
+  "slug": "hamar-bhai-bhai-ke-maya",
+  "version": 1
+}

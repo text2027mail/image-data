@@ -2136,6 +2136,38 @@
       "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00481014-ewkmulnyea-portrait.jpg",
       "slug": "a2"
     },
+    "a2a2a": {
+      "bmsCode": null,
+      "landscape": {
+        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526677-pr",
+        "file": "landscape-poster.jpg",
+        "height": 360,
+        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526677-preyrwvwfx-portrait.jpg",
+        "quality": 81,
+        "size": 20339,
+        "sizeKB": 19.86,
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526677-preyrwvwfx-portrait.jpg",
+        "type": "poster-bars",
+        "width": 640
+      },
+      "landscapeUrl": "",
+      "metadataHash": "42959c6269a2523d9a291a57a53809c9d319f48acb10bacf3f223c64c601f60a",
+      "moviesdbCode": "ET00526677",
+      "name": "A2A2A",
+      "poster": {
+        "file": "poster.jpg",
+        "height": 600,
+        "quality": 27,
+        "size": 20138,
+        "sizeKB": 19.67,
+        "sourceHash": "eb1828aa94d25c6ea389aed5a76daa2c8b1a7a4304c34310e0807c39b29e0d81",
+        "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526677-preyrwvwfx-portrait.jpg",
+        "type": "original",
+        "width": 400
+      },
+      "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526677-preyrwvwfx-portrait.jpg",
+      "slug": "a2a2a"
+    },
     "aa-ammayi-gurinchi-meeku-cheppali": {
       "bmsCode": "_t_aaammayigurinchimeekucheppali",
       "landscape": {
@@ -9056,6 +9088,38 @@
       },
       "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526280-mmcwkrbdhn-portrait.jpg",
       "slug": "arivu"
+    },
+    "arjan-tina": {
+      "bmsCode": null,
+      "landscape": {
+        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526676-vg",
+        "file": "landscape-poster.jpg",
+        "height": 360,
+        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526676-vgbycvtkvc-portrait.jpg",
+        "quality": 95,
+        "size": 10281,
+        "sizeKB": 10.04,
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526676-vgbycvtkvc-portrait.jpg",
+        "type": "poster-bars",
+        "width": 640
+      },
+      "landscapeUrl": "",
+      "metadataHash": "5a79be59887477d281a2dbf019bf98120c28f37d924786d741a087415601a64b",
+      "moviesdbCode": "ET00526676",
+      "name": "Arjan Tina",
+      "poster": {
+        "file": "poster.jpg",
+        "height": 600,
+        "quality": 95,
+        "size": 19341,
+        "sizeKB": 18.89,
+        "sourceHash": "4c9cc29b0c418dd24420e383aa7a08e3dd77f48de55cf63f9a39ea1c9c277823",
+        "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526676-vgbycvtkvc-portrait.jpg",
+        "type": "original",
+        "width": 400
+      },
+      "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526676-vgbycvtkvc-portrait.jpg",
+      "slug": "arjan-tina"
     },
     "arjun-chakravarthy-journey-of-an-unsung-champion": {
       "bmsCode": "_t_arjunchakravarthyjourneyofanunsungchampion",
@@ -18216,21 +18280,21 @@
       "slug": "bts-world-tour-arirang-in-goyang-re-broadcasting"
     },
     "bts-world-tour-arirang-in-jakarta-live-viewing": {
-      "bmsCode": null,
+      "bmsCode": "ET00526610",
       "landscape": {
-        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526610-gu",
         "file": "landscape-poster.jpg",
-        "height": 360,
-        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526610-gufbrvttsa-portrait.jpg",
-        "quality": 75,
-        "size": 20067,
-        "sizeKB": 19.6,
-        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526610-gufbrvttsa-portrait.jpg",
-        "type": "poster-bars",
-        "width": 640
+        "height": 324,
+        "quality": 30,
+        "resolvedUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/bts-world-tour-arirang-in-jakarta-live-viewing-et00526610-1796981785.jpg",
+        "size": 20392,
+        "sizeKB": 19.91,
+        "sourceHash": "e3d5a6b8514d20425c7a3208ee85c985d279249b108b4834a4033c44a9412ea8",
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/bts-world-tour-arirang-in-jakarta-live-viewing-et00526610-1796981785.jpg",
+        "type": "original",
+        "width": 576
       },
-      "landscapeUrl": "",
-      "metadataHash": "378383b181bb2d26ef4dff6d935e29b09dfd0e6da78833692b84d1adfc022346",
+      "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/bts-world-tour-arirang-in-jakarta-live-viewing-et00526610-1796981785.jpg",
+      "metadataHash": "d57b2bfb2f17e4d69b193852d595d68458ba9ab7160cea4acafffc0e87805316",
       "moviesdbCode": "ET00526610",
       "name": "BTS World Tour 'Arirang' in Jakarta: Live Viewing",
       "poster": {
@@ -39530,6 +39594,38 @@
       "posterUrl": "",
       "slug": "halahal"
     },
+    "hamar-bhai-bhai-ke-maya": {
+      "bmsCode": null,
+      "landscape": {
+        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526678-wf",
+        "file": "landscape-poster.jpg",
+        "height": 360,
+        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526678-wfjbnxwdwu-portrait.jpg",
+        "quality": 55,
+        "size": 20391,
+        "sizeKB": 19.91,
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526678-wfjbnxwdwu-portrait.jpg",
+        "type": "poster-bars",
+        "width": 640
+      },
+      "landscapeUrl": "",
+      "metadataHash": "62ec1ea516912da0783cafd3ab8bc5d5ea8b114d66d0088584ccfcd133ab97f5",
+      "moviesdbCode": "ET00526678",
+      "name": "Hamar Bhai Bhai Ke Maya",
+      "poster": {
+        "file": "poster.jpg",
+        "height": 486,
+        "quality": 26,
+        "size": 20061,
+        "sizeKB": 19.59,
+        "sourceHash": "8b8b410f94b99c7fc34f7e8f5b812b4a272d6c6e24acbdfb9c7f413c3b3c6e83",
+        "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526678-wfjbnxwdwu-portrait.jpg",
+        "type": "original",
+        "width": 324
+      },
+      "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526678-wfjbnxwdwu-portrait.jpg",
+      "slug": "hamar-bhai-bhai-ke-maya"
+    },
     "hamari-betiya": {
       "bmsCode": "_t_hamaribetiya",
       "landscape": {
@@ -41537,6 +41633,38 @@
       },
       "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00444618-extnwcevlp-portrait.jpg",
       "slug": "hit-the-fourth-case"
+    },
+    "hitman-ek-andekhi-love-story": {
+      "bmsCode": null,
+      "landscape": {
+        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526679-pa",
+        "file": "landscape-poster.jpg",
+        "height": 360,
+        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526679-pabgvnxhhp-portrait.jpg",
+        "quality": 76,
+        "size": 19896,
+        "sizeKB": 19.43,
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526679-pabgvnxhhp-portrait.jpg",
+        "type": "poster-bars",
+        "width": 640
+      },
+      "landscapeUrl": "",
+      "metadataHash": "1af9d7a1688898c9705c8278db5ba6fc20e67edd30c9f88e5c991a466e383bb1",
+      "moviesdbCode": "ET00526679",
+      "name": "Hitman: Ek Andekhi Love Story",
+      "poster": {
+        "file": "poster.jpg",
+        "height": 600,
+        "quality": 29,
+        "size": 20039,
+        "sizeKB": 19.57,
+        "sourceHash": "4a877ef79734008ab86e7817d0dfc6ec465b59aebae96ea4abb3d1aec67b2e72",
+        "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526679-pabgvnxhhp-portrait.jpg",
+        "type": "original",
+        "width": 400
+      },
+      "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526679-pabgvnxhhp-portrait.jpg",
+      "slug": "hitman-ek-andekhi-love-story"
     },
     "hobuchandra-raja-gobuchandra-mantri": {
       "bmsCode": null,
@@ -56412,6 +56540,38 @@
       "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526389-tmtmxwyryu-portrait.jpg",
       "slug": "kurudu-kanchana"
     },
+    "kuruppinte-kuzhimaadam": {
+      "bmsCode": null,
+      "landscape": {
+        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526674-fe",
+        "file": "landscape-poster.jpg",
+        "height": 360,
+        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526674-fempblhchp-portrait.jpg",
+        "quality": 79,
+        "size": 20298,
+        "sizeKB": 19.82,
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526674-fempblhchp-portrait.jpg",
+        "type": "poster-bars",
+        "width": 640
+      },
+      "landscapeUrl": "",
+      "metadataHash": "1b28a5e348f17f045d40571c5fc20babf3ad524b364abb7828c037f7f896efcb",
+      "moviesdbCode": "ET00526674",
+      "name": "Kuruppinte Kuzhimaadam",
+      "poster": {
+        "file": "poster.jpg",
+        "height": 600,
+        "quality": 32,
+        "size": 20050,
+        "sizeKB": 19.58,
+        "sourceHash": "c7efdc62a0c10867460cb469ef545330e2a862fb9f5afa96971d7132a5f8abae",
+        "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526674-fempblhchp-portrait.jpg",
+        "type": "original",
+        "width": 400
+      },
+      "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526674-fempblhchp-portrait.jpg",
+      "slug": "kuruppinte-kuzhimaadam"
+    },
     "kushi-2000": {
       "bmsCode": "_t_kushi",
       "landscape": {
@@ -67771,6 +67931,38 @@
       "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00473555-dhssdatdma-portrait.jpg",
       "slug": "miss-call-friend"
     },
+    "miss-kaalika-missing": {
+      "bmsCode": null,
+      "landscape": {
+        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526673-kl",
+        "file": "landscape-poster.jpg",
+        "height": 360,
+        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526673-klqpfjgzuz-portrait.jpg",
+        "quality": 66,
+        "size": 20222,
+        "sizeKB": 19.75,
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526673-klqpfjgzuz-portrait.jpg",
+        "type": "poster-bars",
+        "width": 640
+      },
+      "landscapeUrl": "",
+      "metadataHash": "fb7bc842e7d30476746d8f31a4e098c420e62ae59340af5349b525a65c322a81",
+      "moviesdbCode": "ET00526673",
+      "name": "Miss Kaalika Missing",
+      "poster": {
+        "file": "poster.jpg",
+        "height": 540,
+        "quality": 26,
+        "size": 20212,
+        "sizeKB": 19.74,
+        "sourceHash": "634bc25ff9eed3d4b969aacc5b8d7f277a50c9d350e83aeab7e260657b9fa416",
+        "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526673-klqpfjgzuz-portrait.jpg",
+        "type": "original",
+        "width": 360
+      },
+      "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526673-klqpfjgzuz-portrait.jpg",
+      "slug": "miss-kaalika-missing"
+    },
     "miss-khiladi-the-perfect-player": {
       "bmsCode": "_t_misskhiladitheperfectplayer",
       "landscape": {
@@ -70273,21 +70465,21 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/mumbai-junction-et00517694-1789579690.jpg",
-      "metadataHash": "d59f89889a951b35397909ffae643c82025877d01d28495ca6e93a10285718ca",
+      "metadataHash": "1523e4c572b6c284c25dd31ece392f1fd4e813b5237bff4426a67d9dedd14ff3",
       "moviesdbCode": null,
       "name": "Mumbai Junction",
       "poster": {
-        "fallbackReason": "404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/mumbai-junction-et00517694-1789579690.jpg",
+        "fallbackReason": "no-poster-url",
         "file": "poster.jpg",
         "height": 600,
         "quality": 65,
         "size": 20366,
         "sizeKB": 19.89,
-        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/mumbai-junction-et00517694-1789579690.jpg",
+        "sourceUrl": "",
         "type": "fallback",
         "width": 400
       },
-      "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/mumbai-junction-et00517694-1789579690.jpg",
+      "posterUrl": "",
       "slug": "mumbai-junction"
     },
     "mumbai-pune-mumbai-4": {
@@ -94494,6 +94686,38 @@
       "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00469118-nkvlrkxmen-portrait.jpg",
       "slug": "scream-7"
     },
+    "screenplay": {
+      "bmsCode": null,
+      "landscape": {
+        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526680-pf",
+        "file": "landscape-poster.jpg",
+        "height": 360,
+        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526680-pfqwzfcvbt-portrait.jpg",
+        "quality": 75,
+        "size": 20379,
+        "sizeKB": 19.9,
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526680-pfqwzfcvbt-portrait.jpg",
+        "type": "poster-bars",
+        "width": 640
+      },
+      "landscapeUrl": "",
+      "metadataHash": "29435380c0e785bbe064eb593ef78699e337529f69fa1487dbe694b2ed3aebe8",
+      "moviesdbCode": "ET00526680",
+      "name": "Screenplay",
+      "poster": {
+        "file": "poster.jpg",
+        "height": 600,
+        "quality": 26,
+        "size": 20214,
+        "sizeKB": 19.74,
+        "sourceHash": "79168c0ca3a7dd6839bd43d616ca81e91f3b7c9b25afb9331620da0470304d6e",
+        "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526680-pfqwzfcvbt-portrait.jpg",
+        "type": "original",
+        "width": 400
+      },
+      "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526680-pfqwzfcvbt-portrait.jpg",
+      "slug": "screenplay"
+    },
     "screw-dheela": {
       "bmsCode": null,
       "landscape": {
@@ -115717,21 +115941,21 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/vidiyum-kaathiru-et00522343-1791958134.jpg",
-      "metadataHash": "a22afb927c26209df5ac3d3124e29037159a63211e6e8bd8eaa06a7f20abfd74",
+      "metadataHash": "cb9f28ee4c158f3811c5e6ecce7df94f6a502d0583a9c0d8e8650df823c9065b",
       "moviesdbCode": "ET00522343",
       "name": "Vidiyum Kaathiru",
       "poster": {
         "file": "poster.jpg",
         "height": 600,
         "quality": 29,
-        "size": 20142,
+        "size": 20141,
         "sizeKB": 19.67,
-        "sourceHash": "2bebc6217f2db94b6d51fe0047d3a2b33039a1037c55ea76f34a96789585a742",
-        "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00522343-entzsxzpka-portrait.jpg",
+        "sourceHash": "8b8c72f91a7deef15935b10e457a96222c9b8f35488ff42b14e24dc12a042dc6",
+        "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00522343-lbckpwnfhe-portrait.jpg",
         "type": "original",
         "width": 400
       },
-      "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00522343-entzsxzpka-portrait.jpg",
+      "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00522343-lbckpwnfhe-portrait.jpg",
       "slug": "vidiyum-kaathiru"
     },
     "vidooshaka": {
