@@ -18,7 +18,7 @@
     "poster": {
       "file": "poster.jpg",
       "height": 600,
-      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/sardar-sarvai-papanna-et00513219-1787137354.jpg",
+      "sourceUrl": null,
       "type": "fallback",
       "width": 400
     }

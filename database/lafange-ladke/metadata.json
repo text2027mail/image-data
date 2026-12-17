@@ -1,17 +1,22 @@
 {
   "codes": {
+    "bms": "ET00526645",
     "moviesdb": "ET00526645"
   },
-  "duration": null,
-  "genres": [],
+  "duration": "2 hrs 19 mins",
+  "genres": [
+    "Action",
+    "Crime",
+    "Thriller"
+  ],
   "images": {
     "landscape": {
-      "derived": true,
+      "derived": false,
       "file": "landscape-poster.jpg",
-      "height": 360,
-      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526645-bvusvmxjln-portrait.jpg",
-      "type": "poster-bars",
-      "width": 640
+      "height": 291,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/lafange-ladke-et00526645-1797228253.jpg",
+      "type": "original",
+      "width": 518
     },
     "poster": {
       "file": "poster.jpg",
@@ -23,7 +28,7 @@
   },
   "languages": [],
   "name": "Lafange Ladke",
-  "rating": null,
+  "rating": "A",
   "releaseDate": "2026-12-18",
   "slug": "lafange-ladke",
   "version": 1
