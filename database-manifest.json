@@ -72997,6 +72997,38 @@
       "posterUrl": "",
       "slug": "navarambh"
     },
+    "navoria": {
+      "bmsCode": null,
+      "landscape": {
+        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526688-pa",
+        "file": "landscape-poster.jpg",
+        "height": 360,
+        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526688-pavlkhqmet-portrait.jpg",
+        "quality": 60,
+        "size": 20332,
+        "sizeKB": 19.86,
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526688-pavlkhqmet-portrait.jpg",
+        "type": "poster-bars",
+        "width": 640
+      },
+      "landscapeUrl": "",
+      "metadataHash": "388f7dcfd4cc8bf77a3e0bf7b40a8d5206016f46c15fd4c16c56fd00e3b86de7",
+      "moviesdbCode": "ET00526688",
+      "name": "Navoria",
+      "poster": {
+        "file": "poster.jpg",
+        "height": 486,
+        "quality": 28,
+        "size": 20084,
+        "sizeKB": 19.61,
+        "sourceHash": "588e49202f1fefba6d0e18cf47c12d481d298b37a6c6e4e25ff45070caedabee",
+        "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526688-pavlkhqmet-portrait.jpg",
+        "type": "original",
+        "width": 324
+      },
+      "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526688-pavlkhqmet-portrait.jpg",
+      "slug": "navoria"
+    },
     "navu-tumba-olleyavaru": {
       "bmsCode": null,
       "landscape": {
