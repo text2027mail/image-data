@@ -1,17 +1,21 @@
 {
   "codes": {
+    "bms": "ET00524809",
     "moviesdb": "ET00524809"
   },
-  "duration": null,
-  "genres": [],
+  "duration": "2 hrs 20 mins",
+  "genres": [
+    "Comedy",
+    "Drama"
+  ],
   "images": {
     "landscape": {
-      "derived": true,
+      "derived": false,
       "file": "landscape-poster.jpg",
-      "height": 360,
-      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00524809-rksxterqxf-portrait.jpg",
-      "type": "poster-bars",
-      "width": 640
+      "height": 291,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/navu-tumba-olleyavaru-et00524809-1793505000.jpg",
+      "type": "original",
+      "width": 518
     },
     "poster": {
       "file": "poster.jpg",
@@ -23,7 +27,7 @@
   },
   "languages": [],
   "name": "Navu Tumba Olleyavaru",
-  "rating": null,
+  "rating": "UA13",
   "releaseDate": "2026-12-18",
   "slug": "navu-tumba-olleyavaru",
   "version": 1

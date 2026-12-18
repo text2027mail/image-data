@@ -1,17 +1,22 @@
 {
   "codes": {
+    "bms": "ET00526297",
     "moviesdb": "ET00526297"
   },
-  "duration": null,
-  "genres": [],
+  "duration": "1 hr 58 mins",
+  "genres": [
+    "Fantasy",
+    "Mystery",
+    "Thriller"
+  ],
   "images": {
     "landscape": {
-      "derived": true,
+      "derived": false,
       "file": "landscape-poster.jpg",
-      "height": 360,
-      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526297-wxckvtwazs-portrait.jpg",
-      "type": "poster-bars",
-      "width": 640
+      "height": 291,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/606-et00526297-1794801959.jpg",
+      "type": "original",
+      "width": 518
     },
     "poster": {
       "file": "poster.jpg",
@@ -23,8 +28,8 @@
   },
   "languages": [],
   "name": "606",
-  "rating": null,
-  "releaseDate": "2026-12-11",
+  "rating": "UA13",
+  "releaseDate": "2026-12-18",
   "slug": "606",
   "version": 1
 }

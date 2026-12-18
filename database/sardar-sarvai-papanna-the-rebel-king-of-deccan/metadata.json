@@ -20,7 +20,7 @@
     "poster": {
       "file": "poster.jpg",
       "height": 600,
-      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/sardar-sarvai-papanna--the-rebel-king-of-deccan-et00513219-1787142252.jpg",
+      "sourceUrl": null,
       "type": "fallback",
       "width": 400
     }
