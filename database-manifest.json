@@ -10112,21 +10112,21 @@
       "slug": "athidhi"
     },
     "athimanoharam": {
-      "bmsCode": null,
+      "bmsCode": "ET00524933",
       "landscape": {
-        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00524933-vn",
         "file": "landscape-poster.jpg",
-        "height": 360,
-        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00524933-vngqajhgls-portrait.jpg",
-        "quality": 79,
-        "size": 20289,
-        "sizeKB": 19.81,
-        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00524933-vngqajhgls-portrait.jpg",
-        "type": "poster-bars",
-        "width": 640
+        "height": 324,
+        "quality": 29,
+        "resolvedUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/athimanoharam-et00524933-1793598992.jpg",
+        "size": 20340,
+        "sizeKB": 19.86,
+        "sourceHash": "edc0913981548a3ed35ba01c6a5d9e88df6dd3c0cb31ae3567cfa4625bc52b85",
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/athimanoharam-et00524933-1793598992.jpg",
+        "type": "original",
+        "width": 576
       },
-      "landscapeUrl": "",
-      "metadataHash": "d51d1cef12d6b37064e2c67d8e559b17c56a5769deb5122cde8a7b3cf789f15a",
+      "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/athimanoharam-et00524933-1793598992.jpg",
+      "metadataHash": "a2556b68e0e67aed2d7a0079623803066f157ceb99f03183357e2b242a359e43",
       "moviesdbCode": "ET00524933",
       "name": "Athimanoharam",
       "poster": {
@@ -22591,21 +22591,21 @@
       "slug": "colorful-stage-the-movie-a-miku-who-cant-sing"
     },
     "columbus": {
-      "bmsCode": null,
+      "bmsCode": "ET00526511",
       "landscape": {
-        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526511-eb",
         "file": "landscape-poster.jpg",
         "height": 360,
-        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526511-ebubpszhry-portrait.jpg",
-        "quality": 65,
-        "size": 20468,
-        "sizeKB": 19.99,
-        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526511-ebubpszhry-portrait.jpg",
-        "type": "poster-bars",
+        "quality": 40,
+        "resolvedUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/columbus-et00526511-1796202302.jpg",
+        "size": 20387,
+        "sizeKB": 19.91,
+        "sourceHash": "b0354f12a52db5d5bd7d2d2ce2afbe1a93382669180fe5607a4b496b9e2abf65",
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/columbus-et00526511-1796202302.jpg",
+        "type": "original",
         "width": 640
       },
-      "landscapeUrl": "",
-      "metadataHash": "b2b19bfbacde6485bdd0cb682bfa8a4d834a15c25ca4ebed3e834846926ef66c",
+      "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/columbus-et00526511-1796202302.jpg",
+      "metadataHash": "d5f5c672d4b160bb9a1c5fa3259f08e368a81e331c74f1c65b98a3e868febe28",
       "moviesdbCode": "ET00526511",
       "name": "Columbus",
       "poster": {
@@ -46298,21 +46298,21 @@
       "slug": "jaat-2"
     },
     "jaathakan": {
-      "bmsCode": null,
+      "bmsCode": "ET00526661",
       "landscape": {
-        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526661-ff",
         "file": "landscape-poster.jpg",
-        "height": 360,
-        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526661-ffvclrryzg-portrait.jpg",
-        "quality": 62,
-        "size": 20259,
-        "sizeKB": 19.78,
-        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526661-ffvclrryzg-portrait.jpg",
-        "type": "poster-bars",
-        "width": 640
+        "height": 291,
+        "quality": 28,
+        "resolvedUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/jaathakan-et00526661-1797314465.jpg",
+        "size": 20181,
+        "sizeKB": 19.71,
+        "sourceHash": "608c3807b0851ba627e6319633c7866f7449019eb4eb576ab9f4e43088f67d55",
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/jaathakan-et00526661-1797314465.jpg",
+        "type": "original",
+        "width": 518
       },
-      "landscapeUrl": "",
-      "metadataHash": "eeb627796ff244b38b94f98003f3513337d3f6eb74d495f89fb1b65a9e8adb57",
+      "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/jaathakan-et00526661-1797314465.jpg",
+      "metadataHash": "06823ac75cecc02cb96f868194b3ab5c33b881874798c3c806abee879ba1a66e",
       "moviesdbCode": "ET00526661",
       "name": "Jaathakan",
       "poster": {
