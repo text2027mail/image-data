@@ -22,7 +22,7 @@
     "poster": {
       "file": "poster.jpg",
       "height": 600,
-      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/418-et00522878-1792217721.jpg",
+      "sourceUrl": null,
       "type": "fallback",
       "width": 400
     }

@@ -1,6 +1,7 @@
 {
   "codes": {
-    "bms": "_t_sardar2trailercelebration"
+    "bms": "_t_sardar2trailercelebration",
+    "moviesdb": "ET00514824"
   },
   "duration": " 30 mins",
   "genres": [
@@ -18,7 +19,7 @@
     "poster": {
       "file": "poster.jpg",
       "height": 600,
-      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/sardar-2--trailer-celebration-et00514824-1788164757.jpg",
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00514824-rwrkbzcgbj-portrait.jpg",
       "type": "original",
       "width": 400
     }

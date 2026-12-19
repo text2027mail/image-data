@@ -1,0 +1,30 @@
+{
+  "codes": {
+    "moviesdb": "ET00326205"
+  },
+  "duration": null,
+  "genres": [],
+  "images": {
+    "landscape": {
+      "derived": true,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00326205-lfwwupsjfu-portrait.jpg",
+      "type": "poster-bars",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00326205-lfwwupsjfu-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [],
+  "name": "Full Bottle",
+  "rating": null,
+  "releaseDate": null,
+  "slug": "full-bottle",
+  "version": 1
+}
