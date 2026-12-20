@@ -1,0 +1,33 @@
+{
+  "codes": {
+    "bms": "ET00312439"
+  },
+  "duration": "2 hrs 44 mins",
+  "genres": [
+    "Action",
+    "Drama"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 324,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/simhadri-telugu-et00312439-07-07-2021-06-18-39.jpg",
+      "type": "original",
+      "width": 576
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/simhadri-telugu-et00312439-07-07-2021-06-18-39.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [],
+  "name": "Simhadri (Telugu)",
+  "rating": "13+",
+  "releaseDate": "2003-07-09",
+  "slug": "simhadri-telugu",
+  "version": 1
+}

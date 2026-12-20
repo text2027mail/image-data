@@ -1,6 +1,6 @@
 {
   "codes": {
-    "bms": "_t_rebel"
+    "bms": "ET00009746"
   },
   "duration": "2 hrs 57 mins",
   "genres": [
@@ -20,8 +20,8 @@
     "poster": {
       "file": "poster.jpg",
       "height": 600,
-      "sourceUrl": null,
-      "type": "fallback",
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/rebel-et00009746-1790921396.jpg",
+      "type": "original",
       "width": 400
     }
   },

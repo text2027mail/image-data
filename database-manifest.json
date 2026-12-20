@@ -4785,6 +4785,38 @@
       "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/adrishyya-et00526285-1794809552.jpg",
       "slug": "adrishyya"
     },
+    "adurs": {
+      "bmsCode": "ET00004040",
+      "landscape": {
+        "file": "landscape-poster.jpg",
+        "height": 360,
+        "quality": 25,
+        "resolvedUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/adurs-et00004040-10-11-2020-04-54-13.jpg",
+        "size": 20135,
+        "sizeKB": 19.66,
+        "sourceHash": "dc50daee2781c7d5a4859429f8a22582bc53ea9155a704462fdd26b0b2e61bb7",
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/adurs-et00004040-10-11-2020-04-54-13.jpg",
+        "type": "original",
+        "width": 640
+      },
+      "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/adurs-et00004040-10-11-2020-04-54-13.jpg",
+      "metadataHash": "d26938863765387ff8af450cb73971a7ff4d93c0d54f2a2136cb89319c1a80a7",
+      "moviesdbCode": null,
+      "name": "Adurs",
+      "poster": {
+        "file": "poster.jpg",
+        "height": 600,
+        "quality": 71,
+        "size": 20235,
+        "sizeKB": 19.76,
+        "sourceHash": "2b6a72fe1c262f623035370e212dc3c9dcd5bc97d51e315920d88cd8546284bf",
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/adurs-et00004040-10-11-2020-04-54-13.jpg",
+        "type": "original",
+        "width": 400
+      },
+      "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/adurs-et00004040-10-11-2020-04-54-13.jpg",
+      "slug": "adurs"
+    },
     "adventure-of-iceberg-7d-combo": {
       "bmsCode": "_t_adventureoficeberg7dcombo",
       "landscape": {
@@ -5997,6 +6029,37 @@
       },
       "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/all-the-best-pandya-et00432831-1740136851.jpg",
       "slug": "all-the-best-pandya"
+    },
+    "alludu-seenu": {
+      "bmsCode": "ET00022909",
+      "landscape": {
+        "fallbackReason": "explicit-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/ET00022909.jp",
+        "file": "landscape-poster.jpg",
+        "height": 360,
+        "quality": 91,
+        "size": 19546,
+        "sizeKB": 19.09,
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/ET00022909.jpg",
+        "type": "fallback",
+        "width": 640
+      },
+      "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/ET00022909.jpg",
+      "metadataHash": "abefbd226d722fca49ecdcd3fee349e2e532ea762387719e5a061854d9d385ac",
+      "moviesdbCode": null,
+      "name": "Alludu Seenu",
+      "poster": {
+        "fallbackReason": "no-poster-url",
+        "file": "poster.jpg",
+        "height": 600,
+        "quality": 69,
+        "size": 20471,
+        "sizeKB": 19.99,
+        "sourceUrl": "",
+        "type": "fallback",
+        "width": 400
+      },
+      "posterUrl": "",
+      "slug": "alludu-seenu"
     },
     "aloochana": {
       "bmsCode": "ET00526413",
@@ -31860,6 +31923,38 @@
       },
       "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/ek-aur-jaanbaaz-et00076426-25-05-2018-01-24-16.jpg",
       "slug": "ek-aur-jaanbaaz-khiladi"
+    },
+    "ek-aur-kaal": {
+      "bmsCode": "ET00300521",
+      "landscape": {
+        "file": "landscape-poster.jpg",
+        "height": 360,
+        "quality": 95,
+        "resolvedUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/ek-aur-kaal-et00300521-1671196069.jpg",
+        "size": 11508,
+        "sizeKB": 11.24,
+        "sourceHash": "86df22e159c559573137fa22c6c7357eff32052fd01f8a6800a2467c9b79b848",
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/ek-aur-kaal-et00300521-1671196069.jpg",
+        "type": "original",
+        "width": 640
+      },
+      "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/ek-aur-kaal-et00300521-1671196069.jpg",
+      "metadataHash": "4332f95f3466cdab38e1c4dcb66479bf918f13cd06a88e9f9bbd75e4409a432d",
+      "moviesdbCode": null,
+      "name": "Ek Aur Kaal",
+      "poster": {
+        "file": "poster.jpg",
+        "height": 600,
+        "quality": 95,
+        "size": 6752,
+        "sizeKB": 6.59,
+        "sourceHash": "8d1c5a1b9bf040103093f5fd7578abaf2dcb5fab3764638bfeb9c1c67be00f63",
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/ek-aur-kaal-et00300521-1671196069.jpg",
+        "type": "original",
+        "width": 400
+      },
+      "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/ek-aur-kaal-et00300521-1671196069.jpg",
+      "slug": "ek-aur-kaal"
     },
     "ek-aur-khalnayak": {
       "bmsCode": "_t_ekaurkhalnayak",
@@ -71584,21 +71679,21 @@
       "slug": "mogul"
     },
     "mohabbat": {
-      "bmsCode": null,
+      "bmsCode": "ET00526650",
       "landscape": {
-        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526650-zv",
         "file": "landscape-poster.jpg",
         "height": 360,
-        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526650-zvbxwshtha-portrait.jpg",
-        "quality": 80,
-        "size": 20216,
-        "sizeKB": 19.74,
-        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526650-zvbxwshtha-portrait.jpg",
-        "type": "poster-bars",
+        "quality": 38,
+        "resolvedUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/mohabbat-et00526650-1797242463.jpg",
+        "size": 20372,
+        "sizeKB": 19.89,
+        "sourceHash": "8141d8300b0591631ef7fef82235aeb46137f7f53c347c25a46fd0975dbc18e0",
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/mohabbat-et00526650-1797242463.jpg",
+        "type": "original",
         "width": 640
       },
-      "landscapeUrl": "",
-      "metadataHash": "f97f6055b88d141f87d1fe912a35df567068f19fafe91e0e5ce0bb8efacaa603",
+      "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/mohabbat-et00526650-1797242463.jpg",
+      "metadataHash": "e8805e782968ce98e8ef76a6d7ff765d987c5bcc1674a92a6dec747977fe0fff",
       "moviesdbCode": "ET00526650",
       "name": "Mohabbat",
       "poster": {
@@ -86625,21 +86720,21 @@
       "slug": "premante-idera"
     },
     "premara-rahasya": {
-      "bmsCode": null,
+      "bmsCode": "ET00526691",
       "landscape": {
-        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526691-rs",
         "file": "landscape-poster.jpg",
         "height": 360,
-        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526691-rsalscwyhj-portrait.jpg",
-        "quality": 55,
-        "size": 20397,
-        "sizeKB": 19.92,
-        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526691-rsalscwyhj-portrait.jpg",
-        "type": "poster-bars",
+        "quality": 32,
+        "resolvedUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/premara-rahasya-et00526691-1797510122.jpg",
+        "size": 20191,
+        "sizeKB": 19.72,
+        "sourceHash": "27ef755b06981ce329555ffdae3c5e5d6958645a21518d38b6b0cdcec440d54c",
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/premara-rahasya-et00526691-1797510122.jpg",
+        "type": "original",
         "width": 640
       },
-      "landscapeUrl": "",
-      "metadataHash": "052d5ebe9abee854e750692d06c403e6bd03de6160c92d48da361aaec6f78dc4",
+      "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/premara-rahasya-et00526691-1797510122.jpg",
+      "metadataHash": "ca22984b4ba4a4a7a29938ab15be62fe5a7a2bd1a04bca2b4a4a0ac7aa3ca694",
       "moviesdbCode": "ET00526691",
       "name": "Premara Rahasya",
       "poster": {
@@ -92057,7 +92152,7 @@
       "slug": "reason-chapter-one"
     },
     "rebel": {
-      "bmsCode": "_t_rebel",
+      "bmsCode": "ET00009746",
       "landscape": {
         "fallbackReason": "explicit-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/rebel-et00009",
         "file": "landscape-poster.jpg",
@@ -92070,21 +92165,21 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/rebel-et00009746-1665467998.jpg",
-      "metadataHash": "31628e19d014e0ff2d651ff4411174f5d3f46fefa7c67423b46af50c50c662d9",
+      "metadataHash": "3b9fc95c0ed1c741cb4d5a9df30f7eae45b3362d2fc20d0f0b43078bec42d185",
       "moviesdbCode": null,
       "name": "Rebel",
       "poster": {
-        "fallbackReason": "no-poster-url",
         "file": "poster.jpg",
         "height": 600,
-        "quality": 75,
-        "size": 20250,
-        "sizeKB": 19.78,
-        "sourceUrl": "",
-        "type": "fallback",
+        "quality": 74,
+        "size": 20355,
+        "sizeKB": 19.88,
+        "sourceHash": "98c51ceb015a4190239a220807f8ee3e5925769ef0af051a5c708ff4adcddcec",
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/rebel-et00009746-1790921396.jpg",
+        "type": "original",
         "width": 400
       },
-      "posterUrl": "",
+      "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/rebel-et00009746-1790921396.jpg",
       "slug": "rebel"
     },
     "red-label": {
@@ -95377,6 +95472,38 @@
       },
       "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00452559-zbcwzqxpfg-portrait.jpg",
       "slug": "sakhe-ga-saajani"
+    },
+    "sakshi": {
+      "bmsCode": "ET00306328",
+      "landscape": {
+        "file": "landscape-poster.jpg",
+        "height": 360,
+        "quality": 27,
+        "resolvedUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/sakshi-et00306328-10-02-2021-12-07-47.jpg",
+        "size": 20011,
+        "sizeKB": 19.54,
+        "sourceHash": "584b0e8ef0ce8de4724df8d442a3903a2f24c4efd2c03085d6714f7fe89e634c",
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/sakshi-et00306328-10-02-2021-12-07-47.jpg",
+        "type": "original",
+        "width": 640
+      },
+      "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/sakshi-et00306328-10-02-2021-12-07-47.jpg",
+      "metadataHash": "bc5fb8cf44b06e41620a3cb570f69598e4b39608e2c2609cca2abedde7fcab74",
+      "moviesdbCode": null,
+      "name": "Sakshi",
+      "poster": {
+        "file": "poster.jpg",
+        "height": 600,
+        "quality": 75,
+        "size": 20237,
+        "sizeKB": 19.76,
+        "sourceHash": "22165b8be89de6c618ebab92c5138ff8c971474900c24614110eabcccab4b883",
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/sakshi-et00306328-10-02-2021-12-07-47.jpg",
+        "type": "original",
+        "width": 400
+      },
+      "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/sakshi-et00306328-10-02-2021-12-07-47.jpg",
+      "slug": "sakshi"
     },
     "sakthi-thirumagan": {
       "bmsCode": "_t_sakthithirumagan",
@@ -101538,6 +101665,38 @@
       },
       "posterUrl": "",
       "slug": "silambattam"
+    },
+    "simhadri-telugu": {
+      "bmsCode": "ET00312439",
+      "landscape": {
+        "file": "landscape-poster.jpg",
+        "height": 324,
+        "quality": 30,
+        "resolvedUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/simhadri-telugu-et00312439-07-07-2021-06-18-39.jpg",
+        "size": 20174,
+        "sizeKB": 19.7,
+        "sourceHash": "a4db8150a8c467c27724a4e7187553ae5c128d9bffe0bcb0a1284f8346d6c9b1",
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/simhadri-telugu-et00312439-07-07-2021-06-18-39.jpg",
+        "type": "original",
+        "width": 576
+      },
+      "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/simhadri-telugu-et00312439-07-07-2021-06-18-39.jpg",
+      "metadataHash": "d559328711fbb89f8986826c62d4d863275913a281ef92f0d25966ecec102af4",
+      "moviesdbCode": null,
+      "name": "Simhadri (Telugu)",
+      "poster": {
+        "file": "poster.jpg",
+        "height": 600,
+        "quality": 69,
+        "size": 20239,
+        "sizeKB": 19.76,
+        "sourceHash": "bac23e673e59c43bf54f7abe628740636f54fe3d553bfb8e5ac8129895efe368",
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/simhadri-telugu-et00312439-07-07-2021-06-18-39.jpg",
+        "type": "original",
+        "width": 400
+      },
+      "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/simhadri-telugu-et00312439-07-07-2021-06-18-39.jpg",
+      "slug": "simhadri-telugu"
     },
     "simhapuriya-simha": {
       "bmsCode": "_t_simhapuriyasimha",
