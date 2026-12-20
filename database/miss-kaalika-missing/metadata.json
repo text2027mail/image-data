@@ -1,17 +1,22 @@
 {
   "codes": {
+    "bms": "ET00526673",
     "moviesdb": "ET00526673"
   },
-  "duration": null,
-  "genres": [],
+  "duration": "2 hrs 2 mins",
+  "genres": [
+    "Crime",
+    "Suspense",
+    "Thriller"
+  ],
   "images": {
     "landscape": {
-      "derived": true,
+      "derived": false,
       "file": "landscape-poster.jpg",
-      "height": 360,
-      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526673-klqpfjgzuz-portrait.jpg",
-      "type": "poster-bars",
-      "width": 640
+      "height": 291,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/miss-kaalika-missing-et00526673-1797401978.jpg",
+      "type": "original",
+      "width": 518
     },
     "poster": {
       "file": "poster.jpg",
@@ -23,7 +28,7 @@
   },
   "languages": [],
   "name": "Miss Kaalika Missing",
-  "rating": null,
+  "rating": "A",
   "releaseDate": "2026-12-18",
   "slug": "miss-kaalika-missing",
   "version": 1

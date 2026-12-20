@@ -1,6 +1,6 @@
 {
   "codes": {
-    "bms": "_t_maitreyaa"
+    "bms": "ET00518790"
   },
   "duration": "2 hrs 41 mins",
   "genres": [
@@ -19,7 +19,7 @@
     "poster": {
       "file": "poster.jpg",
       "height": 600,
-      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/maitreyaa-et00518790-1790162431.jpg",
+      "sourceUrl": null,
       "type": "fallback",
       "width": 400
     }

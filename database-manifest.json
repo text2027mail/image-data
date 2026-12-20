@@ -16495,33 +16495,33 @@
     "bike-ambulance-dada": {
       "bmsCode": null,
       "landscape": {
-        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00503238-dn",
+        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00503238-lg",
         "file": "landscape-poster.jpg",
         "height": 360,
-        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00503238-dnxeklcpwj-portrait.jpg",
+        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00503238-lgqmcgekca-portrait.jpg",
         "quality": 78,
-        "size": 20382,
-        "sizeKB": 19.9,
-        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00503238-dnxeklcpwj-portrait.jpg",
+        "size": 20430,
+        "sizeKB": 19.95,
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00503238-lgqmcgekca-portrait.jpg",
         "type": "poster-bars",
         "width": 640
       },
       "landscapeUrl": "",
-      "metadataHash": "23fbee52c64af50012f09824866c6b9b24bcfb7dff821c393e7d80165b59d981",
+      "metadataHash": "c875365e1b0f72a4806af67b1e183fe40ba81cacf3fc329ab3870b673113ca98",
       "moviesdbCode": "ET00503238",
       "name": "Bike Ambulance Dada",
       "poster": {
         "file": "poster.jpg",
         "height": 600,
         "quality": 28,
-        "size": 20140,
-        "sizeKB": 19.67,
-        "sourceHash": "45cf738dc753ee92068d63909c7523e0c9f91be33f6e38571a96a78ad566359c",
-        "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00503238-dnxeklcpwj-portrait.jpg",
+        "size": 20115,
+        "sizeKB": 19.64,
+        "sourceHash": "d4329acc8ff1a96f33ae0c47a48950730e46da6444ddbe3daae04e1cf68738c3",
+        "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00503238-lgqmcgekca-portrait.jpg",
         "type": "original",
         "width": 400
       },
-      "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00503238-dnxeklcpwj-portrait.jpg",
+      "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00503238-lgqmcgekca-portrait.jpg",
       "slug": "bike-ambulance-dada"
     },
     "biker": {
@@ -19745,6 +19745,38 @@
       },
       "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/case-no-99-et00507733-1784102315.jpg",
       "slug": "case-no-99"
+    },
+    "castle-villa": {
+      "bmsCode": null,
+      "landscape": {
+        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526711-cy",
+        "file": "landscape-poster.jpg",
+        "height": 360,
+        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526711-cyuseyjpfd-portrait.jpg",
+        "quality": 95,
+        "size": 10281,
+        "sizeKB": 10.04,
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526711-cyuseyjpfd-portrait.jpg",
+        "type": "poster-bars",
+        "width": 640
+      },
+      "landscapeUrl": "",
+      "metadataHash": "932211a2217db12b89e5f24e6734992055bee40d240b7a4f21fee80eacfd7511",
+      "moviesdbCode": "ET00526711",
+      "name": "Castle Villa",
+      "poster": {
+        "file": "poster.jpg",
+        "height": 600,
+        "quality": 95,
+        "size": 19341,
+        "sizeKB": 18.89,
+        "sourceHash": "4c9cc29b0c418dd24420e383aa7a08e3dd77f48de55cf63f9a39ea1c9c277823",
+        "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526711-cyuseyjpfd-portrait.jpg",
+        "type": "original",
+        "width": 400
+      },
+      "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526711-cyuseyjpfd-portrait.jpg",
+      "slug": "castle-villa"
     },
     "caught-stealing": {
       "bmsCode": "_t_caughtstealing",
@@ -24520,21 +24552,21 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/ET00001284.jpg",
-      "metadataHash": "7a67a8cd785c1abe0bbdb9663c52f5b38d47a0450f6a3891b1c60afb75107267",
+      "metadataHash": "ee56a27a1d70a3dc7185246a3f86cf4670a0d9be624ec6087dac6054585ce53d",
       "moviesdbCode": null,
       "name": "Damini",
       "poster": {
-        "fallbackReason": "404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/ET00001284.jpg",
+        "fallbackReason": "no-poster-url",
         "file": "poster.jpg",
         "height": 600,
         "quality": 74,
         "size": 20331,
         "sizeKB": 19.85,
-        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/ET00001284.jpg",
+        "sourceUrl": "",
         "type": "fallback",
         "width": 400
       },
-      "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/ET00001284.jpg",
+      "posterUrl": "",
       "slug": "damini"
     },
     "dammunte-kasko": {
@@ -45822,33 +45854,33 @@
     "imbu": {
       "bmsCode": null,
       "landscape": {
-        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526709-ss",
+        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526709-vt",
         "file": "landscape-poster.jpg",
         "height": 360,
-        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526709-sszakmbchk-portrait.jpg",
-        "quality": 95,
-        "size": 10231,
-        "sizeKB": 9.99,
-        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526709-sszakmbchk-portrait.jpg",
+        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526709-vtvrcqhwmg-portrait.jpg",
+        "quality": 72,
+        "size": 20258,
+        "sizeKB": 19.78,
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526709-vtvrcqhwmg-portrait.jpg",
         "type": "poster-bars",
         "width": 640
       },
       "landscapeUrl": "",
-      "metadataHash": "6254baf5973d60b00b03728609f44d495d6a2355b859d30073c31a5cf166e649",
+      "metadataHash": "aa15278418497d5a9fc532ab8dda90e934b244267d7a37d40c2c0db6b7235a16",
       "moviesdbCode": "ET00526709",
       "name": "Imbu",
       "poster": {
         "file": "poster.jpg",
         "height": 600,
-        "quality": 95,
-        "size": 19220,
-        "sizeKB": 18.77,
-        "sourceHash": "bec4a5de39c2810e0dbb7c6528510dcb7065aa0868e4d9cd3c658d7a1c994d12",
-        "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526709-sszakmbchk-portrait.jpg",
+        "quality": 25,
+        "size": 20298,
+        "sizeKB": 19.82,
+        "sourceHash": "0f1f16a06e022f6296accdd0568ed73fe1e63625bfb43d861daca12bb865eb77",
+        "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526709-vtvrcqhwmg-portrait.jpg",
         "type": "original",
         "width": 400
       },
-      "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526709-sszakmbchk-portrait.jpg",
+      "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526709-vtvrcqhwmg-portrait.jpg",
       "slug": "imbu"
     },
     "immortal": {
@@ -50384,6 +50416,38 @@
       },
       "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00475943-dfrdqncbsm-portrait.jpg",
       "slug": "jinn"
+    },
+    "jio-baccho": {
+      "bmsCode": null,
+      "landscape": {
+        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00074967-dq",
+        "file": "landscape-poster.jpg",
+        "height": 360,
+        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00074967-dqakadqwgl-portrait.jpg",
+        "quality": 75,
+        "size": 20362,
+        "sizeKB": 19.88,
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00074967-dqakadqwgl-portrait.jpg",
+        "type": "poster-bars",
+        "width": 640
+      },
+      "landscapeUrl": "",
+      "metadataHash": "3bd643be9bb36bffd3f8cf3bb0439b84e9cf04f290c338ba64ec470c63b4d452",
+      "moviesdbCode": "ET00074967",
+      "name": "Jio Baccho",
+      "poster": {
+        "file": "poster.jpg",
+        "height": 600,
+        "quality": 31,
+        "size": 20149,
+        "sizeKB": 19.68,
+        "sourceHash": "609cdbb191cf4e02640adf8239191c3b66ff8afebf98f907eb74ee143ad9da40",
+        "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00074967-dqakadqwgl-portrait.jpg",
+        "type": "original",
+        "width": 400
+      },
+      "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00074967-dqakadqwgl-portrait.jpg",
+      "slug": "jio-baccho"
     },
     "jio-meri-jaan": {
       "bmsCode": "_t_jiomerijaan",
@@ -55145,6 +55209,38 @@
       "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/kasaba-et00041832-17-04-2017-17-56-18.jpg",
       "slug": "kasaba"
     },
+    "kasi-express": {
+      "bmsCode": null,
+      "landscape": {
+        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526710-lh",
+        "file": "landscape-poster.jpg",
+        "height": 360,
+        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526710-lhzafnrfan-portrait.jpg",
+        "quality": 95,
+        "size": 10281,
+        "sizeKB": 10.04,
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526710-lhzafnrfan-portrait.jpg",
+        "type": "poster-bars",
+        "width": 640
+      },
+      "landscapeUrl": "",
+      "metadataHash": "cd686a35e9eaf8be590ff4db8bfc101a46b9e528dbf5904eb406d9a11d34b19b",
+      "moviesdbCode": "ET00526710",
+      "name": "Kasi Express",
+      "poster": {
+        "file": "poster.jpg",
+        "height": 600,
+        "quality": 95,
+        "size": 19341,
+        "sizeKB": 18.89,
+        "sourceHash": "4c9cc29b0c418dd24420e383aa7a08e3dd77f48de55cf63f9a39ea1c9c277823",
+        "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526710-lhzafnrfan-portrait.jpg",
+        "type": "original",
+        "width": 400
+      },
+      "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526710-lhzafnrfan-portrait.jpg",
+      "slug": "kasi-express"
+    },
     "kathanar-the-wild-sorcerer": {
       "bmsCode": null,
       "landscape": {
@@ -56756,21 +56852,21 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/khemro-lodan-et00513670-1787332540.jpg",
-      "metadataHash": "79d2ee939f4d68170f53f4978a5c6c26f8e93164b399584b5dadd50deda85784",
+      "metadataHash": "bc71380d0f4be99e55f36b1e941ea924f48bb0307c05f8386217bd064096740e",
       "moviesdbCode": null,
       "name": "Khemro Lodan",
       "poster": {
-        "fallbackReason": "404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/khemro-lodan-et00513670-1787332540.jpg",
+        "fallbackReason": "no-poster-url",
         "file": "poster.jpg",
         "height": 600,
         "quality": 68,
         "size": 20346,
         "sizeKB": 19.87,
-        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/khemro-lodan-et00513670-1787332540.jpg",
+        "sourceUrl": "",
         "type": "fallback",
         "width": 400
       },
-      "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/khemro-lodan-et00513670-1787332540.jpg",
+      "posterUrl": "",
       "slug": "khemro-lodan"
     },
     "khohwah-nongsor": {
@@ -65117,21 +65213,21 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/mahakavya-shri-ramayan-katha-et00513554-1789562198.jpg",
-      "metadataHash": "9511dc8b91df4152bd5f7380cea7d2997a6d11025c4e30b440044f2a6669035b",
+      "metadataHash": "836fe8ca79345128e1476a127f15b8fad2d5fb3c4df3571d9875220b100ec290",
       "moviesdbCode": null,
       "name": "Mahakavya Shri Ramayan Katha",
       "poster": {
-        "fallbackReason": "404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/mahakavya-shri-ramayan-katha-et00513554-1789562198.jp",
+        "fallbackReason": "no-poster-url",
         "file": "poster.jpg",
         "height": 600,
         "quality": 48,
         "size": 20480,
         "sizeKB": 20.0,
-        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/mahakavya-shri-ramayan-katha-et00513554-1789562198.jpg",
+        "sourceUrl": "",
         "type": "fallback",
         "width": 400
       },
-      "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/mahakavya-shri-ramayan-katha-et00513554-1789562198.jpg",
+      "posterUrl": "",
       "slug": "mahakavya-shri-ramayan-katha"
     },
     "mahani": {
@@ -66156,7 +66252,7 @@
       "slug": "maisaheb-dr-savita-bhimrao-ambedkar"
     },
     "maitreyaa": {
-      "bmsCode": "_t_maitreyaa",
+      "bmsCode": "ET00518790",
       "landscape": {
         "fallbackReason": "explicit-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/maitreyaa-et0",
         "file": "landscape-poster.jpg",
@@ -66169,21 +66265,21 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/maitreyaa-et00518790-1790162431.jpg",
-      "metadataHash": "49fefd6e91851d1af57623f1206a401d5227e5738f5700479b25868195ab0554",
+      "metadataHash": "ae7b7256a889235e55e5b4d819666e25e19cd17d578b964dcfbf65ec07cb38e1",
       "moviesdbCode": null,
       "name": "Maitreyaa",
       "poster": {
-        "fallbackReason": "404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/maitreyaa-et00518790-1790162431.jpg",
+        "fallbackReason": "no-poster-url",
         "file": "poster.jpg",
         "height": 600,
         "quality": 70,
         "size": 20258,
         "sizeKB": 19.78,
-        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/maitreyaa-et00518790-1790162431.jpg",
+        "sourceUrl": "",
         "type": "fallback",
         "width": 400
       },
-      "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/maitreyaa-et00518790-1790162431.jpg",
+      "posterUrl": "",
       "slug": "maitreyaa"
     },
     "maitri": {
@@ -70850,21 +70946,21 @@
       "slug": "miss-call-friend"
     },
     "miss-kaalika-missing": {
-      "bmsCode": null,
+      "bmsCode": "ET00526673",
       "landscape": {
-        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526673-kl",
         "file": "landscape-poster.jpg",
-        "height": 360,
-        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526673-klqpfjgzuz-portrait.jpg",
-        "quality": 66,
-        "size": 20222,
-        "sizeKB": 19.75,
-        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526673-klqpfjgzuz-portrait.jpg",
-        "type": "poster-bars",
-        "width": 640
+        "height": 291,
+        "quality": 25,
+        "resolvedUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/miss-kaalika-missing-et00526673-1797401978.jpg",
+        "size": 20256,
+        "sizeKB": 19.78,
+        "sourceHash": "d25a8b99e75df0e720b9f83b19c1cbf50523a482f6bde869991e7366866878f7",
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/miss-kaalika-missing-et00526673-1797401978.jpg",
+        "type": "original",
+        "width": 518
       },
-      "landscapeUrl": "",
-      "metadataHash": "fb7bc842e7d30476746d8f31a4e098c420e62ae59340af5349b525a65c322a81",
+      "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/miss-kaalika-missing-et00526673-1797401978.jpg",
+      "metadataHash": "7b963cf03f0d7a5ccc372eff08c1756ca72efc129fe412a88172627a51c2c46c",
       "moviesdbCode": "ET00526673",
       "name": "Miss Kaalika Missing",
       "poster": {
@@ -99669,21 +99765,21 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/shankarabharanna-et00523262-1792481378.jpg",
-      "metadataHash": "4c6b005c63a24d827e3e2c7affd01cc80fe3fe46c2ec6198c27e352053c4d16f",
+      "metadataHash": "b1b8d6534f63cf99ce754cc61c916f8d57e8594df312aca02bfe01e9ae999fb2",
       "moviesdbCode": null,
       "name": "Shankarabharanna",
       "poster": {
-        "fallbackReason": "404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/shankarabharanna-et00523262-1792481378.jpg",
+        "fallbackReason": "no-poster-url",
         "file": "poster.jpg",
         "height": 600,
         "quality": 66,
         "size": 20406,
         "sizeKB": 19.93,
-        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/shankarabharanna-et00523262-1792481378.jpg",
+        "sourceUrl": "",
         "type": "fallback",
         "width": 400
       },
-      "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/shankarabharanna-et00523262-1792481378.jpg",
+      "posterUrl": "",
       "slug": "shankarabharanna"
     },
     "shape-of-momo": {
