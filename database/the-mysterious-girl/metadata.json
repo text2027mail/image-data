@@ -1,17 +1,22 @@
 {
   "codes": {
+    "bms": "ET00526613",
     "moviesdb": "ET00526613"
   },
-  "duration": null,
-  "genres": [],
+  "duration": "2 hrs 39 mins",
+  "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+  ],
   "images": {
     "landscape": {
-      "derived": true,
+      "derived": false,
       "file": "landscape-poster.jpg",
-      "height": 360,
-      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526613-dmasgmkxrx-portrait.jpg",
-      "type": "poster-bars",
-      "width": 640
+      "height": 324,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/the-mysterious-girl-et00526613-1796981546.jpg",
+      "type": "original",
+      "width": 576
     },
     "poster": {
       "file": "poster.jpg",
@@ -23,7 +28,7 @@
   },
   "languages": [],
   "name": "The Mysterious Girl",
-  "rating": null,
+  "rating": "UA16",
   "releaseDate": "2026-12-18",
   "slug": "the-mysterious-girl",
   "version": 1
