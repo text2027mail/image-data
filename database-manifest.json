@@ -8529,21 +8529,21 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/anumana-pakshi-et00517748-1789640942.jpg",
-      "metadataHash": "db306a57f5c5d0bc279621659648b4efadcff7e0da23056b00c9ea42bb0c997d",
+      "metadataHash": "9000bee9704b0673362f46a6bf5a6fef5689f73750e369616d1e2050d1f12f75",
       "moviesdbCode": null,
       "name": "Anumana Pakshi",
       "poster": {
-        "fallbackReason": "404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/anumana-pakshi-et00517748-1789640942.jpg",
+        "fallbackReason": "no-poster-url",
         "file": "poster.jpg",
         "height": 600,
         "quality": 65,
         "size": 20410,
         "sizeKB": 19.93,
-        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/anumana-pakshi-et00517748-1789640942.jpg",
+        "sourceUrl": "",
         "type": "fallback",
         "width": 400
       },
-      "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/anumana-pakshi-et00517748-1789640942.jpg",
+      "posterUrl": "",
       "slug": "anumana-pakshi"
     },
     "anveshan": {
@@ -15772,21 +15772,21 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/bhoj-et00513748-1787456544.jpg",
-      "metadataHash": "77e4b5eb99c8f75c44d6ddb5137af0f0eee4d598542ed0d320ac45b2c5f21cac",
+      "metadataHash": "4dee61aff649c353f4d35227da19d8dacdfacbf0ed1d55ef6af48aaf0edd5ac9",
       "moviesdbCode": null,
       "name": "Bhoj",
       "poster": {
-        "fallbackReason": "404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/bhoj-et00513748-1787456544.jpg",
+        "fallbackReason": "no-poster-url",
         "file": "poster.jpg",
         "height": 600,
         "quality": 76,
         "size": 20411,
         "sizeKB": 19.93,
-        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/bhoj-et00513748-1787456544.jpg",
+        "sourceUrl": "",
         "type": "fallback",
         "width": 400
       },
-      "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/bhoj-et00513748-1787456544.jpg",
+      "posterUrl": "",
       "slug": "bhoj"
     },
     "bhojpuriya-raja": {
@@ -20990,6 +20990,38 @@
       },
       "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00501956-wytlljkxms-portrait.jpg",
       "slug": "charukesi"
+    },
+    "chaser": {
+      "bmsCode": null,
+      "landscape": {
+        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00349129-ud",
+        "file": "landscape-poster.jpg",
+        "height": 360,
+        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00349129-udqdrjqgbx-portrait.jpg",
+        "quality": 84,
+        "size": 20221,
+        "sizeKB": 19.75,
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00349129-udqdrjqgbx-portrait.jpg",
+        "type": "poster-bars",
+        "width": 640
+      },
+      "landscapeUrl": "",
+      "metadataHash": "6face98ecef78e97e96c0575daed08b174f297bfbd99a81a40c4ba0cd056f8d8",
+      "moviesdbCode": "ET00349129",
+      "name": "Chaser",
+      "poster": {
+        "file": "poster.jpg",
+        "height": 600,
+        "quality": 40,
+        "size": 20467,
+        "sizeKB": 19.99,
+        "sourceHash": "9d00e92ed54cb4696f4f31d8734bbceb9a30baf2fc54ae462c6f56ef265050f4",
+        "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00349129-udqdrjqgbx-portrait.jpg",
+        "type": "original",
+        "width": 400
+      },
+      "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00349129-udqdrjqgbx-portrait.jpg",
+      "slug": "chaser"
     },
     "chasing-rahul": {
       "bmsCode": "_t_chasingrahul",
@@ -42581,21 +42613,21 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/heggana-muddu-et00514267-1789973143.jpg",
-      "metadataHash": "4b02b8d97e2b7b6b62b92824f3391cd8db761bfaafadbb1200a768296f212079",
+      "metadataHash": "024705a7a10cb4161996ceba900dfc0ffc940afa1053b83cee5449690768ade5",
       "moviesdbCode": null,
       "name": "Heggana Muddu",
       "poster": {
-        "fallbackReason": "404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/heggana-muddu-et00514267-1789973143.jpg",
+        "fallbackReason": "no-poster-url",
         "file": "poster.jpg",
         "height": 600,
         "quality": 65,
         "size": 20433,
         "sizeKB": 19.95,
-        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/heggana-muddu-et00514267-1789973143.jpg",
+        "sourceUrl": "",
         "type": "fallback",
         "width": 400
       },
-      "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/heggana-muddu-et00514267-1789973143.jpg",
+      "posterUrl": "",
       "slug": "heggana-muddu"
     },
     "hellaro": {
@@ -82052,6 +82084,38 @@
       "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/paper-tiger-et00522380-1791970961.jpg",
       "slug": "paper-tiger"
     },
+    "papitaicha-daba": {
+      "bmsCode": null,
+      "landscape": {
+        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526712-sv",
+        "file": "landscape-poster.jpg",
+        "height": 360,
+        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526712-sveayazacm-portrait.jpg",
+        "quality": 55,
+        "size": 20306,
+        "sizeKB": 19.83,
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526712-sveayazacm-portrait.jpg",
+        "type": "poster-bars",
+        "width": 640
+      },
+      "landscapeUrl": "",
+      "metadataHash": "f5a176b893581713693be23f9957b3317e3e72ebc2a7ed2601d4666230b9105b",
+      "moviesdbCode": "ET00526712",
+      "name": "Papitaicha Daba",
+      "poster": {
+        "file": "poster.jpg",
+        "height": 486,
+        "quality": 26,
+        "size": 20365,
+        "sizeKB": 19.89,
+        "sourceHash": "1c9a6173e09c6992a8568da9899b248bdececbad04d7c5c02ec2276c305692ac",
+        "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526712-sveayazacm-portrait.jpg",
+        "type": "original",
+        "width": 324
+      },
+      "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526712-sveayazacm-portrait.jpg",
+      "slug": "papitaicha-daba"
+    },
     "pappa-mara-wonderful": {
       "bmsCode": "_t_pappamarawonderful",
       "landscape": {
@@ -110495,21 +110559,21 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/the-grand-master-et00518587-1790079233.jpg",
-      "metadataHash": "60b8b22e8be962d3264431b8b4f61923a5cc1efb8f824d313011de3e5911a2b6",
+      "metadataHash": "844d97ffe9f48483c41901cf31c2e58cabe3200a44adf6fd66addf09b08cb000",
       "moviesdbCode": null,
       "name": "The Grand Master",
       "poster": {
-        "fallbackReason": "404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/the-grand-master-et00518587-1790079233.jpg",
+        "fallbackReason": "no-poster-url",
         "file": "poster.jpg",
         "height": 600,
         "quality": 64,
         "size": 20459,
         "sizeKB": 19.98,
-        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/the-grand-master-et00518587-1790079233.jpg",
+        "sourceUrl": "",
         "type": "fallback",
         "width": 400
       },
-      "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/the-grand-master-et00518587-1790079233.jpg",
+      "posterUrl": "",
       "slug": "the-grand-master"
     },
     "the-great-beyond": {

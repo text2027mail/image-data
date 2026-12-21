@@ -18,7 +18,7 @@
     "poster": {
       "file": "poster.jpg",
       "height": 600,
-      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/the-grand-master-et00518587-1790079233.jpg",
+      "sourceUrl": null,
       "type": "fallback",
       "width": 400
     }
