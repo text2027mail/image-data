@@ -1,0 +1,37 @@
+{
+  "codes": {
+    "bms": "ET00482656",
+    "moviesdb": "ET00482656"
+  },
+  "duration": "2 hrs 13 mins",
+  "genres": [
+    "Comedy",
+    "Family",
+    "Musical"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 324,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/moonwalk-2026-et00482656-1768929181.jpg",
+      "type": "original",
+      "width": 576
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 540,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00482656-ynuzhcwqxh-portrait.jpg",
+      "type": "original",
+      "width": 360
+    }
+  },
+  "languages": [
+    "Tamil"
+  ],
+  "name": "Moonwalk",
+  "rating": "UA16",
+  "releaseDate": "2026-12-24",
+  "slug": "moonwalk",
+  "version": 1
+}
