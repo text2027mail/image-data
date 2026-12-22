@@ -2935,6 +2935,38 @@
       "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/aali-et00511800-1786362911.jpg",
       "slug": "aalixx"
     },
+    "aalor-disha": {
+      "bmsCode": "ET00399856",
+      "landscape": {
+        "file": "landscape-poster.jpg",
+        "height": 360,
+        "quality": 26,
+        "resolvedUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/aalor-disha-et00399856-1717052702.jpg",
+        "size": 20373,
+        "sizeKB": 19.9,
+        "sourceHash": "22c5b283543cf6588476db916ce1c2cdfd332db4cca0bfe0317e815151bc3898",
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/aalor-disha-et00399856-1717052702.jpg",
+        "type": "original",
+        "width": 640
+      },
+      "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/aalor-disha-et00399856-1717052702.jpg",
+      "metadataHash": "90b2909967b6ba74572c8f4a3073735cbb2d0225043040018aeb533d20401da8",
+      "moviesdbCode": null,
+      "name": "Aalor Disha",
+      "poster": {
+        "file": "poster.jpg",
+        "height": 600,
+        "quality": 72,
+        "size": 20255,
+        "sizeKB": 19.78,
+        "sourceHash": "30058258ea9632ddd1933b4cf6de3e523715238e1ad4357404dd47a9ee836928",
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/aalor-disha-et00399856-1717052702.jpg",
+        "type": "original",
+        "width": 400
+      },
+      "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/aalor-disha-et00399856-1717052702.jpg",
+      "slug": "aalor-disha"
+    },
     "aalwar": {
       "bmsCode": "_t_aalwar",
       "landscape": {
@@ -46779,21 +46811,21 @@
       "slug": "iraivan-miga-periyavan"
     },
     "irandu-vaanam": {
-      "bmsCode": null,
+      "bmsCode": "ET00518849",
       "landscape": {
-        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00518849-nt",
         "file": "landscape-poster.jpg",
         "height": 360,
-        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00518849-ntvjjukecs-portrait.jpg",
-        "quality": 72,
-        "size": 20086,
-        "sizeKB": 19.62,
-        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00518849-ntvjjukecs-portrait.jpg",
-        "type": "poster-bars",
+        "quality": 47,
+        "resolvedUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/irandu-vaanan-et00518849-1790241926.jpg",
+        "size": 20387,
+        "sizeKB": 19.91,
+        "sourceHash": "b8618be30ab26c4a4499437ff885079dca1d9f48fe1dd0fad28cf1e3183f77fc",
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/irandu-vaanan-et00518849-1790241926.jpg",
+        "type": "original",
         "width": 640
       },
-      "landscapeUrl": "",
-      "metadataHash": "58377b115227ec1ceba0fd9a61f120baf20d206ad71355054d7571bc4dcf4cbb",
+      "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/irandu-vaanan-et00518849-1790241926.jpg",
+      "metadataHash": "ada0fc26cf8d2f76e543129dd9eb46cf65a848005a0660d924804e2a462c03a1",
       "moviesdbCode": "ET00518849",
       "name": "Irandu Vaanam",
       "poster": {
@@ -72316,21 +72348,21 @@
       "slug": "moonnam-nombaram"
     },
     "moonwalk-2026": {
-      "bmsCode": null,
+      "bmsCode": "ET00482656",
       "landscape": {
-        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00482656-yn",
         "file": "landscape-poster.jpg",
-        "height": 360,
-        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00482656-ynuzhcwqxh-portrait.jpg",
-        "quality": 68,
-        "size": 20179,
-        "sizeKB": 19.71,
-        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00482656-ynuzhcwqxh-portrait.jpg",
-        "type": "poster-bars",
-        "width": 640
+        "height": 324,
+        "quality": 27,
+        "resolvedUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/moonwalk-2026-et00482656-1768929181.jpg",
+        "size": 20002,
+        "sizeKB": 19.53,
+        "sourceHash": "ad10721b1130b61aa4dd19eb235cc115902bd122d1d17be40ec2b20ec053db98",
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/moonwalk-2026-et00482656-1768929181.jpg",
+        "type": "original",
+        "width": 576
       },
-      "landscapeUrl": "",
-      "metadataHash": "8583bf1d0fc73c87d112a44880bdada2d32753050ea0ae849f76ac4639207b85",
+      "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/moonwalk-2026-et00482656-1768929181.jpg",
+      "metadataHash": "dfcfb4eb381f350a5fb876eea30c9ce987f829a77b69328500fcd50540183e68",
       "moviesdbCode": "ET00482656",
       "name": "Moonwalk (2026)",
       "poster": {
@@ -74196,21 +74228,21 @@
       "slug": "mutton-soup"
     },
     "mwkhang-the-mask": {
-      "bmsCode": null,
+      "bmsCode": "ET00526298",
       "landscape": {
-        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526298-hz",
         "file": "landscape-poster.jpg",
         "height": 360,
-        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526298-hzjldxyatb-portrait.jpg",
-        "quality": 72,
-        "size": 20438,
-        "sizeKB": 19.96,
-        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526298-hzjldxyatb-portrait.jpg",
-        "type": "poster-bars",
+        "quality": 48,
+        "resolvedUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/mwkhang-the-mask-et00526298-1794820801.jpg",
+        "size": 20422,
+        "sizeKB": 19.94,
+        "sourceHash": "aaf06bfbae655d66d2c29e56bf51bf4273dd12a8276a1d3c50ffefcd4f33548b",
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/mwkhang-the-mask-et00526298-1794820801.jpg",
+        "type": "original",
         "width": 640
       },
-      "landscapeUrl": "",
-      "metadataHash": "114f6a9a8a4f55a3b83ad316eff1e7390be657439fe837c4d0ae1e6e674c9552",
+      "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/mwkhang-the-mask-et00526298-1794820801.jpg",
+      "metadataHash": "7698ea88c736779f3c8e39b39965198517070566dd2b952c1d252d096cb2c314",
       "moviesdbCode": "ET00526298",
       "name": "Mwkhang The Mask",
       "poster": {
@@ -92248,21 +92280,21 @@
       "slug": "ready-or-not-2-here-i-come"
     },
     "reality": {
-      "bmsCode": null,
+      "bmsCode": "ET00526620",
       "landscape": {
-        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526620-xh",
         "file": "landscape-poster.jpg",
         "height": 360,
-        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526620-xhsvrbcuqn-portrait.jpg",
-        "quality": 68,
-        "size": 20368,
-        "sizeKB": 19.89,
-        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526620-xhsvrbcuqn-portrait.jpg",
-        "type": "poster-bars",
+        "quality": 40,
+        "resolvedUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/reality-et00526620-1797247990.jpg",
+        "size": 20215,
+        "sizeKB": 19.74,
+        "sourceHash": "a2a5b8fd59c0cbc6d862f9e0830899ed7dd54b640901ccf327cc03c01860237d",
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/reality-et00526620-1797247990.jpg",
+        "type": "original",
         "width": 640
       },
-      "landscapeUrl": "",
-      "metadataHash": "8c50d3dea5dfb7dc290e05de4edcee18e20a229c2f555e4fdc07ef208d216f02",
+      "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/reality-et00526620-1797247990.jpg",
+      "metadataHash": "6dd947c78cc83246cb945ce436ad247b1ea47406da0b571a75d8537291cfaa28",
       "moviesdbCode": "ET00526620",
       "name": "Reality",
       "poster": {
@@ -108057,21 +108089,21 @@
       "slug": "thadai-athai-udai"
     },
     "thagappan": {
-      "bmsCode": null,
+      "bmsCode": "ET00523871",
       "landscape": {
-        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00523871-kd",
         "file": "landscape-poster.jpg",
         "height": 360,
-        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00523871-kdhtmbvmzc-portrait.jpg",
-        "quality": 75,
-        "size": 20440,
-        "sizeKB": 19.96,
-        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00523871-kdhtmbvmzc-portrait.jpg",
-        "type": "poster-bars",
+        "quality": 28,
+        "resolvedUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/thagappan-et00523871-1792934109.jpg",
+        "size": 20284,
+        "sizeKB": 19.81,
+        "sourceHash": "0c018fff146ee6a5a649100f8c794c5a6fa28458a13c76132b47bd8f8dca1702",
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/thagappan-et00523871-1792934109.jpg",
+        "type": "original",
         "width": 640
       },
-      "landscapeUrl": "",
-      "metadataHash": "36aa7613de90ddb63163a18198ea2c5f6cc3b898d768654a1bb092cd937f6510",
+      "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/thagappan-et00523871-1792934109.jpg",
+      "metadataHash": "e678f79179454037f34242fa71c74a138d8a7b9d50fbfa3dec20e14c10776cef",
       "moviesdbCode": "ET00523871",
       "name": "Thagappan",
       "poster": {

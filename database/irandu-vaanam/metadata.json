@@ -1,16 +1,20 @@
 {
   "codes": {
+    "bms": "ET00518849",
     "moviesdb": "ET00518849"
   },
-  "duration": null,
-  "genres": [],
+  "duration": "2 hrs 38 mins",
+  "genres": [
+    "Drama",
+    "Romantic"
+  ],
   "images": {
     "landscape": {
-      "derived": true,
+      "derived": false,
       "file": "landscape-poster.jpg",
       "height": 360,
-      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00518849-ntvjjukecs-portrait.jpg",
-      "type": "poster-bars",
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/irandu-vaanan-et00518849-1790241926.jpg",
+      "type": "original",
       "width": 640
     },
     "poster": {
@@ -23,7 +27,7 @@
   },
   "languages": [],
   "name": "Irandu Vaanam",
-  "rating": null,
+  "rating": "UA13",
   "releaseDate": "2026-12-25",
   "slug": "irandu-vaanam",
   "version": 1
