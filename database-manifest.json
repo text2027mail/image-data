@@ -14200,33 +14200,33 @@
     "beparwah": {
       "bmsCode": null,
       "landscape": {
-        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00524206-bx",
+        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00524206-ag",
         "file": "landscape-poster.jpg",
         "height": 360,
-        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00524206-bxmwchhjjr-portrait.jpg",
-        "quality": 70,
-        "size": 20284,
-        "sizeKB": 19.81,
-        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00524206-bxmwchhjjr-portrait.jpg",
+        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00524206-agmpywznzd-portrait.jpg",
+        "quality": 83,
+        "size": 20113,
+        "sizeKB": 19.64,
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00524206-agmpywznzd-portrait.jpg",
         "type": "poster-bars",
         "width": 640
       },
       "landscapeUrl": "",
-      "metadataHash": "5a90ed89c79d20b88b9c1d6f616f6a38191aada422610a143eb3c7fd3349b761",
+      "metadataHash": "ea9795713824463f3939569d054b07c5a4bcb39b385936f75b8b1e18507eb141",
       "moviesdbCode": "ET00524206",
       "name": "Beparwah",
       "poster": {
         "file": "poster.jpg",
-        "height": 540,
-        "quality": 30,
-        "size": 20385,
-        "sizeKB": 19.91,
-        "sourceHash": "6496b2aa8f716dd1fba48c9a6cacb43e95365d954c4c9a4eb57b2a39d6f622d2",
-        "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00524206-bxmwchhjjr-portrait.jpg",
+        "height": 600,
+        "quality": 43,
+        "size": 20091,
+        "sizeKB": 19.62,
+        "sourceHash": "40e8cb6f7176e7a5a51a6df692473dd9e91f1db2eb91df8d5f2648d0ea9137fb",
+        "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00524206-agmpywznzd-portrait.jpg",
         "type": "original",
-        "width": 360
+        "width": 400
       },
-      "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00524206-bxmwchhjjr-portrait.jpg",
+      "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00524206-agmpywznzd-portrait.jpg",
       "slug": "beparwah"
     },
     "beporoya": {
@@ -19299,6 +19299,38 @@
       },
       "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/bullet-train-et00323863-1728384725.jpg",
       "slug": "bullet-train"
+    },
+    "bunker": {
+      "bmsCode": null,
+      "landscape": {
+        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526724-pp",
+        "file": "landscape-poster.jpg",
+        "height": 360,
+        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526724-ppxzuvzjpg-portrait.jpg",
+        "quality": 87,
+        "size": 20281,
+        "sizeKB": 19.81,
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526724-ppxzuvzjpg-portrait.jpg",
+        "type": "poster-bars",
+        "width": 640
+      },
+      "landscapeUrl": "",
+      "metadataHash": "0ba2b158cee8f0830c7ef4d115f0e0b56b13428e2dc9ed449242994fa3ac7727",
+      "moviesdbCode": "ET00526724",
+      "name": "Bunker",
+      "poster": {
+        "file": "poster.jpg",
+        "height": 600,
+        "quality": 55,
+        "size": 20244,
+        "sizeKB": 19.77,
+        "sourceHash": "5d0d50a53360e9f95b592f9bee3b6445e4ae70321974af17648f270346c1f1ee",
+        "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526724-ppxzuvzjpg-portrait.jpg",
+        "type": "original",
+        "width": 400
+      },
+      "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526724-ppxzuvzjpg-portrait.jpg",
+      "slug": "bunker"
     },
     "businessman": {
       "bmsCode": "_t_businessman",
@@ -62580,6 +62612,38 @@
       "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/lord-curzon-ki-haveli-et00393565-1758528663.jpg",
       "slug": "lord-curzon-ki-haveli"
     },
+    "lords-of-war": {
+      "bmsCode": null,
+      "landscape": {
+        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526725-kz",
+        "file": "landscape-poster.jpg",
+        "height": 360,
+        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526725-kzkzpqzhfv-portrait.jpg",
+        "quality": 82,
+        "size": 20056,
+        "sizeKB": 19.59,
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526725-kzkzpqzhfv-portrait.jpg",
+        "type": "poster-bars",
+        "width": 640
+      },
+      "landscapeUrl": "",
+      "metadataHash": "858551bd84632d5d065b0fefbdb1b7598ba2004c0bb199ef1831ea5baa49e1a5",
+      "moviesdbCode": "ET00526725",
+      "name": "Lords of War",
+      "poster": {
+        "file": "poster.jpg",
+        "height": 600,
+        "quality": 42,
+        "size": 20319,
+        "sizeKB": 19.84,
+        "sourceHash": "0161b9bb951d74900940818d826e261375fc14df5b3dfaa1d6545073f2843843",
+        "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526725-kzkzpqzhfv-portrait.jpg",
+        "type": "original",
+        "width": 400
+      },
+      "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526725-kzkzpqzhfv-portrait.jpg",
+      "slug": "lords-of-war"
+    },
     "lost-in-fear-ride-in-the-mines-tomb-of-pharaoh-1-7d": {
       "bmsCode": "_t_lostinfearrideintheminestombofpharaoh1",
       "landscape": {
@@ -79753,6 +79817,38 @@
       "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00470042-jwzmfmbzja-portrait.jpg",
       "slug": "ondimuniyum-nallapadanum"
     },
+    "ondu-mara-mooru-kombegalu": {
+      "bmsCode": null,
+      "landscape": {
+        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526735-jw",
+        "file": "landscape-poster.jpg",
+        "height": 360,
+        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526735-jwurbwkrez-portrait.jpg",
+        "quality": 61,
+        "size": 20237,
+        "sizeKB": 19.76,
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526735-jwurbwkrez-portrait.jpg",
+        "type": "poster-bars",
+        "width": 640
+      },
+      "landscapeUrl": "",
+      "metadataHash": "b5194d881a27ec6d8cf4b59b0e6ec43d31c7c53076a42c905e4b05906ecede2f",
+      "moviesdbCode": "ET00526735",
+      "name": "Ondu Mara Mooru Kombegalu",
+      "poster": {
+        "file": "poster.jpg",
+        "height": 486,
+        "quality": 29,
+        "size": 20045,
+        "sizeKB": 19.58,
+        "sourceHash": "3e9c6de0c74dfc7a1aea7cbf5ef854df21ea5a74d82268d546ce1bfce11774a6",
+        "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526735-jwurbwkrez-portrait.jpg",
+        "type": "original",
+        "width": 324
+      },
+      "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526735-jwurbwkrez-portrait.jpg",
+      "slug": "ondu-mara-mooru-kombegalu"
+    },
     "one-4": {
       "bmsCode": "_t_one4",
       "landscape": {
@@ -82344,33 +82440,33 @@
     "papitaicha-daba": {
       "bmsCode": null,
       "landscape": {
-        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526712-sv",
+        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526712-tu",
         "file": "landscape-poster.jpg",
         "height": 360,
-        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526712-sveayazacm-portrait.jpg",
-        "quality": 55,
-        "size": 20306,
-        "sizeKB": 19.83,
-        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526712-sveayazacm-portrait.jpg",
+        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526712-tuhrgqhjas-portrait.jpg",
+        "quality": 57,
+        "size": 20435,
+        "sizeKB": 19.96,
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526712-tuhrgqhjas-portrait.jpg",
         "type": "poster-bars",
         "width": 640
       },
       "landscapeUrl": "",
-      "metadataHash": "f5a176b893581713693be23f9957b3317e3e72ebc2a7ed2601d4666230b9105b",
+      "metadataHash": "529c13b6eb952c18621ee40aabcd5f2745884c78aa06b7eca2f9dc0db34eea83",
       "moviesdbCode": "ET00526712",
       "name": "Papitaicha Daba",
       "poster": {
         "file": "poster.jpg",
         "height": 486,
-        "quality": 26,
-        "size": 20365,
-        "sizeKB": 19.89,
-        "sourceHash": "1c9a6173e09c6992a8568da9899b248bdececbad04d7c5c02ec2276c305692ac",
-        "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526712-sveayazacm-portrait.jpg",
+        "quality": 27,
+        "size": 20026,
+        "sizeKB": 19.56,
+        "sourceHash": "528d3da856debf76a2080624e7fba4f3acd43a3b38ab16e767ebd3d70cde98b7",
+        "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526712-tuhrgqhjas-portrait.jpg",
         "type": "original",
         "width": 324
       },
-      "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526712-sveayazacm-portrait.jpg",
+      "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526712-tuhrgqhjas-portrait.jpg",
       "slug": "papitaicha-daba"
     },
     "pappa-mara-wonderful": {
@@ -111694,6 +111790,38 @@
       },
       "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00361556-wvcglxzgpg-portrait.jpg",
       "slug": "the-last-voyage-of-the-demeter"
+    },
+    "the-legend-of-zelda": {
+      "bmsCode": null,
+      "landscape": {
+        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526728-zm",
+        "file": "landscape-poster.jpg",
+        "height": 360,
+        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526728-zmbcyzqwsq-portrait.jpg",
+        "quality": 70,
+        "size": 20440,
+        "sizeKB": 19.96,
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526728-zmbcyzqwsq-portrait.jpg",
+        "type": "poster-bars",
+        "width": 640
+      },
+      "landscapeUrl": "",
+      "metadataHash": "42c40fcd93415356e6bbd94b80b4749cec9349226ce20e765fc1a1e292bc6ec5",
+      "moviesdbCode": "ET00526728",
+      "name": "The Legend of Zelda",
+      "poster": {
+        "file": "poster.jpg",
+        "height": 540,
+        "quality": 27,
+        "size": 19999,
+        "sizeKB": 19.53,
+        "sourceHash": "190cec5ac5b66fc58400472e3c2a45bbfd7d16b2e64cc2d04d1d8cca08f79968",
+        "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526728-zmbcyzqwsq-portrait.jpg",
+        "type": "original",
+        "width": 360
+      },
+      "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526728-zmbcyzqwsq-portrait.jpg",
+      "slug": "the-legend-of-zelda"
     },
     "the-life-of-chuck": {
       "bmsCode": "_t_thelifeofchuck",
