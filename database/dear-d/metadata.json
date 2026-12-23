@@ -25,7 +25,9 @@
       "width": 400
     }
   },
-  "languages": [],
+  "languages": [
+    "Bengali"
+  ],
   "name": "Dear D",
   "rating": "UA16",
   "releaseDate": "2026-12-11",

@@ -25,7 +25,9 @@
       "width": 400
     }
   },
-  "languages": [],
+  "languages": [
+    "Tamil"
+  ],
   "name": "Cheranaattu Yaanai Thantham",
   "rating": "A",
   "releaseDate": "2026-12-11",

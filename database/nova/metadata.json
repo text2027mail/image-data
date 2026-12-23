@@ -27,7 +27,9 @@
       "width": 400
     }
   },
-  "languages": [],
+  "languages": [
+    "Tamil"
+  ],
   "name": "Nova",
   "rating": "UA16",
   "releaseDate": "2026-12-11",

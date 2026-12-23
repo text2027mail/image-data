@@ -25,7 +25,9 @@
       "width": 400
     }
   },
-  "languages": [],
+  "languages": [
+    "English"
+  ],
   "name": "Club Kid",
   "rating": "A",
   "releaseDate": "2026-12-11",

@@ -430,7 +430,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/1st-love-guru-et00525768-1797154628.jpg",
-      "metadataHash": "d4ff07cd69fbb7870e1f1e0e07da72ca853923c76f94b0d32785f34fef95ce5e",
+      "metadataHash": "b1751c5801efa8c4be7c13abb17d1843f0cf7fbc926556b93d1b590e9d4749ce",
       "moviesdbCode": "ET00525768",
       "name": "1st Love Guru",
       "poster": {
@@ -1577,7 +1577,7 @@
         "width": 518
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/606-et00526297-1794801959.jpg",
-      "metadataHash": "0d32704111d09b379849c4db2931c83ea04e691502b78401ba67973369cd79d4",
+      "metadataHash": "eb3afaee85ab85b067b2d5cae96a5c8d79528648849d896247c2cb561b350121",
       "moviesdbCode": "ET00526297",
       "name": "606",
       "poster": {
@@ -2297,7 +2297,7 @@
       "slug": "aa-ammayi-gurinchi-meeku-cheppali"
     },
     "aadarsha-kutumbam-house-no-47-ak-47": {
-      "bmsCode": "_t_aadarshakutumbamhouseno47",
+      "bmsCode": "ET00475942",
       "landscape": {
         "file": "landscape-poster.jpg",
         "height": 324,
@@ -2311,7 +2311,7 @@
         "width": 576
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/aadarsha-kutumbam-house-no-47-ak-47-et00475942-1790590991.jpg",
-      "metadataHash": "f1b712998a3803ecf560d91ad7f1d0ba03d21c26afba2f474adef79f37152ff6",
+      "metadataHash": "bdc98961bac74c3d2c721ad87321745102d4f38966d9fda9efa9f9102c9e3f99",
       "moviesdbCode": "ET00475942",
       "name": "Aadarsha Kutumbam House No: 47 (AK 47)",
       "poster": {
@@ -2950,7 +2950,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/aalor-disha-et00399856-1717052702.jpg",
-      "metadataHash": "90b2909967b6ba74572c8f4a3073735cbb2d0225043040018aeb533d20401da8",
+      "metadataHash": "ebc7e27265a1ea2de47e19177678aa7d42042f2d6cdcafe34975838f79eecd9e",
       "moviesdbCode": null,
       "name": "Aalor Disha",
       "poster": {
@@ -2968,7 +2968,7 @@
       "slug": "aalor-disha"
     },
     "aalwar": {
-      "bmsCode": "_t_aalwar",
+      "bmsCode": "ET00496904",
       "landscape": {
         "file": "landscape-poster.jpg",
         "height": 360,
@@ -2982,7 +2982,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/aalwar-et00496904-1777278926.jpg",
-      "metadataHash": "702b210fd88481b710d185d691eff9f7c045e13a0253072bff78b807d5f909ac",
+      "metadataHash": "2ddd4e1917592a6a2877534e15653f510f882b52615159dbcfabe4853b764f03",
       "moviesdbCode": null,
       "name": "Aalwar",
       "poster": {
@@ -3128,7 +3128,7 @@
       "slug": "aankhein"
     },
     "aankhen-1993": {
-      "bmsCode": "_t_aankhen",
+      "bmsCode": "ET00001167",
       "landscape": {
         "file": "landscape-poster.jpg",
         "height": 360,
@@ -3142,7 +3142,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/aankhen-et00303863-23-01-2021-07-55-59.jpg",
-      "metadataHash": "c0c4643208da169b70810b6f17b3ade3e26a72297b1461e682936b9b08ba5692",
+      "metadataHash": "c368bec9304f0be1aad43cc5275a3a88a3539e16a2f6239b79fb55df2942fecf",
       "moviesdbCode": null,
       "name": "Aankhen (1993)",
       "poster": {
@@ -4066,7 +4066,7 @@
         "width": 518
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/abeer-et00526421-1796110732.jpg",
-      "metadataHash": "013a4e03b5b1f23864c24a339307c6c338fa8f7d70d08fed26210c841eeac153",
+      "metadataHash": "f7e825eaf2f8c921b9ffc0dec0eb0b2fca87001f2d931387900577377787a03a",
       "moviesdbCode": "ET00526421",
       "name": "Abeer",
       "poster": {
@@ -4832,7 +4832,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/adurs-et00004040-10-11-2020-04-54-13.jpg",
-      "metadataHash": "d26938863765387ff8af450cb73971a7ff4d93c0d54f2a2136cb89319c1a80a7",
+      "metadataHash": "0b9724f068690bfeae9df93322382b094be921b2065de38c2fde9afe584bf6e9",
       "moviesdbCode": null,
       "name": "Adurs",
       "poster": {
@@ -4850,7 +4850,7 @@
       "slug": "adurs"
     },
     "adventure-of-iceberg-7d-combo": {
-      "bmsCode": "_t_adventureoficeberg7dcombo",
+      "bmsCode": "ET00448286",
       "landscape": {
         "file": "landscape-poster.jpg",
         "height": 360,
@@ -4864,7 +4864,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/adventure-of-iceberg--combo-et00448286-1748863081.jpg",
-      "metadataHash": "1b3bbf24d59030fd2cfcf040d75a68fb41b4bafcd54d02cb5374872a0221e8d0",
+      "metadataHash": "5ca0b9f1827f636e99d224dfffba6196a86369dc59ea5a2b91a302e486d07ec2",
       "moviesdbCode": null,
       "name": "Adventure of Iceberg 7D - Combo",
       "poster": {
@@ -4882,7 +4882,7 @@
       "slug": "adventure-of-iceberg-7d-combo"
     },
     "adventure-of-jetcat-7d-combo": {
-      "bmsCode": "_t_adventureofjetcat7dcombo",
+      "bmsCode": "ET00448287",
       "landscape": {
         "file": "landscape-poster.jpg",
         "height": 360,
@@ -4896,7 +4896,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/adventure-of-jetcat--combo-et00448287-1748863411.jpg",
-      "metadataHash": "b5ef88144ac1c73991f46415b18f19452dfef42c89464abb85de5146679e1fff",
+      "metadataHash": "428b620e13333b87a54df3023f6a0a888dc9fe25e694d30e1de856d8a8ff01e3",
       "moviesdbCode": null,
       "name": "Adventure of Jetcat 7D - Combo",
       "poster": {
@@ -6650,7 +6650,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/amba-et00514117-1795518025.jpg",
-      "metadataHash": "19c281bfa60de85b82f955aacb495072ff63feaa83a7a6dd51cd158cd26b7e30",
+      "metadataHash": "64b21cbd24e879f1b89796252cc7b268d9446b72eecad0bfe389bae42c51c41c",
       "moviesdbCode": "ET00514117",
       "name": "Amba",
       "poster": {
@@ -6809,7 +6809,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/america-aavi-et00526589-1796811242.jpg",
-      "metadataHash": "f0ee9d316b3c04ee0a691bcab7e2160be8a2ee7a50ab8a3c9a230b2a00ff063d",
+      "metadataHash": "7af8cc84d0d5a5c9ac427df32e6e173faaf7169db1d88f87adaa8fb491be10c4",
       "moviesdbCode": "ET00526589",
       "name": "America Aavi",
       "poster": {
@@ -7337,7 +7337,7 @@
       "slug": "ananthan-kaadu"
     },
     "ananthapayana": {
-      "bmsCode": "_t_ananthapayana",
+      "bmsCode": "ET00526197",
       "landscape": {
         "file": "landscape-poster.jpg",
         "height": 360,
@@ -7351,7 +7351,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/ananthapayana-et00526197-1794465125.jpg",
-      "metadataHash": "1ef73291e4f23bfc1cef5a5102390637f8a007cfbf50d6d4aef1e0e99f95bf9c",
+      "metadataHash": "0af7a8b13e39650e58472d0ee0b1bbca343917661edc3db44c4bbf4bb0692eb3",
       "moviesdbCode": null,
       "name": "Ananthapayana",
       "poster": {
@@ -8213,7 +8213,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/anna-from-mexico-et00524961-1793602468.jpg",
-      "metadataHash": "784214c9fd022d58da7dc0fc7832e405cfb52b6ba4a4e9c6eadcf23e2caae970",
+      "metadataHash": "15bcd5d47c0b7e3711dd88e0441c2d302776fdbeb1d18cac5659ec63dc33c35a",
       "moviesdbCode": "ET00524961",
       "name": "Anna From Mexico",
       "poster": {
@@ -8294,7 +8294,7 @@
       "slug": "annagaru-vostaru"
     },
     "annamalai": {
-      "bmsCode": "_t_annamalai",
+      "bmsCode": "ET00001395",
       "landscape": {
         "file": "landscape-poster.jpg",
         "height": 360,
@@ -8308,7 +8308,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/annamalai-et00001395-1764654134.jpg",
-      "metadataHash": "6af0a3d782582698523116f595fa2fa88ca6917990698bca7cbaae7ad4f98eeb",
+      "metadataHash": "0a30ffe61e7826913aae9aace2c4556ea602ebfcacb5ba06b09d484732331782",
       "moviesdbCode": null,
       "name": "Annamalai",
       "poster": {
@@ -9423,7 +9423,7 @@
         "width": 576
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/arikomban-et00526546-1796456837.jpg",
-      "metadataHash": "923ff63f2cfb41b3c2b2e169b12bb5e2c4eb9b6206a9032d59adc6be8229a4b7",
+      "metadataHash": "9606f4798825414007f1f3f31a77bb07e00a1ccc51ea0812bc1e4426541df07d",
       "moviesdbCode": "ET00526546",
       "name": "Arikomban",
       "poster": {
@@ -9487,7 +9487,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/arivu-et00526280-1794569873.jpg",
-      "metadataHash": "24bfd6a65b7c96158eec14d87939532c0efb3101a77f50d7adf7bc564cbd4e63",
+      "metadataHash": "877b744c01c45c6ca33587a9ec8512ee2de127ceee334c821d072a8ca8859062",
       "moviesdbCode": "ET00526280",
       "name": "Arivu",
       "poster": {
@@ -10349,7 +10349,7 @@
         "width": 576
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/athimanoharam-et00524933-1793598992.jpg",
-      "metadataHash": "a2556b68e0e67aed2d7a0079623803066f157ceb99f03183357e2b242a359e43",
+      "metadataHash": "52594a0b8783fba89ea2def55a81c1a6999b58d883f316492d8303ef2886b382",
       "moviesdbCode": "ET00524933",
       "name": "Athimanoharam",
       "poster": {
@@ -11051,7 +11051,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/avengers-doomsday-et00526315-1794833362.jpg",
-      "metadataHash": "635c9ce144dab9d2691c3f1820972fc172a4c290eb7a0f45f4715f702789b02c",
+      "metadataHash": "d747f07447222eb4c1b9317874e8d3bbabe693a40446ebcd32d4d9b6191beb78",
       "moviesdbCode": "ET00439706",
       "name": "Avengers: Doomsday",
       "poster": {
@@ -11292,7 +11292,7 @@
       "slug": "awaara-2010"
     },
     "awarapan-2": {
-      "bmsCode": "_t_awarapan2",
+      "bmsCode": "ET00439318",
       "landscape": {
         "fallbackReason": "explicit-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/awarapan-2-et",
         "file": "landscape-poster.jpg",
@@ -11306,7 +11306,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/awarapan-2-et00439318-1742820179.jpg",
-      "metadataHash": "639f4aff4b5b15e8962eabdeb16ca7319631799a583cf5b4f3a575e939f1ccf3",
+      "metadataHash": "443f84c0864923f0100452dc24ff50c2e88a183329f845b6f48c173b7ebb7630",
       "moviesdbCode": "ET00439318",
       "name": "Awarapan 2",
       "poster": {
@@ -13222,7 +13222,7 @@
         "width": 576
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/band-of-brothers-et00526399-1795331255.jpg",
-      "metadataHash": "35d8a91c3a43c75ee5fef8c59225da92bd29649f40725bbb71bc378e2786699c",
+      "metadataHash": "2447df6549421b0b6922c1b1fab37aac93650ae746d75d8ef08dc442a2b06a65",
       "moviesdbCode": "ET00526399",
       "name": "Band of Brothers",
       "poster": {
@@ -13446,7 +13446,7 @@
         "width": 576
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/bapu-no-aasaro-et00526543-1796383180.jpg",
-      "metadataHash": "2b9c0d6c2b93b1da4898454738574cf7816b1f245213d5ba85db6bcccfa80a66",
+      "metadataHash": "fbf5c4cf2a998b2cac99c8d1cad127d6bc16ecbac765b8333e60b9b4d7276afc",
       "moviesdbCode": "ET00526543",
       "name": "Bapu No Aasaro",
       "poster": {
@@ -16092,7 +16092,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/bhootham-praytham-et00479426-1793086248.jpg",
-      "metadataHash": "1168ce3ee308a0d87f99bda5ac10b4a79e96a9038f5d823801b337e570694b7c",
+      "metadataHash": "bf26495c7b396925663f83e521a703b97e084af17c44c24f540f3edfd4fec90d",
       "moviesdbCode": "ET00479426",
       "name": "Bhootham Praytham",
       "poster": {
@@ -16539,7 +16539,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/bike-ambulance-dada-et00503238-1797754027.jpg",
-      "metadataHash": "11b1b7ed361657543063b69e449ba123501a6e2dbdaa881edf3ddc720c5a7384",
+      "metadataHash": "867e612cb8d19ee5574c8e53a80c0a5c70f1a2e8e4a29ddd0c412350739d0800",
       "moviesdbCode": "ET00503238",
       "name": "Bike Ambulance Dada",
       "poster": {
@@ -17706,7 +17706,7 @@
       "slug": "bmw"
     },
     "bohurupi-the-golden-daku": {
-      "bmsCode": "_t_bohurupithegoldendaku",
+      "bmsCode": "ET00487673",
       "landscape": {
         "file": "landscape-poster.jpg",
         "height": 360,
@@ -17720,7 +17720,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/bohurupi-the-golden-daku-et00487673-1791464565.jpg",
-      "metadataHash": "4e89fdb7754e299680aa24349b8bf687d26a94165eb1fa73006b4f82db8f4e0d",
+      "metadataHash": "81ab48bb3e9f4436040d4dc6ed402048593b9451505dd3e64ccf8aac09d03e5b",
       "moviesdbCode": "ET00487673",
       "name": "Bohurupi: The Golden Daku",
       "poster": {
@@ -17834,7 +17834,7 @@
       "slug": "bol-bol-rani"
     },
     "bol-radha-bol": {
-      "bmsCode": "_t_bolradhabol",
+      "bmsCode": "ET00343849",
       "landscape": {
         "file": "landscape-poster.jpg",
         "height": 360,
@@ -17848,7 +17848,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/bol-radha-bol-et00343849-1667471296.jpg",
-      "metadataHash": "6e4cef77f706550320d109451dca4355d08d55df8940d3513d03d73e17746e22",
+      "metadataHash": "9d597a476086e0139ee6a0203d1b1a22c04f046df19db20966ebfa7a884c8cb9",
       "moviesdbCode": null,
       "name": "Bol Radha Bol",
       "poster": {
@@ -19093,7 +19093,7 @@
         "width": 576
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/bts-world-tour-arirang-in-jakarta-live-viewing-et00526610-1796981785.jpg",
-      "metadataHash": "d57b2bfb2f17e4d69b193852d595d68458ba9ab7160cea4acafffc0e87805316",
+      "metadataHash": "be141b4cacc0c81f7b4e0d556a9990008f1b522b287e1dda5bef231babb76c92",
       "moviesdbCode": "ET00526610",
       "name": "BTS World Tour 'Arirang' in Jakarta: Live Viewing",
       "poster": {
@@ -21454,7 +21454,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/cheranaattu-yaanai-thantham-et00526556-1796621333.jpg",
-      "metadataHash": "12dc78dbacb80e5424b329bac2edca1d1c658097258046290bfa95ca45439bce",
+      "metadataHash": "7dfeca7e07168ca2bd54c637f5f1dd4681e62b1667d9ac6719cb20d050334851",
       "moviesdbCode": "ET00526556",
       "name": "Cheranaattu Yaanai Thantham",
       "poster": {
@@ -22764,7 +22764,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/club-kid-et00526461-1795765012.jpg",
-      "metadataHash": "dd399f816743782ae89c5df48edf2ce123ad18665a48b1f99174a10be30e4125",
+      "metadataHash": "39ab4e5e2c7bec1fd9d4602e35725a4b528c211fcb0f2b6ccee603fe535eaba9",
       "moviesdbCode": "ET00526461",
       "name": "Club Kid",
       "poster": {
@@ -23212,7 +23212,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/columbus-et00526511-1796202302.jpg",
-      "metadataHash": "d5f5c672d4b160bb9a1c5fa3259f08e368a81e331c74f1c65b98a3e868febe28",
+      "metadataHash": "f53920f63297cc07c79bf0047210f0f7c18d69099d46d6b4c19be8e9bce2108e",
       "moviesdbCode": "ET00526511",
       "name": "Columbus",
       "poster": {
@@ -24202,7 +24202,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/dada-et00519984-1790747776.jpg",
-      "metadataHash": "54fa3e2cc51a80149ec8e9c0d222de7fca01e52d525f279d2c85a6a64a577edf",
+      "metadataHash": "7bf2ff2f3e5c3ac15ceb8c30f5fa37a53cf0a3757bc86b7bd96fb929aba609bf",
       "moviesdbCode": "ET00519984",
       "name": "Dada",
       "poster": {
@@ -26215,7 +26215,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/dear-d-et00422203-1733137893.jpg",
-      "metadataHash": "bdeda94a147f79f7ed40c7e5aa59a75a6bf66332b3d8d0a6794c9062d4ed5dba",
+      "metadataHash": "08bc87a2a031f73a072e9a9b0f0bf74b80533f1844299090059e76f56b90dab9",
       "moviesdbCode": "ET00422203",
       "name": "Dear D",
       "poster": {
@@ -26695,7 +26695,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/deluxe-et00526553-1796557591.jpg",
-      "metadataHash": "695337fd10919ee1590e6c69223877faf3705228ef010af335408ba0292a11d3",
+      "metadataHash": "3b20a3c7b8d6b3b21d2f60837a600e925a6d4e8989c35d03b86fea5dac4d6c1b",
       "moviesdbCode": "ET00526553",
       "name": "Deluxe",
       "poster": {
@@ -27685,7 +27685,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/devi-vigyanam-et00524872-1793602790.jpg",
-      "metadataHash": "12cac3ed7ab494ca5fd7d68eccb1e98ae3be87ee34bb84f2931b438d5d078b38",
+      "metadataHash": "77eeed905ab8f0bf318b44e27dc52f9f235f957758a05fa76a760672a4caab27",
       "moviesdbCode": "ET00524872",
       "name": "Devi Vigyanam",
       "poster": {
@@ -29398,7 +29398,7 @@
       "slug": "dilmaar"
     },
     "dilwale-dulhania-le-jayenge": {
-      "bmsCode": "_t_dilwaledulhanialejayenge",
+      "bmsCode": "ET00000652",
       "landscape": {
         "file": "landscape-poster.jpg",
         "height": 360,
@@ -29412,7 +29412,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/dilwale-dulhania-le-jayenge-et00000652-1685508478.jpg",
-      "metadataHash": "6ecc0f2a2e700493bf85d71ab2a2e5d110419febb41722e30b1108ba50abf452",
+      "metadataHash": "eb2fa788c4d08547d905237e57c953151fb6d80e35208a365f7544a0f350da6a",
       "moviesdbCode": null,
       "name": "Dilwale Dulhania Le Jayenge",
       "poster": {
@@ -31285,7 +31285,7 @@
       "slug": "dulha-babu"
     },
     "dulhaniya-le-aaeegi": {
-      "bmsCode": "_t_dulhaniyaleaaeegi",
+      "bmsCode": "ET00493378",
       "landscape": {
         "fallbackReason": "explicit-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/dulhaniya-le-",
         "file": "landscape-poster.jpg",
@@ -31299,7 +31299,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/dulhaniya-le-aaeegi-et00493378-1783319220.jpg",
-      "metadataHash": "225fea966310e6e47ae0b64731da056d86476adbcf85caea29ba733989f29d1e",
+      "metadataHash": "b35528be53bf61ba405343e4908e1aef639f79e66d00a02085d84f69a0176d7f",
       "moviesdbCode": "ET00493378",
       "name": "Dulhaniya Le Aaeegi",
       "poster": {
@@ -31395,7 +31395,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/dune-et00316559-20-10-2021-09-57-54.jpg",
-      "metadataHash": "3f413bd2709b47e751511eb76092db6fed251d835191ef09ad67ec94161a24dd",
+      "metadataHash": "343f79cc483db34ab50304934850853ef700bfcce45bef75560b5eac38358436",
       "moviesdbCode": null,
       "name": "Dune",
       "poster": {
@@ -33377,7 +33377,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/exam-et00525335-1796285280.jpg",
-      "metadataHash": "884cd669e171a20afe84a592cf2c5d6a4c33b0349278e976fc3b621c725846eb",
+      "metadataHash": "d43e4bd22f65aaccbca4759072e556e292b3eec537c5f95fdd23402e5b159c32",
       "moviesdbCode": "ET00525335",
       "name": "Exam",
       "poster": {
@@ -34015,7 +34015,7 @@
         "width": 640
       },
       "landscapeUrl": "",
-      "metadataHash": "2eb69ac175a41c8e6ec8f0f484ccdd1ce71d3fc9dd5dfb87690c64680c728a01",
+      "metadataHash": "e69deecb52871976b8d40ae44df7929766717fd509bf84b654f5de59cd0f2b4d",
       "moviesdbCode": "ET00467913",
       "name": "Fauzi",
       "poster": {
@@ -36090,7 +36090,7 @@
       "slug": "fuze"
     },
     "g-o-a-t": {
-      "bmsCode": "_t_goat",
+      "bmsCode": "ET00476213",
       "landscape": {
         "file": "landscape-poster.jpg",
         "height": 360,
@@ -36104,7 +36104,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/goat-et00487498-1771258823.jpg",
-      "metadataHash": "1ca21367705cc5998d109a8565964939dd56d8af94f1cec2cf399cb65fd102e3",
+      "metadataHash": "3616b5236b79ec75bc934b12c8dd061b538a68bd812684b1156a1949fe36bc9e",
       "moviesdbCode": "ET00476213",
       "name": "G.O.A.T",
       "poster": {
@@ -36519,7 +36519,7 @@
         "width": 640
       },
       "landscapeUrl": "",
-      "metadataHash": "4e9a27a4b1d2f6077382fec8774c553f12780e8a5f187fe841885cbee7867687",
+      "metadataHash": "1c4c715015aca697715b90400de9078a31c96439dcce18211b15d2c1891afa31",
       "moviesdbCode": "ET00526456",
       "name": "Gaddar",
       "poster": {
@@ -36822,7 +36822,7 @@
       "slug": "game-of-loans"
     },
     "game-over": {
-      "bmsCode": "_t_gameover",
+      "bmsCode": "ET00521409",
       "landscape": {
         "file": "landscape-poster.jpg",
         "height": 324,
@@ -36836,7 +36836,7 @@
         "width": 576
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/game-over-et00521409-1791442782.jpg",
-      "metadataHash": "6a4be983837dfd5206cd7a1c9bc4eafabfc80868a187611d33baab06c3a3e2ff",
+      "metadataHash": "1a4d5f4f6edc1d10062dc05af9121d4b0ea083c79bd0c7a6778c291a2247ffb3",
       "moviesdbCode": null,
       "name": "Game Over",
       "poster": {
@@ -37060,7 +37060,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/ganesh-dust-to-stardust-et00521927-1791965043.jpg",
-      "metadataHash": "b156d4999aaa4ea294025905abc128ec1321e5f39f4fad8e6a78f7e1b14270af",
+      "metadataHash": "42869f3f02f491afabc9f807d689baff2e53b1f788ea01fb12adfeb8657963d8",
       "moviesdbCode": "ET00521927",
       "name": "Ganesh: Dust to Stardust",
       "poster": {
@@ -37763,7 +37763,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/geng-gila-gila-et00526588-1796732526.jpg",
-      "metadataHash": "048870a4c5cdeff3244013f268360f15c6359de161d309d02ee9e2530492e0a2",
+      "metadataHash": "459461e46acefc094a8af4cdb5eaae2b178cfdfcdd2373b13fc4d9a577a1c299",
       "moviesdbCode": "ET00526588",
       "name": "Geng Gila Gila",
       "poster": {
@@ -37859,7 +37859,7 @@
         "width": 518
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/gentleman-tamil-et00118035-1796035957.jpg",
-      "metadataHash": "ce4f3978a4cdf78f19d4f5bb3f16fee12f5c8ba2e948ac8dbf405901f395ae00",
+      "metadataHash": "c6846da5fa96aa40f07f63ac64449cbd3bb7262ccd234f112e65c6f72b3eb52a",
       "moviesdbCode": null,
       "name": "Gentleman (Tamil)",
       "poster": {
@@ -38772,7 +38772,7 @@
       "slug": "global-citizen-festival"
     },
     "goat": {
-      "bmsCode": "_t_goat",
+      "bmsCode": "ET00476213",
       "landscape": {
         "file": "landscape-poster.jpg",
         "height": 360,
@@ -38786,7 +38786,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/goat-et00487498-1771258823.jpg",
-      "metadataHash": "2f224b05c48b244627663363babd0a8d2416220c82f852efbf59a356ef0176f1",
+      "metadataHash": "9222900d7d7676cae6df35403d9e1a7bd25848d2dc844707ab1a15037294fd8f",
       "moviesdbCode": "ET00469394",
       "name": "Goat",
       "poster": {
@@ -40764,7 +40764,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/gursheed-mohamad-singh-et00526482-1795946042.jpg",
-      "metadataHash": "f89f2d779382f2ed9a4da27b25670a2dba47faa30a5bf51376985f44f22732f7",
+      "metadataHash": "1a2d1db7de802c4803ee8120aa2ca1df8e753dbecfa5057952322819f1978d94",
       "moviesdbCode": "ET00526482",
       "name": "Gursheed Mohamad Singh",
       "poster": {
@@ -40796,7 +40796,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/guru-the-mentor-et00526598-1796809062.jpg",
-      "metadataHash": "b013dea9dbb7e0fe99e3a4ed95d85e80025b09f94e04bba14f21a8cbb135c44a",
+      "metadataHash": "bb3b5a7b166c728abc0908473f2c639d6656f4cc29321cb8d176e3cc2e1e770a",
       "moviesdbCode": null,
       "name": "Guru The Mentor",
       "poster": {
@@ -41404,7 +41404,7 @@
         "width": 576
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/haioi-dhaba-et00526568-1796646707.jpg",
-      "metadataHash": "ad6d545b12552252221d874d0450676a1912642fc4c803f3ad135fe6ec068e58",
+      "metadataHash": "c01c557c9c5e10291c3b732092ddc503a5e39326ff645de845bac3f50e1b82cc",
       "moviesdbCode": "ET00526568",
       "name": "Haioi Dhaba",
       "poster": {
@@ -41422,7 +41422,7 @@
       "slug": "haioi-dhaba"
     },
     "haiwaan": {
-      "bmsCode": "_t_haiwaan",
+      "bmsCode": "ET00506432",
       "landscape": {
         "file": "landscape-poster.jpg",
         "height": 360,
@@ -41436,7 +41436,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/haiwaan-et00506432-1788412070.jpg",
-      "metadataHash": "19b3936734196337cae69258acaac070b60fd0f711860124e1104b427b8cc92f",
+      "metadataHash": "2a7a0e634a5bdd12b829424956cd3b74355d430bdb734a5a86dd46ddd4763a6e",
       "moviesdbCode": "ET00506432",
       "name": "Haiwaan",
       "poster": {
@@ -44591,7 +44591,7 @@
         "width": 576
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/hubballi-hunters-et00526535-1796369660.jpg",
-      "metadataHash": "1d843addb5f87055ea2f56edc841e64de05e5df419cc6d7349db6613fdbbc976",
+      "metadataHash": "c239bb804bdbc94cb7c41ba8cd6cc9be1dd953248f77544832958a8675d172d9",
       "moviesdbCode": "ET00526535",
       "name": "Hubballi Hunters",
       "poster": {
@@ -45706,7 +45706,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/idupu-kayitham-et00526528-1796300439.jpg",
-      "metadataHash": "07edaf2dc2e10a34d9f5736a000058e49696c6fee459e8700ebb29e53886103e",
+      "metadataHash": "333594c39afa479061c0670188590a3bf6be3e95017504ef54a2223349158b26",
       "moviesdbCode": "ET00526528",
       "name": "Idupu Kayitham",
       "poster": {
@@ -48007,7 +48007,7 @@
         "width": 518
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/jaathakan-et00526661-1797314465.jpg",
-      "metadataHash": "06823ac75cecc02cb96f868194b3ab5c33b881874798c3c806abee879ba1a66e",
+      "metadataHash": "8a009d2895b88b019ad60942c6e934e4e096cb4e952d219dbfaf617f45a597a8",
       "moviesdbCode": "ET00526661",
       "name": "Jaathakan",
       "poster": {
@@ -49219,7 +49219,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/jannat-a-tale-of-destiny-et00526566-1796643490.jpg",
-      "metadataHash": "5f06eb1abf4f072282068603c5c773a74489bf4d60a974e6e444b12b27294531",
+      "metadataHash": "df04f4bdc13ecbf770d2caa65307905203c152df5a1eec75175da1cd4c34fb38",
       "moviesdbCode": "ET00526566",
       "name": "Jannat: A Tale of Destiny",
       "poster": {
@@ -51697,7 +51697,7 @@
       "slug": "jurassic-world-rebirth"
     },
     "just-married-com": {
-      "bmsCode": "_t_justmarriedcom",
+      "bmsCode": "ET00484290",
       "landscape": {
         "file": "landscape-poster.jpg",
         "height": 291,
@@ -51711,7 +51711,7 @@
         "width": 518
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/just-marriedcom-et00484290-1769832001.jpg",
-      "metadataHash": "2ff353f15e0a3ba5db01b5a5bc94c90ae258e1d0fa3fda38e8ffc7c54912acf8",
+      "metadataHash": "4c673c3094132ca063aed06ca3813a2814f1fffc70711990d2c87061d6e23fb6",
       "moviesdbCode": "ET00484290",
       "name": "Just Married.com",
       "poster": {
@@ -52080,7 +52080,7 @@
       "slug": "kaakaa"
     },
     "kaal-kothri-punjabi": {
-      "bmsCode": "_t_kaalkothri",
+      "bmsCode": "ET00524390",
       "landscape": {
         "file": "landscape-poster.jpg",
         "height": 324,
@@ -52094,7 +52094,7 @@
         "width": 576
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/kaal-kothri-punjabi-et00524390-1793187268.jpg",
-      "metadataHash": "acdb880c50d982bc27bb2fe91a80e8e9b1c3f5e3c568639545a61d17dbf9940f",
+      "metadataHash": "1392ee93b03c156adf9999c5aa5374c1fe75fa737a9ffddceb20bd6c50cb61f1",
       "moviesdbCode": "ET00524390",
       "name": "Kaal Kothri (Punjabi)",
       "poster": {
@@ -52766,7 +52766,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/kabhi-khushi-kabhi-gham-et00003004-30-08-2016-03-49-06.jpg",
-      "metadataHash": "93600216dca100b0f0c3289de7d2127197bc09fe51b69cb6c6f89921e6747774",
+      "metadataHash": "599eaeada855853b756c998aea528ebf710393d4fadc9573e1a1107907b1588a",
       "moviesdbCode": null,
       "name": "Kabhi Khushi Kabhie Gham",
       "poster": {
@@ -53071,7 +53071,7 @@
       "slug": "kaiju-no-8-mission-recon"
     },
     "kaik-to-kar": {
-      "bmsCode": "_t_kaiktokar",
+      "bmsCode": "ET00523413",
       "landscape": {
         "file": "landscape-poster.jpg",
         "height": 291,
@@ -53085,7 +53085,7 @@
         "width": 518
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/kaik-to-kar-et00523413-1792653880.jpg",
-      "metadataHash": "5392d35bad254e1c513404503185c0bcd6d40826bdbc48098e4aa9a9004a0f81",
+      "metadataHash": "f865174a96668decb8cb1eb7dd86dab357185c489c97095dbe4a82ff63a58904",
       "moviesdbCode": null,
       "name": "Kaik to Kar",
       "poster": {
@@ -53213,7 +53213,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/kakhandaki-sri-mahipati-dasaru-et00526436-1795620749.jpg",
-      "metadataHash": "d9b380f7d44da996ca118962f7fe21c0c2b558b200865067f6120a2d65e5a2e0",
+      "metadataHash": "17733ba5985278efe390983b9c68615b0f433db4db27559919ada2b2c46a2528",
       "moviesdbCode": null,
       "name": "Kakhandaki Sri Mahipati Dasaru",
       "poster": {
@@ -53692,7 +53692,7 @@
         "width": 576
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/kalyani-et00526545-1796450129.jpg",
-      "metadataHash": "d266d9c25915dbceb7b36dd13d60a242bebccefb314eb6a5728a9287e23591f1",
+      "metadataHash": "40b8d842c98c2eba11a224dd59e2b13da70f0aa2f7af796dae60ac92d2ccce4b",
       "moviesdbCode": "ET00526545",
       "name": "Kalyani",
       "poster": {
@@ -57428,7 +57428,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/king-et00455480-1797323665.jpg",
-      "metadataHash": "4c6a64512c110e1045621a99552fa5f73fc4cf135f847f75c3e91dc96be23ae3",
+      "metadataHash": "f800fa35a9e7846d91c73547cddded55bcea1ce5e77e848cdc0c9d53d3bddb6d",
       "moviesdbCode": "ET00455480",
       "name": "King",
       "poster": {
@@ -59408,7 +59408,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/kuruppinte-kuzhimaadam-et00526674-1797403849.jpg",
-      "metadataHash": "241853dd63c4dcea3a05a5cdb1d8fc1c34afbfd19a5bc572b73c97ce79232002",
+      "metadataHash": "f7ff3ac4283764fa8fe6ed8dda360640f90a8a30d9f1f2297801d346ed5f7133",
       "moviesdbCode": "ET00526674",
       "name": "Kuruppinte Kuzhimaadam",
       "poster": {
@@ -60456,7 +60456,7 @@
         "width": 518
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/lafange-ladke-et00526645-1797228253.jpg",
-      "metadataHash": "e7ded54e0670852231930a16e1ef4fe44a5544d601c2aac83f44ec1d991a2727",
+      "metadataHash": "053ea95aae3b38015b36386fd1da89d3ec9edf5b379c01dd981db112fe531ce4",
       "moviesdbCode": "ET00526645",
       "name": "Lafange Ladke",
       "poster": {
@@ -60488,7 +60488,7 @@
         "width": 640
       },
       "landscapeUrl": "",
-      "metadataHash": "5f3700cb2eafbb1d9170745f537e5ba873c387a7ed787624158ff64b05744e23",
+      "metadataHash": "2351f68559f24919a9a949864ae8c75880c6efd1e6df5687cefffe57bb73577f",
       "moviesdbCode": "ET00502509",
       "name": "Lag Ja Gale",
       "poster": {
@@ -61095,7 +61095,7 @@
         "width": 576
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/lanka-gada-et00526609-1796886179.jpg",
-      "metadataHash": "7f1ee3d205f70163c9f89e27d38619480bd450c4c1ec2183767b593ac9740dd5",
+      "metadataHash": "b0a4242b7b20856c6398a92f09b3ff57eaa459786e0880b34c988a21fef8c095",
       "moviesdbCode": null,
       "name": "Lanka Gada",
       "poster": {
@@ -62327,7 +62327,7 @@
       "slug": "lohitaksha"
     },
     "lok-parlok": {
-      "bmsCode": "_t_lokparlok",
+      "bmsCode": "ET00510543",
       "landscape": {
         "file": "landscape-poster.jpg",
         "height": 261,
@@ -62341,7 +62341,7 @@
         "width": 466
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/lok-parlok-et00510543-1785845390.jpg",
-      "metadataHash": "6f08fd6468b16951425b87c0f19efaba70718df83369dcca618b80677cac44c0",
+      "metadataHash": "9077500a22f62d555c5f157eea28a2c554ffbb67b71013b9bb83afa0a07173b7",
       "moviesdbCode": "ET00510543",
       "name": "Lok Parlok",
       "poster": {
@@ -62723,7 +62723,7 @@
         "width": 576
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/love-bite-et00526464-1795770117.jpg",
-      "metadataHash": "babc35529c4a7ad88830ce9f8b0d3554d87eec397b23491e47eb115065c07ecb",
+      "metadataHash": "2cc6200c2845d55ea14181cd29265cb8c0651c05e87d70b91df2de5842c14cc8",
       "moviesdbCode": "ET00526464",
       "name": "Love Bite",
       "poster": {
@@ -62755,7 +62755,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/love-cocktail-et00526405-1795415506.jpg",
-      "metadataHash": "7a10177368fba0220dfdc45ab3bed758beb6d9125a0a2cde45468f58e85c99f5",
+      "metadataHash": "ea7ebcbcaccd807faca99007f8aa63a1f93c6ba73b6f569049346e0e54c324f2",
       "moviesdbCode": "ET00526405",
       "name": "Love Cocktail",
       "poster": {
@@ -62851,7 +62851,7 @@
         "width": 576
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/love-lock-et00526530-1796302862.jpg",
-      "metadataHash": "fc433f0450d4b03d0c01b64ac3ec4658c22e270820c6a9ca00a26d80bed5278b",
+      "metadataHash": "328c37a304539e63ab6318de4c99f7af238c63297f24002f6d80840838981041",
       "moviesdbCode": "ET00526530",
       "name": "Love Lock",
       "poster": {
@@ -65151,7 +65151,7 @@
         "width": 576
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/magic-magic-moment-et00526596-1796806269.jpg",
-      "metadataHash": "a7bea557c002a0269ab99acc2ad32e6183fc84ade1498a847bee5adec3d7e11a",
+      "metadataHash": "4270e3c987a1b6e1013c712f8fd3eb7711a4fe8f0ee8aa07f3685e8c46bf0d4e",
       "moviesdbCode": null,
       "name": "Magic Magic Moment",
       "poster": {
@@ -68342,7 +68342,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/marriage-party-et00524625-1793281437.jpg",
-      "metadataHash": "0a905e3bc4278a74e2998b62a2c1da52241b063ee2931c5f1b15c472b05e56aa",
+      "metadataHash": "a46beb20fcdac7bca1444676536273a9c45c6f81ff98c37e72e3da35c944d994",
       "moviesdbCode": "ET00524625",
       "name": "Marriage Party",
       "poster": {
@@ -70385,7 +70385,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/metro-lover-et00526534-1796368597.jpg",
-      "metadataHash": "28aa17e12107bdfe0ac2cd5717ab93c0677a62337444bfe55715c7d782db9e11",
+      "metadataHash": "4531403fac9e29138c2f9a58abc7a2b482d7ae49890bea30f27291e7309bc128",
       "moviesdbCode": "ET00526534",
       "name": "Metro Lover",
       "poster": {
@@ -70723,7 +70723,7 @@
       "slug": "mindiyum-paranjum"
     },
     "minions-and-monsters": {
-      "bmsCode": "_t_minionsmonsters",
+      "bmsCode": "ET00487783",
       "landscape": {
         "file": "landscape-poster.jpg",
         "height": 360,
@@ -70737,7 +70737,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/minions-and-monsters-et00505185-1782715569.jpg",
-      "metadataHash": "079ce6d315c71c164d26eff6cd22d2338eebe84535f2427d70e6539f80bbeb44",
+      "metadataHash": "6785f192d89eb7e985b3799445d86c56e1d1eb519e03439340cbf1fff613c442",
       "moviesdbCode": "ET00487783",
       "name": "Minions & Monsters",
       "poster": {
@@ -71043,7 +71043,7 @@
       "slug": "mirapakaya"
     },
     "mirzapur-the-movie": {
-      "bmsCode": "_t_mirzapurthemovie",
+      "bmsCode": "ET00417686",
       "landscape": {
         "file": "landscape-poster.jpg",
         "height": 360,
@@ -71057,7 +71057,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/mirzapur-the-movie-et00417686-1787817242.jpg",
-      "metadataHash": "917d34fd05114538bff452f000b07fa9451a1660c53f2b1335543cdaa0121882",
+      "metadataHash": "1780fdb2c8efec62486006f235d30e83516faca1fd0f2f96ea6fe089bd79bd13",
       "moviesdbCode": "ET00417686",
       "name": "Mirzapur: The Movie",
       "poster": {
@@ -71185,7 +71185,7 @@
         "width": 518
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/miss-kaalika-missing-et00526673-1797401978.jpg",
-      "metadataHash": "7b963cf03f0d7a5ccc372eff08c1756ca72efc129fe412a88172627a51c2c46c",
+      "metadataHash": "d393badc7442593a3bfb5d94323726757db4b9767cb1ff1c1a14aeaa8864ae01",
       "moviesdbCode": "ET00526673",
       "name": "Miss Kaalika Missing",
       "poster": {
@@ -72014,7 +72014,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/mohabbat-et00526650-1797242463.jpg",
-      "metadataHash": "e8805e782968ce98e8ef76a6d7ff765d987c5bcc1674a92a6dec747977fe0fff",
+      "metadataHash": "c0947af87399cf3524bff4e6ff9b239e2db48088ad73c3c96a2c0047fe000c85",
       "moviesdbCode": "ET00526650",
       "name": "Mohabbat",
       "poster": {
@@ -72159,7 +72159,7 @@
       "slug": "mohi-dare-2"
     },
     "mohra-1994": {
-      "bmsCode": "ET00000811",
+      "bmsCode": "ET00522331",
       "landscape": {
         "fallbackReason": "explicit-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/mohra-et00522",
         "file": "landscape-poster.jpg",
@@ -72172,7 +72172,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/mohra-et00522331-1791944595.jpg",
-      "metadataHash": "003824b07eea56a0320cf289a99988493f31418d7abefbb0473ce1ecb6cf00e8",
+      "metadataHash": "91e052574c57c2609ae9c0075ccee9fdd47da5df70091ff17ba2b5c3c9bcc0d8",
       "moviesdbCode": null,
       "name": "Mohra (1994)",
       "poster": {
@@ -73034,7 +73034,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/mr-and-mrs-grey-et00525360-1793791677.jpg",
-      "metadataHash": "52d4d8636e2c2ce6091e2c38b62b170c189796d2f3a72c9d65cb5dade539ec6a",
+      "metadataHash": "c759836efde913073c64f67d24d964c8cc996117f2a83fa65b94b4f1529ba6a5",
       "moviesdbCode": "ET00525360",
       "name": "Mr & Mrs Grey",
       "poster": {
@@ -73066,7 +73066,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/mr-and-mrs-rajahuli-et00526587-1796730980.jpg",
-      "metadataHash": "5ec9afbc802e036825a58775239299ca9f2d957672a78903400ecef8295d265f",
+      "metadataHash": "8d1ddd7853dd4bf1cc49586132fd5e05b9a29ef009297f632616e215e3d32a4c",
       "moviesdbCode": "ET00526587",
       "name": "Mr & Mrs Rajahuli",
       "poster": {
@@ -73098,7 +73098,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/mr-bhaarath-et00509728-1785328350.jpg",
-      "metadataHash": "668ca5c0cc0d8341259dba2448979e8aeee7bd0d9574640f89e05cb34b3275c8",
+      "metadataHash": "bbfc848b86ac15c6d3610ca6b211d380cff6173f2f71f0031fe285a2b42bb553",
       "moviesdbCode": "ET00509728",
       "name": "Mr Bhaarath",
       "poster": {
@@ -73162,7 +73162,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/mrjack-et00525655-1793960987.jpg",
-      "metadataHash": "1e95089fe4d4367040927cc39f9d754137695306bc40e15a07c0a65f7eea773e",
+      "metadataHash": "95b4efc98838657a49e2d8c251784e60adb2924bc2d198f3ed9beb58c2ca952a",
       "moviesdbCode": "ET00525655",
       "name": "Mr. Jack",
       "poster": {
@@ -75617,7 +75617,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/nam-gani-b-com-pass-2-et00523109-1792563607.jpg",
-      "metadataHash": "5892fcc1f6f446ad77821dc5bec768ed1e9924ab6e3347c36f7bf220e7897eb4",
+      "metadataHash": "de43026aaa1842c792cda793de4f4a4c9e995151665a7b5a68f1166aaae9a7a1",
       "moviesdbCode": "ET00523109",
       "name": "Nam Gani B Com Pass 2",
       "poster": {
@@ -78138,7 +78138,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/nova-et00515483-1788440004.jpg",
-      "metadataHash": "19e201577ee9e6988d124b46a8412056a6b70d763ef4b688e6ad2fc45b01d609",
+      "metadataHash": "999162dd67b154374fe36e9bce43b766a25b203a598d8a36ea6c4dd03076ea2f",
       "moviesdbCode": "ET00515483",
       "name": "Nova",
       "poster": {
@@ -80087,7 +80087,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/oo-torture-prema-et00526583-1796816577.jpg",
-      "metadataHash": "3406564ec83ff0fc6e6b934087b95ca0284e936557d3ae8890d060b5dc8fc1af",
+      "metadataHash": "1a94889eb60cd33932b4275d93f30a59de611dba42db216e0ea0d70694834bf9",
       "moviesdbCode": "ET00526583",
       "name": "Oo Torture Prema",
       "poster": {
@@ -81270,7 +81270,7 @@
         "width": 576
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/pabbar-et00445625-1795518192.jpg",
-      "metadataHash": "ec0ee7a5fb71a5798f65a8b35dfcaf34c617451b6b19c4c924591fc5f5b97a13",
+      "metadataHash": "bd06e4f42e723adbff685c2a9296c5cf2b53031bbec6d2ed4ac30199854c2315",
       "moviesdbCode": "ET00445625",
       "name": "Pabbar",
       "poster": {
@@ -82452,7 +82452,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/paradox-harikatha-et00526465-1795777696.jpg",
-      "metadataHash": "c90007137642480280c6c28e2b05dfc80fb60e809ce15bf9327af0f90e1cedd1",
+      "metadataHash": "2299c72235e7d6292240a68f1a7e616bcd497a8048ddc0005c1c72780a4a338f",
       "moviesdbCode": "ET00526465",
       "name": "Paradox Harikatha",
       "poster": {
@@ -83444,7 +83444,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/pathira-kurukkan-et00526591-1796806860.jpg",
-      "metadataHash": "afb25ab314ae8270af3537d89c2ab3ba9f26da7b9244f4720ae1f0f9b7520c9a",
+      "metadataHash": "799456cbf6c3c3514fdb48191c0c8db849b85c5776ee157460162b7b75a590ee",
       "moviesdbCode": null,
       "name": "Pathira Kurukkan",
       "poster": {
@@ -83924,7 +83924,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/pedh-chalta-hai-et00526488-1796019694.jpg",
-      "metadataHash": "91ab702718688fd8a87b86fa0f32c4e445ee860f0171759219ce1af0c576f189",
+      "metadataHash": "c585fd17a72f4b3e7f06d9874c155570584291947f8ab86fc7ff52ef4d56c6a4",
       "moviesdbCode": "ET00526488",
       "name": "Pedh Chalta Hai",
       "poster": {
@@ -84880,7 +84880,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/pinnale-et00506864-1783668498.jpg",
-      "metadataHash": "9b87348e98383325d2d389d4204b66ddf20ba8a9f76f4af0bbe45e2b9bb01c8c",
+      "metadataHash": "27122556c545d2a6676752b8b73229d36de15d66a574f13e74e7057d68992821",
       "moviesdbCode": "ET00506864",
       "name": "Pinnale",
       "poster": {
@@ -85922,7 +85922,7 @@
       "slug": "pradhama-drishtiya-kuttakkar"
     },
     "prahaar": {
-      "bmsCode": "_t_prahaar",
+      "bmsCode": "ET00502504",
       "landscape": {
         "fallbackReason": "explicit-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/prahaar-et005",
         "file": "landscape-poster.jpg",
@@ -85936,7 +85936,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/prahaar-et00502504-1791801997.jpg",
-      "metadataHash": "51462791f4d52a15a9034c1e8cf980d58cd14b42ebcae852f2435b6d16e1fb83",
+      "metadataHash": "d83eff8726833026115e022542af4599c2be4dda468524a8a49018706436ba85",
       "moviesdbCode": "ET00502504",
       "name": "Prahaar",
       "poster": {
@@ -86256,7 +86256,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/pratikar-dwitiy-adhyay-et00526693-1797502946.jpg",
-      "metadataHash": "10c778bb674ba2224bf254ad8017392346a86ff0a47a27a58f5d5c41772a671d",
+      "metadataHash": "0d00d89735776a2fe90d9029ba43f10a5e92f16e7ed18eb10854eec6242e925c",
       "moviesdbCode": "ET00526693",
       "name": "Pratikar: Dwitiy Adhyay",
       "poster": {
@@ -86575,7 +86575,7 @@
         "width": 576
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/prem-ni-santakukadi-et00526649-1797228204.jpg",
-      "metadataHash": "5885f1ee2af4b066c5f4eafa83df16d16771fa59064329ce9fff1fc71aa34aa6",
+      "metadataHash": "d513418a3db7ce0e6df99b7c6410f0dc48a8cafc2339a6db4de04aebce05eb0c",
       "moviesdbCode": "ET00526649",
       "name": "Prem Ni Santakukadi",
       "poster": {
@@ -87105,7 +87105,7 @@
       "slug": "premante"
     },
     "premante-idera": {
-      "bmsCode": "_t_premanteidera",
+      "bmsCode": "ET00473387",
       "landscape": {
         "file": "landscape-poster.jpg",
         "height": 360,
@@ -87119,7 +87119,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/premante-idera-et00473387-1764582798.jpg",
-      "metadataHash": "4ba3221473805248beeb168b5b58664b84ad3db9c16f5f367793e862665f920c",
+      "metadataHash": "51533cd43b9e86c959b3020ea3e789996317b26209f219544b3f05b839950b5a",
       "moviesdbCode": null,
       "name": "Premante Idera",
       "poster": {
@@ -87151,7 +87151,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/premara-rahasya-et00526691-1797510122.jpg",
-      "metadataHash": "ca22984b4ba4a4a7a29938ab15be62fe5a7a2bd1a04bca2b4a4a0ac7aa3ca694",
+      "metadataHash": "1d52ee0a8fa02db548e2d19d39102d51e5c73c3ab4288610e152d63b593ad38a",
       "moviesdbCode": "ET00526691",
       "name": "Premara Rahasya",
       "poster": {
@@ -88460,7 +88460,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/pyaade-et00526492-1796039320.jpg",
-      "metadataHash": "4ec0f74754e0780b8e376a73adf84b973ae4d935345eac9d202907c2eee2a8cc",
+      "metadataHash": "9a5ae201694244e42d2f6d21e90a0e948e5d3ec1a2f252019c3664388eaee207",
       "moviesdbCode": "ET00526492",
       "name": "Pyaade",
       "poster": {
@@ -88492,7 +88492,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/pyaar-et00526398-1796812238.jpg",
-      "metadataHash": "97aba22d7355f051584fb9a7b60cdb7ae1615faf171bbd3bdcfd7963bcacf053",
+      "metadataHash": "08ac9c694b414bc92c322fd733f13651ac70a74d460a7111fbd1055ff61b3114",
       "moviesdbCode": "ET00526398",
       "name": "Pyaar",
       "poster": {
@@ -90727,7 +90727,7 @@
         "width": 576
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/raktakhyara-et00525612-1796120224.jpg",
-      "metadataHash": "01d03c5880bbadd7fd08630bc3a2c7f4b7954b5368eb5fb688b668d7f419b0fe",
+      "metadataHash": "14b008c2bf10135bd5d30c224aaee70fba16b4e02b407744eb7e589bf3eb6fff",
       "moviesdbCode": "ET00525612",
       "name": "Raktakhyara",
       "poster": {
@@ -92263,7 +92263,7 @@
         "width": 518
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/rayavalasa-et00524682-1793342351.jpg",
-      "metadataHash": "7a214586978a5c9b7477deef6945c4350b49da620353c4276491eee0d6d4baf4",
+      "metadataHash": "95459f5abb4e6775a7fc6770c685d6ca293d63652dae1774a110c4b8dfbf1829",
       "moviesdbCode": "ET00524682",
       "name": "Rayavalasa",
       "poster": {
@@ -92551,7 +92551,7 @@
         "width": 576
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/reason-chapter-one-et00526555-1796567662.jpg",
-      "metadataHash": "652eb2243c0371400263372afe2b1f6f6338dd5d18df37d65812e9070bfadf15",
+      "metadataHash": "aa10fe2bc8b1a1cc9deb90a0e5ce746ef306fb6edc5633932630df5073cfd8ca",
       "moviesdbCode": "ET00526555",
       "name": "Reason Chapter One",
       "poster": {
@@ -93783,7 +93783,7 @@
       "slug": "roller-coaster-2-terrific-dinosaurs-adventure-of-an-iceberg-7d"
     },
     "roller-coaster-7d-combo": {
-      "bmsCode": "_t_rollercoaster7dcombo",
+      "bmsCode": "ET00021991",
       "landscape": {
         "file": "landscape-poster.jpg",
         "height": 324,
@@ -93797,7 +93797,7 @@
         "width": 576
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/wild-roller-coaster-et00021991-1748850721.jpg",
-      "metadataHash": "b7cd5beb8a84de8833a2e03fb2f440dbfb57b49853a81f90e6365b78fd340675",
+      "metadataHash": "a767a4c98610dfff7657b456290ec89375acef7618ecbb894bc9be98e6365ec7",
       "moviesdbCode": null,
       "name": "Roller Coaster 7D - Combo",
       "poster": {
@@ -93893,7 +93893,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/romantic-affairs-et00526590-1796799880.jpg",
-      "metadataHash": "e019574c75ac5b2367de1c4d16668b67e886619d011cf575cd270371b0b25185",
+      "metadataHash": "8f887ecbfdfb10e294f859236c118a37f5a3eb091255716f6fea67cf0a70db61",
       "moviesdbCode": null,
       "name": "Romantic Affairs",
       "poster": {
@@ -95777,7 +95777,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/saintali-et00526404-1795415552.jpg",
-      "metadataHash": "4c3f8f9e2ca916b06c0bcf6219a1151a5d79de3614fd8a1fc3713054e15e04a9",
+      "metadataHash": "0c9ee65e8d68e918a6a9f950bd1d5c28f1e9d2c3abf25bbe635ffd9a4595939b",
       "moviesdbCode": "ET00526404",
       "name": "Saintali",
       "poster": {
@@ -97052,7 +97052,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/sankarabharanam-telugu-et00488627-1771833608.jpg",
-      "metadataHash": "227170113fd94caedb81fa717f589bbac826e78fac6ffa309ef59c17475dc929",
+      "metadataHash": "351523d5fd51a548b050032f8e13d6a02df168ae692c5bdc953375b77ba12c1e",
       "moviesdbCode": null,
       "name": "Sankarabharanam",
       "poster": {
@@ -98603,7 +98603,7 @@
       "slug": "saudagar"
     },
     "sautela-sapoot": {
-      "bmsCode": "_t_sautelasapoot",
+      "bmsCode": "ET00526293",
       "landscape": {
         "file": "landscape-poster.jpg",
         "height": 291,
@@ -98617,7 +98617,7 @@
         "width": 518
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/sautela-sapoot-et00526293-1794721016.jpg",
-      "metadataHash": "588807437b5ce5c50af4273205fad37ad79275055f6688bc50902bf730bcdabe",
+      "metadataHash": "811aa52a09f01cac1b25bebda6c1614a714855c5ecc8046691f68a18b77c2979",
       "moviesdbCode": null,
       "name": "Sautela Sapoot",
       "poster": {
@@ -98968,7 +98968,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/screenplay-et00526680-1797423662.jpg",
-      "metadataHash": "a254c33916dcb81d1addba9faa35d03ef90bef02523a57386273dcac3354affa",
+      "metadataHash": "0db6aa3fb2d304c21ee34369a07ae8542ed0dea8af40d903e6cba7deef99a98f",
       "moviesdbCode": "ET00526680",
       "name": "Screenplay",
       "poster": {
@@ -99288,7 +99288,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/seethamma-gate-et00526451-1795674494.jpg",
-      "metadataHash": "0b63892a94b9be5004bf377c0565489aec9c2a3a0449c6f1cfd56e2e9c252883",
+      "metadataHash": "e827507ac38335387b655a031ea40f8b657fc63ee4ed73caa7c1c0edcf2ef2c4",
       "moviesdbCode": "ET00526451",
       "name": "Seethannapetagate",
       "poster": {
@@ -100694,7 +100694,7 @@
         "width": 576
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/shey-toh-aajo-bojhena-et00525514-1793876517.jpg",
-      "metadataHash": "342e7c8ae037fc1370224f983af3f6660c90c9de86c02abd57df044f88ccbbb8",
+      "metadataHash": "5f25c2cba656f3ab4cd330b1c2a56a4a8c219c9135f178ee9a96cb0295e2e374",
       "moviesdbCode": null,
       "name": "Shey Toh Aajo Bojhena",
       "poster": {
@@ -101254,7 +101254,7 @@
       "slug": "shree-adhiparashakthi"
     },
     "shree-baba-neeb-karori-maharaj": {
-      "bmsCode": "_t_shreebabaneebkarorimaharaj",
+      "bmsCode": "ET00494239",
       "landscape": {
         "file": "landscape-poster.jpg",
         "height": 324,
@@ -101268,7 +101268,7 @@
         "width": 576
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/shree-baba-neeb-karori-maharaj-et00494239-1775465989.jpg",
-      "metadataHash": "2f4e964a4089a75f8c19ca9b20360c880725a158e056e34eab992b4ab64f5c55",
+      "metadataHash": "6af4f33382abd72b0dd12a33b466956a0f91237021daa7b57cc866986cb4054f",
       "moviesdbCode": "ET00494239",
       "name": "Shree Baba Neeb Karori Maharaj",
       "poster": {
@@ -101364,7 +101364,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/shree-shyam-tu-hi-sahara-et00526480-1795861086.jpg",
-      "metadataHash": "68bf5a0b005e9038d2e1b1a6951d53f9f5d2706f8614f64cb1d49ffbf0e87b81",
+      "metadataHash": "5d7482671aa09c119c0e86c4b29e3cab2b46ac80718000f13c7860e41b7691f8",
       "moviesdbCode": "ET00526479",
       "name": "Shree Shyam Tu Hi Sahara",
       "poster": {
@@ -101780,7 +101780,7 @@
         "width": 518
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/shyam-sharan-mein-aaja-re-et00526294-1794805809.jpg",
-      "metadataHash": "06b9c3b181910a03a3cacd4d899dde2c26144dfee04a63dc01a0bfad79aa1945",
+      "metadataHash": "c07d32a1d45f3796476ff55d91d88f82dc5a2af10b80a6f2812972fe4d7e467d",
       "moviesdbCode": "ET00526294",
       "name": "Shyam Sharan Mein Aaja Re",
       "poster": {
@@ -101876,7 +101876,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/sidhu-et00522784-1796214990.jpg",
-      "metadataHash": "b63edf655ab63b64bf50f18aef700f04c7ac1a0221cb167ea9caee21a24bac1b",
+      "metadataHash": "31f630a7cb542a8a1169ee7dc7011c3a9c2b4f25444634cdbb55a20d26ba590d",
       "moviesdbCode": "ET00522784",
       "name": "Sidhu",
       "poster": {
@@ -102960,7 +102960,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/sivaji-the-boss-et00000056-1703755835.jpg",
-      "metadataHash": "cc6918d6a0293b9482a131815566d2c68b8dafdfb528e54ff25abb432ef299ab",
+      "metadataHash": "4f5eecdfac80fa4bcb571c429ead0ce19d6f369dc5ec8d2870323cb9f74dd04b",
       "moviesdbCode": null,
       "name": "Sivaji-The Boss",
       "poster": {
@@ -104160,7 +104160,7 @@
       "slug": "spider-man-beyond-the-spider-verse"
     },
     "spider-man-brand-new-day": {
-      "bmsCode": "_t_spidermanbrandnewday",
+      "bmsCode": "ET00447840",
       "landscape": {
         "file": "landscape-poster.jpg",
         "height": 360,
@@ -104174,7 +104174,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/spider-man-brand-new-day-et00502600-1781678765.jpg",
-      "metadataHash": "e1535b16e116dffefbdd91a1454cb3b9ab68b57cb6c802fc6c7e6c0f41b85550",
+      "metadataHash": "69afd3370f936a2c815de8ca9ecca705c74fa53e76126f8a3bf3db5b9ca0335e",
       "moviesdbCode": "ET00447840",
       "name": "Spider-Man: Brand New Day",
       "poster": {
@@ -109032,7 +109032,7 @@
         "width": 640
       },
       "landscapeUrl": "",
-      "metadataHash": "beabb6dfeb74f4fa0672abe2587218076b52ea31d75cac9bfe9faefe286b6a40",
+      "metadataHash": "5da70013947af802844b8bfbd5f1552aac2fb1beaccbc552bb5896753a8a1464",
       "moviesdbCode": "ET00515273",
       "name": "The Angry Birds Movie 3",
       "poster": {
@@ -109656,7 +109656,7 @@
       "slug": "the-calcutta-files"
     },
     "the-cat-in-the-hat": {
-      "bmsCode": "_t_thecatinthehat",
+      "bmsCode": "ET00451881",
       "landscape": {
         "fallbackReason": "explicit-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/the-cat-in-th",
         "file": "landscape-poster.jpg",
@@ -109670,7 +109670,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/the-cat-in-the-hat-et00451881-1793080459.jpg",
-      "metadataHash": "896858f5b5e29612c7dc8bc35e336ff75598266200bf45a94913e291dc9e6625",
+      "metadataHash": "63cc7e6b211c67ba0b609d2f6d6ccefc7a9ea920e4640e98078b685c9163c8a9",
       "moviesdbCode": "ET00451881",
       "name": "The Cat in the Hat",
       "poster": {
@@ -111998,7 +111998,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/the-maze-et00526656-1797245089.jpg",
-      "metadataHash": "c5dfec9e7792c11afde1d0f9c83a7d42032bdacd6e066a47eb4bd1212d46ae9b",
+      "metadataHash": "3c882628621c131fed0349ae3cdf1901ef91c1eb4ababa2bb95e65ab48708149",
       "moviesdbCode": "ET00526656",
       "name": "The Maze",
       "poster": {
@@ -112062,7 +112062,7 @@
         "width": 576
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/the-mysterious-girl-et00526613-1796981546.jpg",
-      "metadataHash": "b65840cdb4d1bc875d4c6ec162411d4c035fd97a1ee652c5d22a7cdb1637620c",
+      "metadataHash": "0abfb52d8fb1293fc4113eeab3a9e061fb9844b29732122e61b600570c73cddb",
       "moviesdbCode": "ET00526613",
       "name": "The Mysterious Girl",
       "poster": {
@@ -113436,7 +113436,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/the-weight-et00526483-1796033873.jpg",
-      "metadataHash": "d0c81aab8a0b0762780f1c605f7c2a6e7862a04349df2c9c433a2a12456af1f3",
+      "metadataHash": "1edacded7019665715d87048d1c71e1abf3b8af5e1dcd554d9dd95731221fe03",
       "moviesdbCode": "ET00526483",
       "name": "The Weight",
       "poster": {
@@ -113884,7 +113884,7 @@
         "width": 576
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/thevar-et00526565-1796641622.jpg",
-      "metadataHash": "8eb66a0025f141477e0548624ca10a0449c2f62314c9f3c3cfc8820e73ea47da",
+      "metadataHash": "846b8795505b040eb5f6de0cbaa519249d906f5c55f6b97c929ea284d614adf6",
       "moviesdbCode": "ET00526565",
       "name": "Thevar",
       "poster": {
@@ -114236,7 +114236,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/tholi-prema-katha-et00526670-1797330014.jpg",
-      "metadataHash": "1ffe7e7ec400aa00259d80fbcf0df954c1fc7cb77cca14301108960177a6b840",
+      "metadataHash": "5b57e355c71bd3508d869ad9f87d853ad1fe904db43a066653a4c2f2adde41da",
       "moviesdbCode": "ET00526670",
       "name": "Tholi Prema Katha",
       "poster": {
@@ -115577,7 +115577,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/train-et00522201-1791948883.jpg",
-      "metadataHash": "d68bc0dc2c59722cc733cb1bf20eb9884f457e77fecc8c3fdef72de9e9844bac",
+      "metadataHash": "f2a249876cad2bec446d5f1d783509959902f9f9e4b32c5cbc2d629f351f10c3",
       "moviesdbCode": "ET00522201",
       "name": "Train",
       "poster": {
@@ -117512,7 +117512,7 @@
       "slug": "upekshita"
     },
     "upendra": {
-      "bmsCode": "_t_upendra",
+      "bmsCode": "ET00410296",
       "landscape": {
         "file": "landscape-poster.jpg",
         "height": 360,
@@ -117526,7 +117526,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/upendra-et00410296-1725275698.jpg",
-      "metadataHash": "90f648709bac9c58a219acbe166fe1d1d03c88d7cf68e4ae01e684eec1dc6309",
+      "metadataHash": "f5e5a7bfc24e19e94af72ee4747cfb80856197e39deb493fc5dca01e7d4ed6b4",
       "moviesdbCode": null,
       "name": "Upendra",
       "poster": {
@@ -118325,7 +118325,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/vachananaa-vishvaase-et00526569-1796653179.jpg",
-      "metadataHash": "48e9fc80c0a81b2051ac9b00bfba097be8babad0293c01c13d36c95fb95300b8",
+      "metadataHash": "09123c6ad836bf1cd55f04ecbc24cf8ef171c38b0f2c975ef74cb36d036a41e0",
       "moviesdbCode": "ET00526569",
       "name": "Vachananaa Vishvaase",
       "poster": {
@@ -120324,7 +120324,7 @@
       "slug": "veri"
     },
     "verity": {
-      "bmsCode": "_t_verity",
+      "bmsCode": "ET00497246",
       "landscape": {
         "file": "landscape-poster.jpg",
         "height": 360,
@@ -120338,7 +120338,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/verity-et00497246-1786437222.jpg",
-      "metadataHash": "7c6ae1230e919b7938811a38ca06bf9486d7f7da898339e1c3ab256d17ca69a1",
+      "metadataHash": "3d75a9bae1913380da2d0542fadb2c57535dbbac48cb68027c9cccbd9dd66511",
       "moviesdbCode": "ET00497246",
       "name": "Verity",
       "poster": {
@@ -123117,7 +123117,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/yadhbhavam-thadhbhavati-et00526503-1796200399.jpg",
-      "metadataHash": "b5d22438743d503db99dbaac328eecffe970a3bf493566b0f088326368e189a9",
+      "metadataHash": "85b1b4d38b6dda8ff64fe5ab08281770b153dde73ce01ee30e81b541ff32e387",
       "moviesdbCode": "ET00526503",
       "name": "Yadhbhavam Thadhbhavati",
       "poster": {

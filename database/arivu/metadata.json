@@ -25,7 +25,9 @@
       "width": 400
     }
   },
-  "languages": [],
+  "languages": [
+    "Tamil"
+  ],
   "name": "Arivu",
   "rating": "UA13",
   "releaseDate": "2026-12-11",

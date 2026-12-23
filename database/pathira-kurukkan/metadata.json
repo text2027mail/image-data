@@ -25,7 +25,9 @@
       "width": 400
     }
   },
-  "languages": [],
+  "languages": [
+    "Malayalam"
+  ],
   "name": "Pathira Kurukkan",
   "rating": "UA13",
   "releaseDate": "2026-12-11",

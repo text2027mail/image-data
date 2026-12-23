@@ -25,7 +25,11 @@
       "width": 324
     }
   },
-  "languages": [],
+  "languages": [
+    "Hindi",
+    "Tamil",
+    "Telugu"
+  ],
   "name": "King",
   "rating": "UA16",
   "releaseDate": "2026-12-24",

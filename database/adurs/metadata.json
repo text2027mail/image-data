@@ -24,7 +24,9 @@
       "width": 400
     }
   },
-  "languages": [],
+  "languages": [
+    "Telugu"
+  ],
   "name": "Adurs",
   "rating": "UA",
   "releaseDate": "2010-01-14",

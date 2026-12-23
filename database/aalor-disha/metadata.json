@@ -23,7 +23,9 @@
       "width": 400
     }
   },
-  "languages": [],
+  "languages": [
+    "Bengali"
+  ],
   "name": "Aalor Disha",
   "rating": "UA",
   "releaseDate": "2024-06-07",

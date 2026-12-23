@@ -26,7 +26,9 @@
       "width": 360
     }
   },
-  "languages": [],
+  "languages": [
+    "Malayalam"
+  ],
   "name": "Geng Gila Gila",
   "rating": "UA16",
   "releaseDate": "2026-12-11",

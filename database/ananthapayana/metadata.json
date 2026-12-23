@@ -1,6 +1,6 @@
 {
   "codes": {
-    "bms": "_t_ananthapayana"
+    "bms": "ET00526197"
   },
   "duration": "1 hr 40 mins",
   "genres": [
@@ -24,7 +24,9 @@
       "width": 400
     }
   },
-  "languages": [],
+  "languages": [
+    "Kannada"
+  ],
   "name": "Ananthapayana",
   "rating": "UA",
   "releaseDate": "2026-11-27",

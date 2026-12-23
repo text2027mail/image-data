@@ -25,7 +25,9 @@
       "width": 360
     }
   },
-  "languages": [],
+  "languages": [
+    "Kannada"
+  ],
   "name": "Love Cocktail",
   "rating": "A",
   "releaseDate": "2026-12-11",

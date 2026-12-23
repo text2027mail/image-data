@@ -3,7 +3,7 @@
     "bms": "ET00524961",
     "moviesdb": "ET00524961"
   },
-  "duration": "-",
+  "duration": "2 hrs 18 mins",
   "genres": [
     "Action",
     "Comedy",
@@ -27,9 +27,11 @@
       "width": 400
     }
   },
-  "languages": [],
+  "languages": [
+    "Kannada"
+  ],
   "name": "Anna From Mexico",
-  "rating": null,
+  "rating": "UA16",
   "releaseDate": "2026-12-24",
   "slug": "anna-from-mexico",
   "version": 1

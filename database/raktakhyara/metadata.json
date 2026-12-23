@@ -26,7 +26,9 @@
       "width": 360
     }
   },
-  "languages": [],
+  "languages": [
+    "Odia"
+  ],
   "name": "Raktakhyara",
   "rating": "A",
   "releaseDate": "2026-12-04",

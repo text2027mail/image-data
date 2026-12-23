@@ -1,6 +1,6 @@
 {
   "codes": {
-    "bms": "_t_sautelasapoot"
+    "bms": "ET00526293"
   },
   "duration": "2 hrs 36 mins",
   "genres": [
@@ -23,7 +23,9 @@
       "width": 400
     }
   },
-  "languages": [],
+  "languages": [
+    "Bhojpuri"
+  ],
   "name": "Sautela Sapoot",
   "rating": "UA16",
   "releaseDate": "2026-11-16",

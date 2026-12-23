@@ -26,7 +26,10 @@
       "width": 324
     }
   },
-  "languages": [],
+  "languages": [
+    "Tamil",
+    "Telugu"
+  ],
   "name": "Mr Bhaarath",
   "rating": "U",
   "releaseDate": "2026-12-11",

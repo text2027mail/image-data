@@ -3,7 +3,7 @@
     "bms": "ET00503238",
     "moviesdb": "ET00503238"
   },
-  "duration": "-",
+  "duration": "2 hrs 18 mins",
   "genres": [
     "Biography",
     "Drama"
@@ -25,9 +25,11 @@
       "width": 400
     }
   },
-  "languages": [],
+  "languages": [
+    "Bengali"
+  ],
   "name": "Bike Ambulance Dada",
-  "rating": null,
+  "rating": "UA13",
   "releaseDate": "2026-12-24",
   "slug": "bike-ambulance-dada",
   "version": 1

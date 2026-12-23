@@ -24,7 +24,9 @@
       "width": 400
     }
   },
-  "languages": [],
+  "languages": [
+    "Gujarati"
+  ],
   "name": "Amba",
   "rating": "UA16",
   "releaseDate": "2026-12-11",

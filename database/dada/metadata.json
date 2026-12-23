@@ -25,7 +25,9 @@
       "width": 400
     }
   },
-  "languages": [],
+  "languages": [
+    "Telugu"
+  ],
   "name": "Dada",
   "rating": "UA16",
   "releaseDate": "2026-12-24",

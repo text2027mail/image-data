@@ -5,7 +5,8 @@
   "duration": "3 hrs 30 mins",
   "genres": [
     "Drama",
-    "Family"
+    "Family",
+    "Romantic"
   ],
   "images": {
     "landscape": {
@@ -24,7 +25,9 @@
       "width": 400
     }
   },
-  "languages": [],
+  "languages": [
+    "Hindi"
+  ],
   "name": "Kabhi Khushi Kabhie Gham",
   "rating": "U",
   "releaseDate": "2001-12-14",

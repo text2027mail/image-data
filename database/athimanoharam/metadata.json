@@ -27,7 +27,9 @@
       "width": 400
     }
   },
-  "languages": [],
+  "languages": [
+    "Malayalam"
+  ],
   "name": "Athimanoharam",
   "rating": "UA16",
   "releaseDate": "2026-12-24",

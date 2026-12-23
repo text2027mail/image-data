@@ -1,9 +1,9 @@
 {
   "codes": {
-    "bms": "_t_lokparlok",
+    "bms": "ET00510543",
     "moviesdb": "ET00510543"
   },
-  "duration": "-",
+  "duration": "2 hrs 28 mins",
   "genres": [
     "Comedy",
     "Drama",
@@ -30,7 +30,7 @@
     "Chattisgarhi"
   ],
   "name": "Lok Parlok",
-  "rating": null,
+  "rating": "UA13",
   "releaseDate": "2026-12-11",
   "slug": "lok-parlok",
   "version": 1

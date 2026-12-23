@@ -25,7 +25,10 @@
       "width": 400
     }
   },
-  "languages": [],
+  "languages": [
+    "Gujarati",
+    "Hindi"
+  ],
   "name": "Shree Shyam Tu Hi Sahara",
   "rating": "UA13",
   "releaseDate": "2026-12-11",

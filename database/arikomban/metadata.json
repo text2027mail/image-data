@@ -25,7 +25,9 @@
       "width": 360
     }
   },
-  "languages": [],
+  "languages": [
+    "Tamil"
+  ],
   "name": "Arikomban",
   "rating": "UA13",
   "releaseDate": "2026-12-11",

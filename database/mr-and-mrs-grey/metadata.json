@@ -27,7 +27,10 @@
       "width": 400
     }
   },
-  "languages": [],
+  "languages": [
+    "Hindi",
+    "Tamil"
+  ],
   "name": "Mr & Mrs Grey",
   "rating": "A",
   "releaseDate": "2026-12-11",

@@ -3,7 +3,7 @@
     "bms": "ET00526465",
     "moviesdb": "ET00526465"
   },
-  "duration": "-",
+  "duration": "2 hrs 5 mins",
   "genres": [
     "Drama",
     "Family",
@@ -26,9 +26,11 @@
       "width": 360
     }
   },
-  "languages": [],
+  "languages": [
+    "Telugu"
+  ],
   "name": "Paradox Harikatha",
-  "rating": null,
+  "rating": "UA16",
   "releaseDate": "2026-12-11",
   "slug": "paradox-harikatha",
   "version": 1

@@ -27,7 +27,9 @@
       "width": 400
     }
   },
-  "languages": [],
+  "languages": [
+    "Telugu"
+  ],
   "name": "Tholi Prema Katha",
   "rating": "UA13",
   "releaseDate": "2026-12-18",

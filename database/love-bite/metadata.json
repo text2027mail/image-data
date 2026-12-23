@@ -3,7 +3,7 @@
     "bms": "ET00526464",
     "moviesdb": "ET00526464"
   },
-  "duration": "-",
+  "duration": "2 hrs 23 mins",
   "genres": [
     "Comedy",
     "Fantasy",
@@ -26,9 +26,11 @@
       "width": 360
     }
   },
-  "languages": [],
+  "languages": [
+    "Tamil"
+  ],
   "name": "Love Bite",
-  "rating": null,
+  "rating": "UA16",
   "releaseDate": "2026-12-18",
   "slug": "love-bite",
   "version": 1

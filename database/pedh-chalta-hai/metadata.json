@@ -25,7 +25,9 @@
       "width": 400
     }
   },
-  "languages": [],
+  "languages": [
+    "Hindi"
+  ],
   "name": "Pedh Chalta Hai",
   "rating": "UA16",
   "releaseDate": "2026-12-04",

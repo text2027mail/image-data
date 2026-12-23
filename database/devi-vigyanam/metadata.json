@@ -24,7 +24,9 @@
       "width": 360
     }
   },
-  "languages": [],
+  "languages": [
+    "Hindi"
+  ],
   "name": "Devi Vigyanam",
   "rating": "UA13",
   "releaseDate": "2026-12-11",

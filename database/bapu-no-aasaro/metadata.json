@@ -25,7 +25,9 @@
       "width": 360
     }
   },
-  "languages": [],
+  "languages": [
+    "Gujarati"
+  ],
   "name": "Bapu No Aasaro",
   "rating": "UA16",
   "releaseDate": "2026-12-11",

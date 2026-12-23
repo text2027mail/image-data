@@ -24,7 +24,9 @@
       "width": 400
     }
   },
-  "languages": [],
+  "languages": [
+    "Tamil"
+  ],
   "name": "Sivaji-The Boss",
   "rating": "U",
   "releaseDate": "2007-06-15",

@@ -25,7 +25,9 @@
       "width": 360
     }
   },
-  "languages": [],
+  "languages": [
+    "Malayalam"
+  ],
   "name": "Band of Brothers",
   "rating": "A",
   "releaseDate": "2026-12-11",

@@ -25,7 +25,9 @@
       "width": 400
     }
   },
-  "languages": [],
+  "languages": [
+    "Tamil"
+  ],
   "name": "Deluxe",
   "rating": "A",
   "releaseDate": "2026-12-18",

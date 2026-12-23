@@ -25,7 +25,9 @@
       "width": 400
     }
   },
-  "languages": [],
+  "languages": [
+    "Malayalam"
+  ],
   "name": "Reason Chapter One",
   "rating": "UA16",
   "releaseDate": "2026-12-11",

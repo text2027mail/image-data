@@ -23,7 +23,9 @@
       "width": 400
     }
   },
-  "languages": [],
+  "languages": [
+    "Tamil"
+  ],
   "name": "Guru The Mentor",
   "rating": "U",
   "releaseDate": "2026-12-11",

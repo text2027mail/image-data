@@ -25,7 +25,9 @@
       "width": 360
     }
   },
-  "languages": [],
+  "languages": [
+    "Marathi"
+  ],
   "name": "Columbus",
   "rating": "A",
   "releaseDate": "2026-12-18",

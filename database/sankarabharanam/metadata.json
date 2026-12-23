@@ -24,7 +24,9 @@
       "width": 400
     }
   },
-  "languages": [],
+  "languages": [
+    "Malayalam"
+  ],
   "name": "Sankarabharanam",
   "rating": "U",
   "releaseDate": "1980-02-02",

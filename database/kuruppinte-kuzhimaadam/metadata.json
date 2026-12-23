@@ -24,7 +24,9 @@
       "width": 400
     }
   },
-  "languages": [],
+  "languages": [
+    "Malayalam"
+  ],
   "name": "Kuruppinte Kuzhimaadam",
   "rating": "U",
   "releaseDate": "2026-12-18",

@@ -25,7 +25,9 @@
       "width": 324
     }
   },
-  "languages": [],
+  "languages": [
+    "Malayalam"
+  ],
   "name": "Jaathakan",
   "rating": "UA16",
   "releaseDate": "2026-12-18",

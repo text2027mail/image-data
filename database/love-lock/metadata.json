@@ -25,7 +25,9 @@
       "width": 360
     }
   },
-  "languages": [],
+  "languages": [
+    "Marathi"
+  ],
   "name": "Love Lock",
   "rating": "UA13",
   "releaseDate": "2026-12-11",

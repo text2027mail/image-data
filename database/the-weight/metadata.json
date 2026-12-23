@@ -27,7 +27,9 @@
       "width": 400
     }
   },
-  "languages": [],
+  "languages": [
+    "English"
+  ],
   "name": "The Weight",
   "rating": "A",
   "releaseDate": "2026-12-11",

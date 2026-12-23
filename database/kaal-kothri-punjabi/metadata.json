@@ -1,9 +1,9 @@
 {
   "codes": {
-    "bms": "_t_kaalkothri",
+    "bms": "ET00524390",
     "moviesdb": "ET00524390"
   },
-  "duration": "-",
+  "duration": "2 hrs 14 mins",
   "genres": [
     "Crime",
     "Drama",
@@ -30,7 +30,7 @@
     "Punjabi"
   ],
   "name": "Kaal Kothri (Punjabi)",
-  "rating": null,
+  "rating": "A",
   "releaseDate": "2026-12-11",
   "slug": "kaal-kothri-punjabi",
   "version": 1

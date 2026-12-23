@@ -25,7 +25,9 @@
       "width": 400
     }
   },
-  "languages": [],
+  "languages": [
+    "Telugu"
+  ],
   "name": "Metro Lover",
   "rating": "A",
   "releaseDate": "2026-12-11",
