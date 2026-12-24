@@ -1,0 +1,38 @@
+{
+  "codes": {
+    "bms": "_t_killer",
+    "moviesdb": "ET00454652"
+  },
+  "duration": "1 hr 56 mins",
+  "genres": [
+    "Action",
+    "Drama",
+    "Sci-Fi",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/killer-et00515684-1788517181.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00454652-bdrqgscvcp-portrait.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [
+    "Telugu"
+  ],
+  "name": "Killer (Tamil)",
+  "rating": "UA16",
+  "releaseDate": "2026-10-30",
+  "slug": "killer-tamil",
+  "version": 1
+}

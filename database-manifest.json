@@ -33810,21 +33810,21 @@
       "slug": "family-pack"
     },
     "familywala": {
-      "bmsCode": null,
+      "bmsCode": "ET00488145",
       "landscape": {
-        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00488145-cx",
         "file": "landscape-poster.jpg",
         "height": 360,
-        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00488145-cxxskrjfqm-portrait.jpg",
-        "quality": 81,
-        "size": 20353,
-        "sizeKB": 19.88,
-        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00488145-cxxskrjfqm-portrait.jpg",
-        "type": "poster-bars",
+        "quality": 64,
+        "resolvedUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/family-wala-et00488145-1771504662.jpg",
+        "size": 20257,
+        "sizeKB": 19.78,
+        "sourceHash": "f7ee01bfa9739a9e4646ab2ab03cc2ac3de274dfc610d5b1ced1ae708ad7bc5d",
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/family-wala-et00488145-1771504662.jpg",
+        "type": "original",
         "width": 640
       },
-      "landscapeUrl": "",
-      "metadataHash": "f841e5b370d6602df2b156f26610956397b6aad6af60fb07304e815dca9871d2",
+      "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/family-wala-et00488145-1771504662.jpg",
+      "metadataHash": "c4260358105108b4bcd405ff28cb7f0cf00ead5cbade87dc121860162c8fa3e2",
       "moviesdbCode": "ET00488145",
       "name": "Familywala",
       "poster": {
@@ -53485,6 +53485,38 @@
       "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00472680-lnslvvqwza-portrait.jpg",
       "slug": "kalavari"
     },
+    "kale-kacchian-wale": {
+      "bmsCode": null,
+      "landscape": {
+        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00327417-bh",
+        "file": "landscape-poster.jpg",
+        "height": 360,
+        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00327417-bhzhzlkwlt-portrait.jpg",
+        "quality": 95,
+        "size": 12495,
+        "sizeKB": 12.2,
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00327417-bhzhzlkwlt-portrait.jpg",
+        "type": "poster-bars",
+        "width": 640
+      },
+      "landscapeUrl": "",
+      "metadataHash": "bf10b16222cfea2233c3c9e06212291ef945b3cf246392a913315ac1ca8144d4",
+      "moviesdbCode": "ET00327417",
+      "name": "Kale Kacchian Wale",
+      "poster": {
+        "file": "poster.jpg",
+        "height": 600,
+        "quality": 93,
+        "size": 20289,
+        "sizeKB": 19.81,
+        "sourceHash": "7110fdb884c62eb068819e661cffef6fce51475cfc31365323dca6ab0a8482f0",
+        "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00327417-bhzhzlkwlt-portrait.jpg",
+        "type": "original",
+        "width": 400
+      },
+      "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00327417-bhzhzlkwlt-portrait.jpg",
+      "slug": "kale-kacchian-wale"
+    },
     "kali-maati": {
       "bmsCode": "_t_kalimaati",
       "landscape": {
@@ -54856,6 +54888,38 @@
       },
       "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/karam-et00454076-1758521612.jpg",
       "slug": "karam"
+    },
+    "karanam-gari-veedhi": {
+      "bmsCode": null,
+      "landscape": {
+        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00421540-ct",
+        "file": "landscape-poster.jpg",
+        "height": 360,
+        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00421540-ctlylnggel-portrait.jpg",
+        "quality": 71,
+        "size": 20239,
+        "sizeKB": 19.76,
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00421540-ctlylnggel-portrait.jpg",
+        "type": "poster-bars",
+        "width": 640
+      },
+      "landscapeUrl": "",
+      "metadataHash": "2d770af2a771ed441f85167acbae3a320d1f5a9efbb0947bec41e0cd80d564ae",
+      "moviesdbCode": "ET00421540",
+      "name": "Karanam Gari Veedhi",
+      "poster": {
+        "file": "poster.jpg",
+        "height": 540,
+        "quality": 29,
+        "size": 20143,
+        "sizeKB": 19.67,
+        "sourceHash": "5480495a47aa97aec36b2497ad076631f3c09c3de82d4c591dca726e7e7ce128",
+        "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00421540-ctlylnggel-portrait.jpg",
+        "type": "original",
+        "width": 360
+      },
+      "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00421540-ctlylnggel-portrait.jpg",
+      "slug": "karanam-gari-veedhi"
     },
     "karastra": {
       "bmsCode": "_t_karastra",
@@ -57412,6 +57476,38 @@
       },
       "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/killer-et00515684-1788517181.jpg",
       "slug": "killer"
+    },
+    "killer-tamil": {
+      "bmsCode": "_t_killer",
+      "landscape": {
+        "file": "landscape-poster.jpg",
+        "height": 360,
+        "quality": 95,
+        "resolvedUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/killer-et00515684-1788517181.jpg",
+        "size": 14013,
+        "sizeKB": 13.68,
+        "sourceHash": "ac8a067a91d9fe1f1b2e5f95a8543eb7d8dab40743708a3064d89e4baa121a7d",
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/killer-et00515684-1788517181.jpg",
+        "type": "original",
+        "width": 640
+      },
+      "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/killer-et00515684-1788517181.jpg",
+      "metadataHash": "fe5adc40f436f64224b89ab23e4c0a8eaf1f9350277925b92aea48ed7144c3ad",
+      "moviesdbCode": "ET00454652",
+      "name": "Killer (Tamil)",
+      "poster": {
+        "file": "poster.jpg",
+        "height": 600,
+        "quality": 35,
+        "size": 20151,
+        "sizeKB": 19.68,
+        "sourceHash": "a34cde06ebb61ba396cabb584869103f825c7aa00c22bae8d2655dc1562f464f",
+        "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00454652-bdrqgscvcp-portrait.jpg",
+        "type": "original",
+        "width": 400
+      },
+      "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00454652-bdrqgscvcp-portrait.jpg",
+      "slug": "killer-tamil"
     },
     "kinaru": {
       "bmsCode": "_t_kinaru",
@@ -94006,6 +94102,38 @@
       "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/romantic-affairs-et00526590-1796799880.jpg",
       "slug": "romantic-affairs"
     },
+    "romeo-idiot-desi-juliet": {
+      "bmsCode": null,
+      "landscape": {
+        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00104731-lx",
+        "file": "landscape-poster.jpg",
+        "height": 360,
+        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00104731-lxcxkvgpxs-portrait.jpg",
+        "quality": 51,
+        "size": 20271,
+        "sizeKB": 19.8,
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00104731-lxcxkvgpxs-portrait.jpg",
+        "type": "poster-bars",
+        "width": 640
+      },
+      "landscapeUrl": "",
+      "metadataHash": "854c75e002c5745f31c42c752bb2941bfcc3b7174667ec96b566d1f55e4ad6d2",
+      "moviesdbCode": "ET00104731",
+      "name": "Romeo Idiot Desi Juliet",
+      "poster": {
+        "file": "poster.jpg",
+        "height": 540,
+        "quality": 25,
+        "size": 20019,
+        "sizeKB": 19.55,
+        "sourceHash": "844243d83b67f923df5b4f22286b0d62271fa11363a6c1c73fc8820acb39b82c",
+        "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00104731-lxcxkvgpxs-portrait.jpg",
+        "type": "original",
+        "width": 360
+      },
+      "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00104731-lxcxkvgpxs-portrait.jpg",
+      "slug": "romeo-idiot-desi-juliet"
+    },
     "rona": {
       "bmsCode": "_t_rona",
       "landscape": {
@@ -98697,6 +98825,38 @@
       },
       "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/saudagar-et00002985-01-01-2018-01-12-38.jpg",
       "slug": "saudagar"
+    },
+    "saumya-ganesh": {
+      "bmsCode": null,
+      "landscape": {
+        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00109219-js",
+        "file": "landscape-poster.jpg",
+        "height": 360,
+        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00109219-jsmzfxrxzd-portrait.jpg",
+        "quality": 78,
+        "size": 20200,
+        "sizeKB": 19.73,
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00109219-jsmzfxrxzd-portrait.jpg",
+        "type": "poster-bars",
+        "width": 640
+      },
+      "landscapeUrl": "",
+      "metadataHash": "0793d3719a63cd69ce4a2db5909c26185d3d3c7d4024fef236ecc39b6b74d6e2",
+      "moviesdbCode": "ET00109219",
+      "name": "Saumya Ganesh",
+      "poster": {
+        "file": "poster.jpg",
+        "height": 600,
+        "quality": 46,
+        "size": 20376,
+        "sizeKB": 19.9,
+        "sourceHash": "dd389058c2bf2785f0c8a9506bbf092df23649b3ea95bdc791f57ceeef73b63f",
+        "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00109219-jsmzfxrxzd-portrait.jpg",
+        "type": "original",
+        "width": 400
+      },
+      "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00109219-jsmzfxrxzd-portrait.jpg",
+      "slug": "saumya-ganesh"
     },
     "sautela-sapoot": {
       "bmsCode": "ET00526293",
