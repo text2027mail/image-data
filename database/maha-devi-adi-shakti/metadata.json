@@ -1,0 +1,30 @@
+{
+  "codes": {
+    "moviesdb": "ET00523611"
+  },
+  "duration": null,
+  "genres": [],
+  "images": {
+    "landscape": {
+      "derived": true,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00523611-ysvkejxtzv-portrait.jpg",
+      "type": "poster-bars",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 540,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00523611-ysvkejxtzv-portrait.jpg",
+      "type": "original",
+      "width": 360
+    }
+  },
+  "languages": [],
+  "name": "Maha Devi Adi Shakti",
+  "rating": null,
+  "releaseDate": null,
+  "slug": "maha-devi-adi-shakti",
+  "version": 1
+}

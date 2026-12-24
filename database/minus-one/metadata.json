@@ -1,16 +1,21 @@
 {
   "codes": {
+    "bms": "ET00300504",
     "moviesdb": "ET00300504"
   },
-  "duration": null,
-  "genres": [],
+  "duration": "2 hrs 4 mins",
+  "genres": [
+    "Horror",
+    "Suspense",
+    "Thriller"
+  ],
   "images": {
     "landscape": {
-      "derived": true,
+      "derived": false,
       "file": "landscape-poster.jpg",
       "height": 360,
-      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00300504-cpdxnwknpc-portrait.jpg",
-      "type": "poster-bars",
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/minus-one-et00300504-06-11-2020-03-06-09.jpg",
+      "type": "original",
       "width": 640
     },
     "poster": {
@@ -23,7 +28,7 @@
   },
   "languages": [],
   "name": "Minus One",
-  "rating": null,
+  "rating": "UA",
   "releaseDate": "2026-12-24",
   "slug": "minus-one",
   "version": 1

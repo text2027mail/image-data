@@ -1,0 +1,30 @@
+{
+  "codes": {
+    "moviesdb": "ET00461109"
+  },
+  "duration": null,
+  "genres": [],
+  "images": {
+    "landscape": {
+      "derived": true,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00461109-kbryecvcct-portrait.jpg",
+      "type": "poster-bars",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 540,
+      "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00461109-kbryecvcct-portrait.jpg",
+      "type": "original",
+      "width": 360
+    }
+  },
+  "languages": [],
+  "name": "Superman: Man of Tomorrow",
+  "rating": null,
+  "releaseDate": null,
+  "slug": "superman-man-of-tomorrow",
+  "version": 1
+}
