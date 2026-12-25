@@ -20,8 +20,8 @@
     "poster": {
       "file": "poster.jpg",
       "height": 600,
-      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/paper-tiger-et00522380-1791970961.jpg",
-      "type": "original",
+      "sourceUrl": null,
+      "type": "fallback",
       "width": 400
     }
   },

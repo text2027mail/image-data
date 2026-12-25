@@ -4544,21 +4544,21 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/adhey-neevu-adhey-nenu-et00509354-1785239338.jpg",
-      "metadataHash": "6cb88a925a3817768d62b7f8058d372a589e27d00bfbbab11be551d9d6ae8df5",
+      "metadataHash": "adaea303a92ec1f6f80bccbc194181100187f96c1448df4211f8a403620fb5f2",
       "moviesdbCode": null,
       "name": "Adhey Neevu Adhey Nenu",
       "poster": {
-        "fallbackReason": "404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/adhey-neevu-adhey-nenu-et00509354-1785239338.jpg",
+        "fallbackReason": "no-poster-url",
         "file": "poster.jpg",
         "height": 600,
         "quality": 55,
         "size": 20341,
         "sizeKB": 19.86,
-        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/adhey-neevu-adhey-nenu-et00509354-1785239338.jpg",
+        "sourceUrl": "",
         "type": "fallback",
         "width": 400
       },
-      "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/adhey-neevu-adhey-nenu-et00509354-1785239338.jpg",
+      "posterUrl": "",
       "slug": "adhey-neevu-adhey-nenu"
     },
     "adhira": {
@@ -11259,6 +11259,38 @@
       },
       "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/avengers-infinity-war-et00053419-11-02-2017-08-16-41.jpg",
       "slug": "avengers-infinity-war"
+    },
+    "avengers-secret-wars": {
+      "bmsCode": null,
+      "landscape": {
+        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526718-lx",
+        "file": "landscape-poster.jpg",
+        "height": 360,
+        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526718-lxnuuwkkvs-portrait.jpg",
+        "quality": 95,
+        "size": 9767,
+        "sizeKB": 9.54,
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526718-lxnuuwkkvs-portrait.jpg",
+        "type": "poster-bars",
+        "width": 640
+      },
+      "landscapeUrl": "",
+      "metadataHash": "1c7e505145dcf89f0abedb92328ed0e1befe91542c7ab0c0c050aae6e58df058",
+      "moviesdbCode": "ET00526718",
+      "name": "Avengers: Secret Wars",
+      "poster": {
+        "file": "poster.jpg",
+        "height": 600,
+        "quality": 95,
+        "size": 19022,
+        "sizeKB": 18.58,
+        "sourceHash": "97ce32bb7fdc220ee40243064ad584632e715c2e6b673ff66c570d51d98ee320",
+        "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526718-lxnuuwkkvs-portrait.jpg",
+        "type": "original",
+        "width": 400
+      },
+      "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526718-lxnuuwkkvs-portrait.jpg",
+      "slug": "avengers-secret-wars"
     },
     "avihitham": {
       "bmsCode": "_t_avihitham",
@@ -39158,33 +39190,33 @@
     "gladiators-in-pursuit-of-challenges": {
       "bmsCode": null,
       "landscape": {
-        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00515926-cj",
+        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00515926-kb",
         "file": "landscape-poster.jpg",
         "height": 360,
-        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00515926-cjqmhxuefe-portrait.jpg",
+        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00515926-kbdmyepthk-portrait.jpg",
         "quality": 73,
-        "size": 20066,
-        "sizeKB": 19.6,
-        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00515926-cjqmhxuefe-portrait.jpg",
+        "size": 20055,
+        "sizeKB": 19.58,
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00515926-kbdmyepthk-portrait.jpg",
         "type": "poster-bars",
         "width": 640
       },
       "landscapeUrl": "",
-      "metadataHash": "fdcda2af953ed1909ad3aa5756fae90a5fb1963ddad24e116dc87e15838faad9",
+      "metadataHash": "f799edd828f3ea51309ccfa66fe58fa72d46627743d15b5fba37f8b94412a820",
       "moviesdbCode": "ET00515926",
       "name": "Gladiators: In Pursuit of Challenges",
       "poster": {
         "file": "poster.jpg",
         "height": 540,
         "quality": 31,
-        "size": 20173,
-        "sizeKB": 19.7,
-        "sourceHash": "c877f3ad330b7922a31d4ce48282bfff362bec7835b80c41cc225a7269f81fde",
-        "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00515926-cjqmhxuefe-portrait.jpg",
+        "size": 20188,
+        "sizeKB": 19.71,
+        "sourceHash": "f6979c37e58e64ca813934f62ac60f3244a9665831f8be153a1a8bd1c2dd38aa",
+        "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00515926-kbdmyepthk-portrait.jpg",
         "type": "original",
         "width": 360
       },
-      "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00515926-cjqmhxuefe-portrait.jpg",
+      "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00515926-kbdmyepthk-portrait.jpg",
       "slug": "gladiators-in-pursuit-of-challenges"
     },
     "gladiators-special-trailer-premiere": {
@@ -41199,33 +41231,33 @@
     "guns-and-gangs": {
       "bmsCode": null,
       "landscape": {
-        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00479680-la",
+        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00479680-uv",
         "file": "landscape-poster.jpg",
         "height": 360,
-        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00479680-lavbrqntpm-portrait.jpg",
+        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00479680-uvaenraqzt-portrait.jpg",
         "quality": 83,
-        "size": 20274,
-        "sizeKB": 19.8,
-        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00479680-lavbrqntpm-portrait.jpg",
+        "size": 20254,
+        "sizeKB": 19.78,
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00479680-uvaenraqzt-portrait.jpg",
         "type": "poster-bars",
         "width": 640
       },
       "landscapeUrl": "",
-      "metadataHash": "61578a728569e4352101be63ad9e8a0d991d47afc93b1eca79d865c56e01257b",
+      "metadataHash": "2b99d1476315059411d4aefc75db92ff55a1492134bbab9b65f2bb912e091fb5",
       "moviesdbCode": "ET00479680",
       "name": "Guns and Gangs",
       "poster": {
         "file": "poster.jpg",
         "height": 600,
         "quality": 39,
-        "size": 20384,
+        "size": 20385,
         "sizeKB": 19.91,
-        "sourceHash": "20047d399fd9824728146e441d6b2bd802d7686d882507b413555c6a4ce6396d",
-        "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00479680-lavbrqntpm-portrait.jpg",
+        "sourceHash": "cd80587b22b2f84f9d02eb142ff630b2078a98282b8b7bfcde9f731a7062e7a9",
+        "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00479680-uvaenraqzt-portrait.jpg",
         "type": "original",
         "width": 400
       },
-      "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00479680-lavbrqntpm-portrait.jpg",
+      "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00479680-uvaenraqzt-portrait.jpg",
       "slug": "guns-and-gangs"
     },
     "guntur-kaaram": {
@@ -42423,21 +42455,21 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/hanuman-ansh-et00507738-1784102084.jpg",
-      "metadataHash": "569380e2b79530785e44d9afdf7b5229737920b21a8816d44e11d475d74641a4",
+      "metadataHash": "7355bd31397e8098d6842048d4355bd6b072287ba9bfa023637182717f08b4d4",
       "moviesdbCode": null,
       "name": "Hanuman Ansh",
       "poster": {
-        "fallbackReason": "404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/hanuman-ansh-et00507738-1784102084.jpg",
+        "fallbackReason": "no-poster-url",
         "file": "poster.jpg",
         "height": 600,
         "quality": 68,
         "size": 20440,
         "sizeKB": 19.96,
-        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/hanuman-ansh-et00507738-1784102084.jpg",
+        "sourceUrl": "",
         "type": "fallback",
         "width": 400
       },
-      "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/hanuman-ansh-et00507738-1784102084.jpg",
+      "posterUrl": "",
       "slug": "hanuman-ansh"
     },
     "happy-be-happy": {
@@ -48582,21 +48614,21 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/jaan-lebe-ka-et00509502-1785241849.jpg",
-      "metadataHash": "01f52c800a261d2bb3c502ea8ba459a9258c247f3674bb15777784d91aba04c4",
+      "metadataHash": "aa8785c8adc4c3876adfbfa6567e93b19fe354f414e1273a47fc55fcb4776fe7",
       "moviesdbCode": null,
       "name": "Jaan Lebe Ka",
       "poster": {
-        "fallbackReason": "404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/jaan-lebe-ka-et00509502-1785241849.jpg",
+        "fallbackReason": "no-poster-url",
         "file": "poster.jpg",
         "height": 600,
         "quality": 69,
         "size": 20270,
         "sizeKB": 19.79,
-        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/jaan-lebe-ka-et00509502-1785241849.jpg",
+        "sourceUrl": "",
         "type": "fallback",
         "width": 400
       },
-      "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/jaan-lebe-ka-et00509502-1785241849.jpg",
+      "posterUrl": "",
       "slug": "jaan-lebe-ka"
     },
     "jaanam-terii-kasam": {
@@ -65299,33 +65331,33 @@
     "madanika": {
       "bmsCode": null,
       "landscape": {
-        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00499216-up",
+        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00499216-gx",
         "file": "landscape-poster.jpg",
         "height": 360,
-        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00499216-upxzgsgqjb-portrait.jpg",
-        "quality": 76,
-        "size": 20474,
-        "sizeKB": 19.99,
-        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00499216-upxzgsgqjb-portrait.jpg",
+        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00499216-gxbffsykpe-portrait.jpg",
+        "quality": 75,
+        "size": 20005,
+        "sizeKB": 19.54,
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00499216-gxbffsykpe-portrait.jpg",
         "type": "poster-bars",
         "width": 640
       },
       "landscapeUrl": "",
-      "metadataHash": "d0d536fce6ad4280fbddbb77ec2189a3533bf062c2c5dcca6cbdf42f0b69ac0f",
+      "metadataHash": "3f3550591dcc2f0103c6198ddb2e661078afb12fcabf1b6aaca9839436d93ac1",
       "moviesdbCode": "ET00499216",
       "name": "Madanika",
       "poster": {
         "file": "poster.jpg",
         "height": 600,
         "quality": 27,
-        "size": 19844,
-        "sizeKB": 19.38,
-        "sourceHash": "d9b0b8aae0b638ed339acdca100d41079abbe13841ff9e6abdb97c36ce816203",
-        "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00499216-upxzgsgqjb-portrait.jpg",
+        "size": 19856,
+        "sizeKB": 19.39,
+        "sourceHash": "3993880f4f642ae7b128186b724b667ddb685d2ee06447e9df52c7f8349a1dd0",
+        "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00499216-gxbffsykpe-portrait.jpg",
         "type": "original",
         "width": 400
       },
-      "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00499216-upxzgsgqjb-portrait.jpg",
+      "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00499216-gxbffsykpe-portrait.jpg",
       "slug": "madanika"
     },
     "maddane": {
@@ -70786,6 +70818,38 @@
       },
       "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/mein-to-palavade-bandhi-preet-et00505887-1783074988.jpg",
       "slug": "mein-to-palavade-bandhi-preet"
+    },
+    "mela": {
+      "bmsCode": null,
+      "landscape": {
+        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00516020-kd",
+        "file": "landscape-poster.jpg",
+        "height": 360,
+        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00516020-kdsjmreuwg-portrait.jpg",
+        "quality": 82,
+        "size": 20265,
+        "sizeKB": 19.79,
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00516020-kdsjmreuwg-portrait.jpg",
+        "type": "poster-bars",
+        "width": 640
+      },
+      "landscapeUrl": "",
+      "metadataHash": "9222aa418a397a43355116bded525a8ed7a93042002889da6bcd22dd5680fc6a",
+      "moviesdbCode": "ET00516020",
+      "name": "MELA",
+      "poster": {
+        "file": "poster.jpg",
+        "height": 600,
+        "quality": 39,
+        "size": 20391,
+        "sizeKB": 19.91,
+        "sourceHash": "d55a1d9eeb5ca0c4f326a76dbd5ebb3226be4cbb17e7f360b49b8baf8f608c4f",
+        "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00516020-kdsjmreuwg-portrait.jpg",
+        "type": "original",
+        "width": 400
+      },
+      "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00516020-kdsjmreuwg-portrait.jpg",
+      "slug": "mela"
     },
     "melcow-pondicherry": {
       "bmsCode": "_t_melcowpondicherry",
@@ -77023,21 +77087,21 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/nanna-kutty-et00526417-1795529221.jpg",
-      "metadataHash": "91514b57428199a4c4a991ae3dbf407f2524e1c48c231ec03ae547fa78e4378b",
+      "metadataHash": "a638a9a0da8d9623a47d72d2d35a56e1989e0e9fa115d055d646c6fff5ece129",
       "moviesdbCode": null,
       "name": "Nanna Kutty",
       "poster": {
-        "fallbackReason": "404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/nanna-kutty-et00526417-1795529221.jpg",
+        "fallbackReason": "no-poster-url",
         "file": "poster.jpg",
         "height": 600,
         "quality": 69,
         "size": 20353,
         "sizeKB": 19.88,
-        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/nanna-kutty-et00526417-1795529221.jpg",
+        "sourceUrl": "",
         "type": "fallback",
         "width": 400
       },
-      "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/nanna-kutty-et00526417-1795529221.jpg",
+      "posterUrl": "",
       "slug": "nanna-kutty"
     },
     "napaas": {
@@ -83412,21 +83476,21 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/paper-tiger-et00522380-1791970961.jpg",
-      "metadataHash": "3d2faca56f69464ae8102e91acd4e36a7c7dd4195489ad85cbd84736cebdbc97",
+      "metadataHash": "58b91da56cf4b8ec32c5e4758423cb459c3e9c173062643f9f5d6f563d5dc95c",
       "moviesdbCode": null,
       "name": "Paper Tiger",
       "poster": {
+        "fallbackReason": "no-poster-url",
         "file": "poster.jpg",
         "height": 600,
-        "quality": 79,
-        "size": 20274,
-        "sizeKB": 19.8,
-        "sourceHash": "e6c8162ee2910bacbe39d036de1d4db2cb24f87a465b70a4afe73b99756f37ac",
-        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/paper-tiger-et00522380-1791970961.jpg",
-        "type": "original",
+        "quality": 70,
+        "size": 20313,
+        "sizeKB": 19.84,
+        "sourceUrl": "",
+        "type": "fallback",
         "width": 400
       },
-      "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/paper-tiger-et00522380-1791970961.jpg",
+      "posterUrl": "",
       "slug": "paper-tiger"
     },
     "papitaicha-daba": {
@@ -95604,6 +95668,38 @@
       },
       "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/rudrabhishekam-et00518216-1789971619.jpg",
       "slug": "rudrabhishekam"
+    },
+    "rudrayogi": {
+      "bmsCode": null,
+      "landscape": {
+        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526348-vv",
+        "file": "landscape-poster.jpg",
+        "height": 360,
+        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526348-vvscjnjrdx-portrait.jpg",
+        "quality": 79,
+        "size": 20148,
+        "sizeKB": 19.68,
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526348-vvscjnjrdx-portrait.jpg",
+        "type": "poster-bars",
+        "width": 640
+      },
+      "landscapeUrl": "",
+      "metadataHash": "27b3306efbe886b740e58ced3e345e2de0a0bd2cc0ab50b92637a2a4ed19b3f3",
+      "moviesdbCode": "ET00526348",
+      "name": "Rudrayogi",
+      "poster": {
+        "file": "poster.jpg",
+        "height": 600,
+        "quality": 32,
+        "size": 20274,
+        "sizeKB": 19.8,
+        "sourceHash": "e71ee9ca7f94d304c0d2add153c29c7c03e04b1692bb3c4be6a288c2bfcdc8f1",
+        "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526348-vvscjnjrdx-portrait.jpg",
+        "type": "original",
+        "width": 400
+      },
+      "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526348-vvscjnjrdx-portrait.jpg",
+      "slug": "rudrayogi"
     },
     "ruff-and-tuff-kanya": {
       "bmsCode": "ET00523472",
@@ -110662,21 +110758,21 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/the-bose-files-sach-ya-sazish-et00509192-1785142816.jpg",
-      "metadataHash": "9e66e9c3186844344a88bd7cb1719572b8c8fa56d116939e7b6550e914cc6210",
+      "metadataHash": "518a0697770acd4521b6536273ec358b35b526caa8d4d60a3babfada177476d5",
       "moviesdbCode": null,
       "name": "The Bose Files: Sach Ya Sazish",
       "poster": {
-        "fallbackReason": "404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/the-bose-files-sach-ya-sazish-et00509192-1785142816.j",
+        "fallbackReason": "no-poster-url",
         "file": "poster.jpg",
         "height": 600,
         "quality": 51,
         "size": 20429,
         "sizeKB": 19.95,
-        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/the-bose-files-sach-ya-sazish-et00509192-1785142816.jpg",
+        "sourceUrl": "",
         "type": "fallback",
         "width": 400
       },
-      "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/the-bose-files-sach-ya-sazish-et00509192-1785142816.jpg",
+      "posterUrl": "",
       "slug": "the-bose-files-sach-ya-sazish"
     },
     "the-boy-and-the-dog": {
@@ -111798,33 +111894,33 @@
     "the-fountainhead": {
       "bmsCode": null,
       "landscape": {
-        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00076708-xm",
+        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00076708-df",
         "file": "landscape-poster.jpg",
         "height": 360,
-        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00076708-xmlupdzpnm-portrait.jpg",
+        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00076708-dfbqtzaeud-portrait.jpg",
         "quality": 95,
-        "size": 6538,
-        "sizeKB": 6.38,
-        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00076708-xmlupdzpnm-portrait.jpg",
+        "size": 6606,
+        "sizeKB": 6.45,
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00076708-dfbqtzaeud-portrait.jpg",
         "type": "poster-bars",
         "width": 640
       },
       "landscapeUrl": "",
-      "metadataHash": "2fc8dee4082eab4d921e9596556e05087ca06052d9ed4044465df32ffb8545e0",
+      "metadataHash": "c80b1eaeb62408aa9ef0e9b20f80ce962cd10850aba2ffbc7c673511098f95c1",
       "moviesdbCode": "ET00076708",
       "name": "The Fountainhead",
       "poster": {
         "file": "poster.jpg",
         "height": 600,
         "quality": 95,
-        "size": 10819,
-        "sizeKB": 10.57,
-        "sourceHash": "9424cf46ceacba7f5a26e71d692f00778b60ccf3140952d324b8256fea221da8",
-        "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00076708-xmlupdzpnm-portrait.jpg",
+        "size": 11105,
+        "sizeKB": 10.84,
+        "sourceHash": "c2d7d83e2110c84585bd5517c7785341d4cae7a54f607631e43d5a77df939aa3",
+        "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00076708-dfbqtzaeud-portrait.jpg",
         "type": "original",
         "width": 400
       },
-      "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00076708-xmlupdzpnm-portrait.jpg",
+      "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00076708-dfbqtzaeud-portrait.jpg",
       "slug": "the-fountainhead"
     },
     "the-furious": {
@@ -121905,21 +122001,21 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/victorian-psycho-et00526426-1795592909.jpg",
-      "metadataHash": "71020ab664aea1d7ada4fd95394626beeaf1643ef66170037f08bf49f5637e15",
+      "metadataHash": "d572444905bce7c4d969c5f6e7c9a2356c5f93a4845cb88cd4f5fba5c21a577b",
       "moviesdbCode": null,
       "name": "Victorian Psycho",
       "poster": {
+        "fallbackReason": "no-poster-url",
         "file": "poster.jpg",
         "height": 600,
-        "quality": 90,
-        "size": 19715,
-        "sizeKB": 19.25,
-        "sourceHash": "c3709e7520f4cee513a2e625a761111729c1bb6b58b1408652ac0c2e4c6cbf3b",
-        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/victorian-psycho-et00526426-1795592909.jpg",
-        "type": "original",
+        "quality": 65,
+        "size": 20418,
+        "sizeKB": 19.94,
+        "sourceUrl": "",
+        "type": "fallback",
         "width": 400
       },
-      "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/victorian-psycho-et00526426-1795592909.jpg",
+      "posterUrl": "",
       "slug": "victorian-psycho"
     },
     "video": {
@@ -125131,21 +125227,21 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/you-can-see-everything-et00526232-1794472661.jpg",
-      "metadataHash": "91e595df07239ed6589b41aac6fae6a5df67f9b91eda0b091f946bd9ed353f76",
+      "metadataHash": "654e42ec8a189267bdad9e5e9e3f15ca9186744d4ca7d7135e300c9f48878d4e",
       "moviesdbCode": null,
       "name": "You Can See Everything",
       "poster": {
+        "fallbackReason": "no-poster-url",
         "file": "poster.jpg",
         "height": 600,
-        "quality": 87,
-        "size": 20254,
-        "sizeKB": 19.78,
-        "sourceHash": "1cdf432d912e37759391d7bad41d74358be254b055c9a7c905ea0228ecb9a306",
-        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/you-can-see-everything-et00526232-1794472661.jpg",
-        "type": "original",
+        "quality": 57,
+        "size": 20377,
+        "sizeKB": 19.9,
+        "sourceUrl": "",
+        "type": "fallback",
         "width": 400
       },
-      "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/you-can-see-everything-et00526232-1794472661.jpg",
+      "posterUrl": "",
       "slug": "you-can-see-everything"
     },
     "you-me-and-tuscany": {
