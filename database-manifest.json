@@ -11293,21 +11293,21 @@
       "slug": "avihitham"
     },
     "avira": {
-      "bmsCode": null,
+      "bmsCode": "ET00526469",
       "landscape": {
-        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526469-bh",
         "file": "landscape-poster.jpg",
-        "height": 360,
-        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526469-bhpzysngmp-portrait.jpg",
-        "quality": 67,
-        "size": 20183,
-        "sizeKB": 19.71,
-        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526469-bhpzysngmp-portrait.jpg",
-        "type": "poster-bars",
-        "width": 640
+        "height": 324,
+        "quality": 29,
+        "resolvedUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/avira-et00526469-1795779168.jpg",
+        "size": 20373,
+        "sizeKB": 19.9,
+        "sourceHash": "97cddbdf690ef834fa1b3af44698c4f958ef0b7f6cb0dee8fbfffd42b8cbdf0f",
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/avira-et00526469-1795779168.jpg",
+        "type": "original",
+        "width": 576
       },
-      "landscapeUrl": "",
-      "metadataHash": "aff4d3d2fc9fcab3634c49df1f16cb873ca09dfd74230ce2a99126a2430c6f33",
+      "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/avira-et00526469-1795779168.jpg",
+      "metadataHash": "c6d003d6a017c3c562c0951487bda737031a5568d34bfedab35852f6185e9197",
       "moviesdbCode": "ET00526469",
       "name": "Avira",
       "poster": {
