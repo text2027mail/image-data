@@ -19,7 +19,7 @@
     "poster": {
       "file": "poster.jpg",
       "height": 600,
-      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/modern-missamma-et00526423-1795590664.jpg",
+      "sourceUrl": null,
       "type": "fallback",
       "width": 400
     }

@@ -20,7 +20,7 @@
     "poster": {
       "file": "poster.jpg",
       "height": 600,
-      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/pulavar-et00524370-1793101112.jpg",
+      "sourceUrl": null,
       "type": "fallback",
       "width": 400
     }
