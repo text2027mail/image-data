@@ -1,16 +1,19 @@
 {
   "codes": {
+    "bms": "ET00526710",
     "moviesdb": "ET00526710"
   },
-  "duration": null,
-  "genres": [],
+  "duration": "1 hr 58 mins",
+  "genres": [
+    "Drama"
+  ],
   "images": {
     "landscape": {
-      "derived": true,
+      "derived": false,
       "file": "landscape-poster.jpg",
       "height": 360,
-      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526710-ufepbxuecy-portrait.jpg",
-      "type": "poster-bars",
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/kasi-express-et00526710-1797778421.jpg",
+      "type": "original",
       "width": 640
     },
     "poster": {
@@ -23,7 +26,7 @@
   },
   "languages": [],
   "name": "Kasi Express",
-  "rating": null,
+  "rating": "UA13",
   "releaseDate": "2026-12-24",
   "slug": "kasi-express",
   "version": 1
