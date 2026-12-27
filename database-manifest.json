@@ -1481,21 +1481,21 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/5-centimetres-per-second-et00524296-1793107272.jpg",
-      "metadataHash": "e5a81ba1f41c80727f74530a7e978899f36f92195d4c5bb65b9fba407cda53c1",
+      "metadataHash": "02113481abc48a6577b485b6118c965c1c390beea735606497b0a61927a8df88",
       "moviesdbCode": null,
       "name": "5 Centimetres Per Second",
       "poster": {
+        "fallbackReason": "no-poster-url",
         "file": "poster.jpg",
         "height": 600,
-        "quality": 95,
-        "size": 16569,
-        "sizeKB": 16.18,
-        "sourceHash": "00d306b571e9f3f774c9ec179d56c0081ef0b3ecf259be1b865cfe32a14c3da8",
-        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/5-centimetres-per-second-et00524296-1793107272.jpg",
-        "type": "original",
+        "quality": 54,
+        "size": 20416,
+        "sizeKB": 19.94,
+        "sourceUrl": "",
+        "type": "fallback",
         "width": 400
       },
-      "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/5-centimetres-per-second-et00524296-1793107272.jpg",
+      "posterUrl": "",
       "slug": "5-centimetres-per-second"
     },
     "5-no-swapnomoy-lane": {
@@ -12871,21 +12871,21 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/ET00003802.jpg",
-      "metadataHash": "adc1824cde337c5fa21c1f3642e4f98e2566a412de125ac0190f132eb4369668",
+      "metadataHash": "f528b4314f1ee30e7c06349af6321c95e31bb24cdb865b00014ec603b1baf846",
       "moviesdbCode": null,
       "name": "Bal Ganesh 2",
       "poster": {
-        "fallbackReason": "404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/ET00003802.jpg",
+        "fallbackReason": "no-poster-url",
         "file": "poster.jpg",
         "height": 600,
         "quality": 69,
         "size": 20290,
         "sizeKB": 19.81,
-        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/ET00003802.jpg",
+        "sourceUrl": "",
         "type": "fallback",
         "width": 400
       },
-      "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/ET00003802.jpg",
+      "posterUrl": "",
       "slug": "bal-ganesh-2"
     },
     "bal-shivaji": {
@@ -19748,7 +19748,7 @@
       "slug": "calendar"
     },
     "canyon-coaster-terrific-dinosaurs-adventure-of-jet-cat-7d": {
-      "bmsCode": "_t_canyoncoasterterrificdinosaursadventureofjetcat",
+      "bmsCode": "ET00506102",
       "landscape": {
         "fallbackReason": "explicit-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/canyon-coaste",
         "file": "landscape-poster.jpg",
@@ -19761,21 +19761,21 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/canyon-coasterterrific-dinosaursadventure-of-jet-cat-7d-et00506102-1783177051.jpg",
-      "metadataHash": "1fb4e659a627700aa1d0b51cca07ba640881b1bfd3e27ac7992d33541d841a46",
+      "metadataHash": "dae4dc099114320f6c7a7f82ac388b03206e907d4a6803e314decc4cdf16ea9b",
       "moviesdbCode": null,
       "name": "Canyon Coaster+Terrific Dinosaurs+Adventure of Jet Cat (7D)",
       "poster": {
-        "fallbackReason": "no-poster-url",
         "file": "poster.jpg",
         "height": 600,
-        "quality": 47,
-        "size": 20335,
-        "sizeKB": 19.86,
-        "sourceUrl": "",
-        "type": "fallback",
+        "quality": 95,
+        "size": 10157,
+        "sizeKB": 9.92,
+        "sourceHash": "6f639a30f09cb3ce70a6b0400e07c612d6e997d1d11039547838d1d56741503f",
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/canyon-coasterterrific-dinosaursadventure-of-jet-cat-7d-et00506102-1783328739.jpg",
+        "type": "original",
         "width": 400
       },
-      "posterUrl": "",
+      "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/canyon-coasterterrific-dinosaursadventure-of-jet-cat-7d-et00506102-1783328739.jpg",
       "slug": "canyon-coaster-terrific-dinosaurs-adventure-of-jet-cat-7d"
     },
     "captain-america-brave-new-world": {
@@ -52209,21 +52209,21 @@
       "slug": "jujutsu-kaisen-shibuya-incident-special-edition-x-the-culling-game"
     },
     "jumanji-open-world": {
-      "bmsCode": null,
+      "bmsCode": "ET00493813",
       "landscape": {
-        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00493813-ym",
         "file": "landscape-poster.jpg",
-        "height": 360,
-        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00493813-ymthlfkajx-portrait.jpg",
-        "quality": 57,
-        "size": 20226,
-        "sizeKB": 19.75,
-        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00493813-ymthlfkajx-portrait.jpg",
-        "type": "poster-bars",
-        "width": 640
+        "height": 324,
+        "quality": 26,
+        "resolvedUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/jumanji-open-world-et00493813-1796886347.jpg",
+        "size": 20147,
+        "sizeKB": 19.67,
+        "sourceHash": "44708c45da9b0e714d5f1cfb6d8dfe1fcef05d83979381652f40088823e20b83",
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/jumanji-open-world-et00493813-1796886347.jpg",
+        "type": "original",
+        "width": 576
       },
-      "landscapeUrl": "",
-      "metadataHash": "5815114489edf7c2962d8c290396147bfe89f22a87e9594d2bf24676af3661a7",
+      "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/jumanji-open-world-et00493813-1796886347.jpg",
+      "metadataHash": "e77dfd8cd72e355eb65b5aa9b8ab5cbabe7d304ac0888f313a5727802eebbd1e",
       "moviesdbCode": "ET00493813",
       "name": "Jumanji: Open World",
       "poster": {
@@ -73436,6 +73436,38 @@
       "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00479117-ftassvyksy-portrait.jpg",
       "slug": "mon-maaney-na"
     },
+    "monster-2027": {
+      "bmsCode": null,
+      "landscape": {
+        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526754-kh",
+        "file": "landscape-poster.jpg",
+        "height": 360,
+        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526754-khafwkrkkr-portrait.jpg",
+        "quality": 95,
+        "size": 10281,
+        "sizeKB": 10.04,
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526754-khafwkrkkr-portrait.jpg",
+        "type": "poster-bars",
+        "width": 640
+      },
+      "landscapeUrl": "",
+      "metadataHash": "939b9c7f20b5cde432ee0119ee8581cecb27f74e187e81b7c221c1e03f2a81aa",
+      "moviesdbCode": "ET00526754",
+      "name": "Monster (2027)",
+      "poster": {
+        "file": "poster.jpg",
+        "height": 600,
+        "quality": 95,
+        "size": 19341,
+        "sizeKB": 18.89,
+        "sourceHash": "4c9cc29b0c418dd24420e383aa7a08e3dd77f48de55cf63f9a39ea1c9c277823",
+        "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526754-khafwkrkkr-portrait.jpg",
+        "type": "original",
+        "width": 400
+      },
+      "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526754-khafwkrkkr-portrait.jpg",
+      "slug": "monster-2027"
+    },
     "monster-the-ultimate": {
       "bmsCode": "_t_monstertheultimate",
       "landscape": {
@@ -89738,21 +89770,21 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/pyre-et00519811-1792405871.jpg",
-      "metadataHash": "9d37da218713ee31ea4c6323597a4469e13ddea7f51a74f6dab71ba95b21dc64",
+      "metadataHash": "6b39a22ff48afc7bad935881d118b7b60843a88d76a88b76fbcab975f1011a51",
       "moviesdbCode": null,
       "name": "Pyre",
       "poster": {
-        "fallbackReason": "404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/pyre-et00519811-1792405871.jpg",
+        "fallbackReason": "no-poster-url",
         "file": "poster.jpg",
         "height": 600,
         "quality": 76,
         "size": 20209,
         "sizeKB": 19.74,
-        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/pyre-et00519811-1792405871.jpg",
+        "sourceUrl": "",
         "type": "fallback",
         "width": 400
       },
-      "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/pyre-et00519811-1792405871.jpg",
+      "posterUrl": "",
       "slug": "pyre"
     },
     "queen": {
@@ -105613,21 +105645,21 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/spring-et00524539-1793203765.jpg",
-      "metadataHash": "8b4a7794a02bfcd70f34af2964e7bf30e2d690448e2ecb4bd1930962baf8b956",
+      "metadataHash": "e1125dbf3ea526b80d11ea0bb30f50e7a0de93362a89e8f1f2cb77e74e2f5629",
       "moviesdbCode": null,
       "name": "Spring",
       "poster": {
-        "fallbackReason": "404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/spring-et00524539-1793203765.jpg",
+        "fallbackReason": "no-poster-url",
         "file": "poster.jpg",
         "height": 600,
         "quality": 74,
         "size": 20437,
         "sizeKB": 19.96,
-        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/spring-et00524539-1793203765.jpg",
+        "sourceUrl": "",
         "type": "fallback",
         "width": 400
       },
-      "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/spring-et00524539-1793203765.jpg",
+      "posterUrl": "",
       "slug": "spring"
     },
     "sree-ayyappan": {
