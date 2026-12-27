@@ -3,7 +3,7 @@
     "bms": "ET00526713",
     "moviesdb": "ET00526713"
   },
-  "duration": "-",
+  "duration": "2 hrs 38 mins",
   "genres": [
     "Drama",
     "Mystery",
@@ -26,9 +26,11 @@
       "width": 400
     }
   },
-  "languages": [],
+  "languages": [
+    "Telugu"
+  ],
   "name": "Rendu Aakashalu",
-  "rating": null,
+  "rating": "UA13",
   "releaseDate": "2026-12-25",
   "slug": "rendu-aakashalu",
   "version": 1

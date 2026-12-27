@@ -25,7 +25,9 @@
       "width": 360
     }
   },
-  "languages": [],
+  "languages": [
+    "Tamil"
+  ],
   "name": "Irandu Vaanam",
   "rating": "UA13",
   "releaseDate": "2026-12-25",

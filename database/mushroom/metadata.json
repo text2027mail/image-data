@@ -26,7 +26,9 @@
       "width": 400
     }
   },
-  "languages": [],
+  "languages": [
+    "Bengali"
+  ],
   "name": "Mushroom",
   "rating": "A",
   "releaseDate": "2026-12-04",

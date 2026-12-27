@@ -11339,7 +11339,7 @@
         "width": 576
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/avira-et00526469-1795779168.jpg",
-      "metadataHash": "c6d003d6a017c3c562c0951487bda737031a5568d34bfedab35852f6185e9197",
+      "metadataHash": "4ab3c5149ec706670976e6646bd8730a0f5ad5b6f455f825a882f6c2a1c1c07d",
       "moviesdbCode": "ET00526469",
       "name": "Avira",
       "poster": {
@@ -20130,7 +20130,7 @@
       "slug": "cbi-5-the-brain-tamil"
     },
     "chaal-jeevi-laiye": {
-      "bmsCode": "_t_chaaljeevilaiye",
+      "bmsCode": "ET00093811",
       "landscape": {
         "file": "landscape-poster.jpg",
         "height": 360,
@@ -20144,7 +20144,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/chaal-jeevi-laiye-et00093811-15-10-2020-02-46-21.jpg",
-      "metadataHash": "af4a63d1a949941a2bb8ab883d9413642131bffceba0daedf5ae6f826f4668b1",
+      "metadataHash": "a12aade632498c4896cb2f5215529dc89fe767c2f35e76ee223d09d12dd214d7",
       "moviesdbCode": null,
       "name": "Chaal Jeevi Laiye",
       "poster": {
@@ -34143,7 +34143,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/family-wala-et00488145-1771504662.jpg",
-      "metadataHash": "c4260358105108b4bcd405ff28cb7f0cf00ead5cbade87dc121860162c8fa3e2",
+      "metadataHash": "06fc0f462967401e846a7da05e43e1bbc678cf61a126ed045dd73dfa6a0a74d7",
       "moviesdbCode": "ET00488145",
       "name": "Familywala",
       "poster": {
@@ -45675,7 +45675,7 @@
         "width": 640
       },
       "landscapeUrl": "",
-      "metadataHash": "eaeb46b53494e5891b99d522dbdd73e359742b50477ea94e3332f6a95d55a83d",
+      "metadataHash": "927bf9df63e46d094e043b9a387c62a18da796516b7f8032a1bcee787db24537",
       "moviesdbCode": "ET00516171",
       "name": "Hun Ane Anand",
       "poster": {
@@ -47752,7 +47752,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/irandu-vaanan-et00518849-1790241926.jpg",
-      "metadataHash": "ada0fc26cf8d2f76e543129dd9eb46cf65a848005a0660d924804e2a462c03a1",
+      "metadataHash": "88046d2c458e216d6000503a464bc862d23f92adccb21168cd866aa64faac60d",
       "moviesdbCode": "ET00518849",
       "name": "Irandu Vaanam",
       "poster": {
@@ -59887,7 +59887,7 @@
         "width": 640
       },
       "landscapeUrl": "",
-      "metadataHash": "cb30b49ea5999c6c4d1537cd9d631e28d04c64d57722e9d73f48272140b54d8b",
+      "metadataHash": "9d461c73be103fc0dabeec63f61cb26c8d9a8ca49dfb821ae41fedeb5025c14c",
       "moviesdbCode": "ET00526669",
       "name": "Kshanam Oka Maranam",
       "poster": {
@@ -75364,7 +75364,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/mushroom-et00526397-1795867644.jpg",
-      "metadataHash": "ac5feff0982ac78054cc4621e6e46af6843a9d46211d0a01eecebde58b61bb18",
+      "metadataHash": "b2fa58f001bf5430e8237bab0c34d9288a2b726f3c1327906752325dd683ff6b",
       "moviesdbCode": "ET00526397",
       "name": "Mushroom",
       "poster": {
@@ -77501,7 +77501,7 @@
         "width": 518
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/navu-tumba-olleyavaru-et00524809-1793505000.jpg",
-      "metadataHash": "10f72fd66048a13d1656a4b0ed4e6da303103937f3671a91e49e597bbea4e29a",
+      "metadataHash": "9497ca27d3e89d06f092bfb76c50623d9c03dcce6931589c8fac0921c9e1634a",
       "moviesdbCode": "ET00524809",
       "name": "Navu Tumba Olleyavaru",
       "poster": {
@@ -92391,7 +92391,7 @@
         "width": 640
       },
       "landscapeUrl": "",
-      "metadataHash": "5906b0dc97a60594bf68a7260ad2e25d259cc59127924ce7cd8bf6b572626ac1",
+      "metadataHash": "1c47ef0ba22fa4d35acc74ee7aeec961875af7dcfa3cfa5a6952d119aaf9722a",
       "moviesdbCode": "ET00521504",
       "name": "Ramarasa",
       "poster": {
@@ -93671,7 +93671,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/reality-et00526620-1797247990.jpg",
-      "metadataHash": "6dd947c78cc83246cb945ce436ad247b1ea47406da0b571a75d8537291cfaa28",
+      "metadataHash": "5c8d28619cfb9ad7b9540235085ad692087763f8c7de360cbd7855df378dbbe6",
       "moviesdbCode": "ET00526620",
       "name": "Reality",
       "poster": {
@@ -94021,7 +94021,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/rendu-aakashalu-et00526713-1797920811.jpg",
-      "metadataHash": "f93f839cb2dddb6b698f7c5d1404b10f443332c6692a9ec9450fc44970d846cd",
+      "metadataHash": "ec1bbe3d43903e52e3d18656a14ed91ac254236c4ea2993680529b9d8e4602b2",
       "moviesdbCode": "ET00526713",
       "name": "Rendu Aakashalu",
       "poster": {
