@@ -24,7 +24,9 @@
       "width": 400
     }
   },
-  "languages": [],
+  "languages": [
+    "Telugu"
+  ],
   "name": "Simhadri (Telugu)",
   "rating": "13+",
   "releaseDate": "2003-07-09",

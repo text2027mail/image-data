@@ -18409,7 +18409,7 @@
       "slug": "boonie-bears-the-hidden-protector"
     },
     "border-2": {
-      "bmsCode": "_t_border2",
+      "bmsCode": "ET00401449",
       "landscape": {
         "file": "landscape-poster.jpg",
         "height": 360,
@@ -18423,7 +18423,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/border-2-et00401449-1768546422.jpg",
-      "metadataHash": "b982ec9e734a3c1679b211d13c89f1a598667558b710bc5f3b93adb7ab546942",
+      "metadataHash": "56ce1bb6ef6c79a49e3b1bba2897083f51b43378aeb168ccbc44ff6a4ba80f77",
       "moviesdbCode": "ET00401449",
       "name": "Border 2",
       "poster": {
@@ -63604,7 +63604,7 @@
       "slug": "lost-in-fear-ride-in-the-mines-tomb-of-pharaoh-1-7d"
     },
     "lost-in-fear-the-house-of-dead-tomb-of-pharaoh-1-7d": {
-      "bmsCode": "_t_lostinfearthehouseofdeadtombofpharaoh1",
+      "bmsCode": "ET00493704",
       "landscape": {
         "file": "landscape-poster.jpg",
         "height": 360,
@@ -63618,7 +63618,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/lost-in-fear-the-house-of-dead-tomb-of-pharaoh-1-7d-et00493704-1775031644.jpg",
-      "metadataHash": "408bd20ed5cc529aa85e57c4a867e88490e1fa47550b08cb725fc7a0963f904c",
+      "metadataHash": "84e7f1c76da6c7d526a7b6a532dc51868722992ac87ab9d5e1d886f4f5146f8a",
       "moviesdbCode": null,
       "name": "Lost in Fear, The House of Dead, Tomb of Pharaoh 1 (7D)",
       "poster": {
@@ -87618,7 +87618,7 @@
       "slug": "predator-badlands"
     },
     "prehistoric-adventure-7d-scary-house-polar-roller-coaster-7d": {
-      "bmsCode": "_t_prehistoricadventure7dscaryhousepolarrollercoaster",
+      "bmsCode": "ET00478898",
       "landscape": {
         "file": "landscape-poster.jpg",
         "height": 360,
@@ -87632,7 +87632,7 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/prehistoric-adventure-7d-scary-house-polar-roller-coaster-7d-et00478898-1766988555.jpg",
-      "metadataHash": "c76d7422d540042728bb6343ceea946aa5ac4dcf8e7f0185e6c063a91613d3f1",
+      "metadataHash": "4d8622b1468281de989320fe3216836826fd38bf788ae552fb4534c93f6b4f8f",
       "moviesdbCode": null,
       "name": "Prehistoric Adventure 7D, Scary House, Polar Roller Coaster (7D)",
       "poster": {
@@ -103442,7 +103442,7 @@
         "width": 576
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/simhadri-telugu-et00312439-07-07-2021-06-18-39.jpg",
-      "metadataHash": "d559328711fbb89f8986826c62d4d863275913a281ef92f0d25966ecec102af4",
+      "metadataHash": "9c4d21a0cf45bdb665a879c7a491c2c7c2094559a9d2b25568d51f7886eec27a",
       "moviesdbCode": null,
       "name": "Simhadri (Telugu)",
       "poster": {
