@@ -13973,6 +13973,38 @@
       "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00480030-mltqdxsqha-portrait.jpg",
       "slug": "bebe-main-badmash-banuga"
     },
+    "bedford-park": {
+      "bmsCode": null,
+      "landscape": {
+        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526781-yq",
+        "file": "landscape-poster.jpg",
+        "height": 360,
+        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526781-yqesbmbeta-portrait.jpg",
+        "quality": 95,
+        "size": 10281,
+        "sizeKB": 10.04,
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526781-yqesbmbeta-portrait.jpg",
+        "type": "poster-bars",
+        "width": 640
+      },
+      "landscapeUrl": "",
+      "metadataHash": "a1e5b22dc1272f6205e466a6a93dda68607e1054580ba72953345eb323f7ac1d",
+      "moviesdbCode": "ET00526781",
+      "name": "Bedford Park",
+      "poster": {
+        "file": "poster.jpg",
+        "height": 600,
+        "quality": 95,
+        "size": 19341,
+        "sizeKB": 18.89,
+        "sourceHash": "4c9cc29b0c418dd24420e383aa7a08e3dd77f48de55cf63f9a39ea1c9c277823",
+        "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526781-yqesbmbeta-portrait.jpg",
+        "type": "original",
+        "width": 400
+      },
+      "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526781-yqesbmbeta-portrait.jpg",
+      "slug": "bedford-park"
+    },
     "beedi-baduku": {
       "bmsCode": null,
       "landscape": {
@@ -19527,19 +19559,19 @@
     "bunker": {
       "bmsCode": null,
       "landscape": {
-        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526724-pp",
+        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526724-vk",
         "file": "landscape-poster.jpg",
         "height": 360,
-        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526724-ppxzuvzjpg-portrait.jpg",
+        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526724-vknxxgctdf-portrait.jpg",
         "quality": 87,
         "size": 20281,
         "sizeKB": 19.81,
-        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526724-ppxzuvzjpg-portrait.jpg",
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526724-vknxxgctdf-portrait.jpg",
         "type": "poster-bars",
         "width": 640
       },
       "landscapeUrl": "",
-      "metadataHash": "0ba2b158cee8f0830c7ef4d115f0e0b56b13428e2dc9ed449242994fa3ac7727",
+      "metadataHash": "e1a17938f823c7155834192eed84f7a0faa06c2454730377db1864714083dffc",
       "moviesdbCode": "ET00526724",
       "name": "Bunker",
       "poster": {
@@ -19549,11 +19581,11 @@
         "size": 20244,
         "sizeKB": 19.77,
         "sourceHash": "5d0d50a53360e9f95b592f9bee3b6445e4ae70321974af17648f270346c1f1ee",
-        "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526724-ppxzuvzjpg-portrait.jpg",
+        "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526724-vknxxgctdf-portrait.jpg",
         "type": "original",
         "width": 400
       },
-      "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526724-ppxzuvzjpg-portrait.jpg",
+      "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526724-vknxxgctdf-portrait.jpg",
       "slug": "bunker"
     },
     "businessman": {
@@ -21282,33 +21314,33 @@
     "chaser": {
       "bmsCode": null,
       "landscape": {
-        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00349129-ud",
+        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00349129-qs",
         "file": "landscape-poster.jpg",
         "height": 360,
-        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00349129-udqdrjqgbx-portrait.jpg",
-        "quality": 84,
-        "size": 20221,
-        "sizeKB": 19.75,
-        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00349129-udqdrjqgbx-portrait.jpg",
+        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00349129-qsqnyfallb-portrait.jpg",
+        "quality": 70,
+        "size": 20346,
+        "sizeKB": 19.87,
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00349129-qsqnyfallb-portrait.jpg",
         "type": "poster-bars",
         "width": 640
       },
       "landscapeUrl": "",
-      "metadataHash": "6face98ecef78e97e96c0575daed08b174f297bfbd99a81a40c4ba0cd056f8d8",
+      "metadataHash": "4628e7b4282f162e6549b69f1636d2dde432b9931abc570ce51e71c54580be27",
       "moviesdbCode": "ET00349129",
       "name": "Chaser",
       "poster": {
         "file": "poster.jpg",
-        "height": 600,
-        "quality": 40,
-        "size": 20467,
-        "sizeKB": 19.99,
-        "sourceHash": "9d00e92ed54cb4696f4f31d8734bbceb9a30baf2fc54ae462c6f56ef265050f4",
-        "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00349129-udqdrjqgbx-portrait.jpg",
+        "height": 540,
+        "quality": 30,
+        "size": 20282,
+        "sizeKB": 19.81,
+        "sourceHash": "97d4d582f3cec0b71100e1826f9cf1e9c13c0982bf4dafe49d0ea290de7e4159",
+        "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00349129-qsqnyfallb-portrait.jpg",
         "type": "original",
-        "width": 400
+        "width": 360
       },
-      "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00349129-udqdrjqgbx-portrait.jpg",
+      "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00349129-qsqnyfallb-portrait.jpg",
       "slug": "chaser"
     },
     "chasing-rahul": {
@@ -35865,6 +35897,38 @@
       "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00467862-ruebydrlaq-portrait.jpg",
       "slug": "flirt-kannada"
     },
+    "flywheel-ignition-of-the-soul": {
+      "bmsCode": null,
+      "landscape": {
+        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526769-xz",
+        "file": "landscape-poster.jpg",
+        "height": 360,
+        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526769-xzgaxgjwxv-portrait.jpg",
+        "quality": 81,
+        "size": 20056,
+        "sizeKB": 19.59,
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526769-xzgaxgjwxv-portrait.jpg",
+        "type": "poster-bars",
+        "width": 640
+      },
+      "landscapeUrl": "",
+      "metadataHash": "c92a353378976ca65325701c73f4cddd37cb6b6549fc68e318cb24479f205214",
+      "moviesdbCode": "ET00526769",
+      "name": "Flywheel: Ignition of the Soul",
+      "poster": {
+        "file": "poster.jpg",
+        "height": 600,
+        "quality": 31,
+        "size": 20340,
+        "sizeKB": 19.86,
+        "sourceHash": "029c08736b093a1a4c1d0a7db25d9c6f2de2f6db0fd264368322f564fb91c450",
+        "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526769-xzgaxgjwxv-portrait.jpg",
+        "type": "original",
+        "width": 400
+      },
+      "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526769-xzgaxgjwxv-portrait.jpg",
+      "slug": "flywheel-ignition-of-the-soul"
+    },
     "focker-in-law": {
       "bmsCode": "ET00504811",
       "landscape": {
@@ -42471,6 +42535,38 @@
       },
       "posterUrl": "",
       "slug": "hanuman-ansh"
+    },
+    "happiloop": {
+      "bmsCode": null,
+      "landscape": {
+        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526775-gc",
+        "file": "landscape-poster.jpg",
+        "height": 360,
+        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526775-gcgualdclg-portrait.jpg",
+        "quality": 72,
+        "size": 20155,
+        "sizeKB": 19.68,
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526775-gcgualdclg-portrait.jpg",
+        "type": "poster-bars",
+        "width": 640
+      },
+      "landscapeUrl": "",
+      "metadataHash": "1a89cb84c3d76deec5a882c784e8102ebc79e65cac68e2df59589fb3fd9f55a0",
+      "moviesdbCode": "ET00526775",
+      "name": "Happiloop",
+      "poster": {
+        "file": "poster.jpg",
+        "height": 540,
+        "quality": 30,
+        "size": 20447,
+        "sizeKB": 19.97,
+        "sourceHash": "affb0e31d41b1e71378a836539b61744e923e66cf8da371e3975adcefcb9d45e",
+        "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526775-gcgualdclg-portrait.jpg",
+        "type": "original",
+        "width": 360
+      },
+      "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526775-gcgualdclg-portrait.jpg",
+      "slug": "happiloop"
     },
     "happy-be-happy": {
       "bmsCode": "_t_happybehappy",
@@ -58787,6 +58883,38 @@
       "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00481621-mjnvcvxugq-portrait.jpg",
       "slug": "kisholoyer-golpo"
     },
+    "kisi-ko-batana-mat": {
+      "bmsCode": null,
+      "landscape": {
+        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526774-zr",
+        "file": "landscape-poster.jpg",
+        "height": 360,
+        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526774-zrvkdxxpfk-portrait.jpg",
+        "quality": 87,
+        "size": 19645,
+        "sizeKB": 19.18,
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526774-zrvkdxxpfk-portrait.jpg",
+        "type": "poster-bars",
+        "width": 640
+      },
+      "landscapeUrl": "",
+      "metadataHash": "187d6f92647aef58a1517589044729dff1a79ca511ca7a35fa5bde10beaa38dd",
+      "moviesdbCode": "ET00526774",
+      "name": "Kisi Ko Batana Mat",
+      "poster": {
+        "file": "poster.jpg",
+        "height": 600,
+        "quality": 52,
+        "size": 20386,
+        "sizeKB": 19.91,
+        "sourceHash": "159c393aea66b66385526c64637737231c8e537f86a3b190efe889ca6475a118",
+        "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526774-zrvkdxxpfk-portrait.jpg",
+        "type": "original",
+        "width": 400
+      },
+      "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526774-zrvkdxxpfk-portrait.jpg",
+      "slug": "kisi-ko-batana-mat"
+    },
     "kismat-talkies": {
       "bmsCode": null,
       "landscape": {
@@ -59585,6 +59713,38 @@
       },
       "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/kotigobba-et00492666-1774342299.jpg",
       "slug": "kotigobba"
+    },
+    "kounteya": {
+      "bmsCode": null,
+      "landscape": {
+        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00462849-ru",
+        "file": "landscape-poster.jpg",
+        "height": 360,
+        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00462849-ruvpwfzrmt-portrait.jpg",
+        "quality": 83,
+        "size": 20255,
+        "sizeKB": 19.78,
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00462849-ruvpwfzrmt-portrait.jpg",
+        "type": "poster-bars",
+        "width": 640
+      },
+      "landscapeUrl": "",
+      "metadataHash": "79a91b9b91a9ea9458cabdbdb070b4d693932403c5d27b9059a6d14aee9e6bc3",
+      "moviesdbCode": "ET00462849",
+      "name": "Kounteya",
+      "poster": {
+        "file": "poster.jpg",
+        "height": 600,
+        "quality": 39,
+        "size": 20394,
+        "sizeKB": 19.92,
+        "sourceHash": "89e8e84a75421c1d6536f283a0e5d9f1d60ca7daa01944b3708f269a8f2e5f19",
+        "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00462849-ruvpwfzrmt-portrait.jpg",
+        "type": "original",
+        "width": 400
+      },
+      "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00462849-ruvpwfzrmt-portrait.jpg",
+      "slug": "kounteya"
     },
     "kranti": {
       "bmsCode": "_t_kranti",
@@ -69543,6 +69703,38 @@
       "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00524625-qyhhblqcuc-portrait.jpg",
       "slug": "marriage-party"
     },
+    "marriage-story": {
+      "bmsCode": null,
+      "landscape": {
+        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526772-qu",
+        "file": "landscape-poster.jpg",
+        "height": 360,
+        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526772-quqjyyvpbh-portrait.jpg",
+        "quality": 64,
+        "size": 20167,
+        "sizeKB": 19.69,
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526772-quqjyyvpbh-portrait.jpg",
+        "type": "poster-bars",
+        "width": 640
+      },
+      "landscapeUrl": "",
+      "metadataHash": "40a3105224b559f6844247ffcf697ac6d1c7e5d6a13540e0c592d73feb8cba6f",
+      "moviesdbCode": "ET00526772",
+      "name": "Marriage Story",
+      "poster": {
+        "file": "poster.jpg",
+        "height": 540,
+        "quality": 25,
+        "size": 20134,
+        "sizeKB": 19.66,
+        "sourceHash": "a2c25eb800f1ab6146a37afd0c49549aca8a58f0cb6f0235c1a4180017512b61",
+        "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526772-quqjyyvpbh-portrait.jpg",
+        "type": "original",
+        "width": 360
+      },
+      "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526772-quqjyyvpbh-portrait.jpg",
+      "slug": "marriage-story"
+    },
     "martin": {
       "bmsCode": "_t_martin",
       "landscape": {
@@ -79342,33 +79534,33 @@
     "not-alone": {
       "bmsCode": null,
       "landscape": {
-        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00509875-nu",
+        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00509875-au",
         "file": "landscape-poster.jpg",
         "height": 360,
-        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00509875-nuksbsvtqf-portrait.jpg",
-        "quality": 93,
-        "size": 19804,
-        "sizeKB": 19.34,
-        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00509875-nuksbsvtqf-portrait.jpg",
+        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00509875-aubjsqqymy-portrait.jpg",
+        "quality": 87,
+        "size": 19763,
+        "sizeKB": 19.3,
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00509875-aubjsqqymy-portrait.jpg",
         "type": "poster-bars",
         "width": 640
       },
       "landscapeUrl": "",
-      "metadataHash": "d3a9c62eba1a6e33597659d1ffcfdb24e55f110918afd6a7e7e7524af56401d0",
+      "metadataHash": "0ef9cd73663fb5741afe9fcdab26e8b87b8a2216d170b94ab5138e4b18411c24",
       "moviesdbCode": "ET00509875",
       "name": "Not Alone",
       "poster": {
         "file": "poster.jpg",
         "height": 600,
-        "quality": 75,
-        "size": 20082,
-        "sizeKB": 19.61,
-        "sourceHash": "296cbd9454f5fe15ab3abc1817b13aef27bbd10a786f6829c60e11e0905fc217",
-        "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00509875-nuksbsvtqf-portrait.jpg",
+        "quality": 57,
+        "size": 20302,
+        "sizeKB": 19.83,
+        "sourceHash": "e77f3a87bfe9062098bb2405b8c3259bbda1ec8bcb12a79e8f1bfe004ade658d",
+        "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00509875-aubjsqqymy-portrait.jpg",
         "type": "original",
         "width": 400
       },
-      "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00509875-nuksbsvtqf-portrait.jpg",
+      "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00509875-aubjsqqymy-portrait.jpg",
       "slug": "not-alone"
     },
     "nova": {
@@ -111799,33 +111991,33 @@
     "the-exorcist-martyrs": {
       "bmsCode": null,
       "landscape": {
-        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00522913-us",
+        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00522913-hj",
         "file": "landscape-poster.jpg",
         "height": 360,
-        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00522913-ushpwjmckt-portrait.jpg",
-        "quality": 91,
-        "size": 20166,
-        "sizeKB": 19.69,
-        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00522913-ushpwjmckt-portrait.jpg",
+        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00522913-hjegjzvcqj-portrait.jpg",
+        "quality": 89,
+        "size": 20030,
+        "sizeKB": 19.56,
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00522913-hjegjzvcqj-portrait.jpg",
         "type": "poster-bars",
         "width": 640
       },
       "landscapeUrl": "",
-      "metadataHash": "79c7fe5dd381f70734fbc1960a7a1a86e0d1a08026f8d2a22e988ddcf1b6aaef",
+      "metadataHash": "e65f2ffde73883719750f9ad1903adafa25b6bf63057344d56985f808c3c43f8",
       "moviesdbCode": "ET00522913",
       "name": "The Exorcist: Martyrs",
       "poster": {
         "file": "poster.jpg",
         "height": 600,
-        "quality": 63,
-        "size": 20316,
-        "sizeKB": 19.84,
-        "sourceHash": "8acea27052b1a804f7a6526e945a8865dab813cef337cdea138b8aa4fb5c6295",
-        "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00522913-ushpwjmckt-portrait.jpg",
+        "quality": 57,
+        "size": 20442,
+        "sizeKB": 19.96,
+        "sourceHash": "5445d8e8a328ec1154a226d1df94cb2cb5e674a524cfcbd4c8804ecfcd0c1244",
+        "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00522913-hjegjzvcqj-portrait.jpg",
         "type": "original",
         "width": 400
       },
-      "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00522913-ushpwjmckt-portrait.jpg",
+      "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00522913-hjegjzvcqj-portrait.jpg",
       "slug": "the-exorcist-martyrs"
     },
     "the-face-of-the-faceless": {
@@ -124094,6 +124286,38 @@
       },
       "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00493955-makqaqvvsy-portrait.jpg",
       "slug": "whispers-of-the-river"
+    },
+    "white-umbrella": {
+      "bmsCode": null,
+      "landscape": {
+        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526764-hf",
+        "file": "landscape-poster.jpg",
+        "height": 360,
+        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526764-hfubrkzqsj-portrait.jpg",
+        "quality": 83,
+        "size": 20094,
+        "sizeKB": 19.62,
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526764-hfubrkzqsj-portrait.jpg",
+        "type": "poster-bars",
+        "width": 640
+      },
+      "landscapeUrl": "",
+      "metadataHash": "fcf7df61e2388dc83f495228782aec0d041ee6796f7de865f5fd8bd9548e5e70",
+      "moviesdbCode": "ET00526764",
+      "name": "White Umbrella",
+      "poster": {
+        "file": "poster.jpg",
+        "height": 600,
+        "quality": 41,
+        "size": 20326,
+        "sizeKB": 19.85,
+        "sourceHash": "6201809d48cd050c9e97d2ff1d65f80b32814d2d4f3629dc03fb7a1970b403c5",
+        "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526764-hfubrkzqsj-portrait.jpg",
+        "type": "original",
+        "width": 400
+      },
+      "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526764-hfubrkzqsj-portrait.jpg",
+      "slug": "white-umbrella"
     },
     "wicked": {
       "bmsCode": "_t_wicked",
