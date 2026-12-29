@@ -27,7 +27,10 @@
       "width": 324
     }
   },
-  "languages": [],
+  "languages": [
+    "English",
+    "Hindi"
+  ],
   "name": "Jumanji: Open World",
   "rating": "UA16",
   "releaseDate": "2026-12-31",

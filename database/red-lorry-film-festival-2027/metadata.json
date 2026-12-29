@@ -28,7 +28,9 @@
       "width": 400
     }
   },
-  "languages": [],
+  "languages": [
+    "Multi Language"
+  ],
   "name": "Red Lorry Film Festival 2027",
   "rating": null,
   "releaseDate": "2027-03-19",
