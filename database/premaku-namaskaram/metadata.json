@@ -1,16 +1,20 @@
 {
   "codes": {
+    "bms": "ET00526696",
     "moviesdb": "ET00526696"
   },
-  "duration": null,
-  "genres": [],
+  "duration": "-",
+  "genres": [
+    "Drama",
+    "Romantic"
+  ],
   "images": {
     "landscape": {
-      "derived": true,
+      "derived": false,
       "file": "landscape-poster.jpg",
       "height": 360,
-      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526696-ejzsyyeylr-portrait.jpg",
-      "type": "poster-bars",
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/premaku-namaskaram-et00526696-1797514658.jpg",
+      "type": "original",
       "width": 640
     },
     "poster": {
