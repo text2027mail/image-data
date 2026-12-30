@@ -2871,6 +2871,38 @@
       "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/aakkuvai-kappai-et00515628-1788517638.jpg",
       "slug": "aakkuvai-kappai"
     },
+    "aakruti": {
+      "bmsCode": null,
+      "landscape": {
+        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526789-gz",
+        "file": "landscape-poster.jpg",
+        "height": 360,
+        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526789-gzexqqdkxp-portrait.jpg",
+        "quality": 67,
+        "size": 20110,
+        "sizeKB": 19.64,
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526789-gzexqqdkxp-portrait.jpg",
+        "type": "poster-bars",
+        "width": 640
+      },
+      "landscapeUrl": "",
+      "metadataHash": "f69689ab46f37d83e94de11ce994f743a8b15c450ecb51ebb73dc98b387e8305",
+      "moviesdbCode": "ET00526789",
+      "name": "Aakruti",
+      "poster": {
+        "file": "poster.jpg",
+        "height": 540,
+        "quality": 28,
+        "size": 20467,
+        "sizeKB": 19.99,
+        "sourceHash": "5ed97eaf42921607db6bdc57280d562b781b8938d5e61e78241980c812913bb7",
+        "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526789-gzexqqdkxp-portrait.jpg",
+        "type": "original",
+        "width": 360
+      },
+      "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526789-gzexqqdkxp-portrait.jpg",
+      "slug": "aakruti"
+    },
     "aali-mothi-shahani": {
       "bmsCode": "_t_aalimothishahani",
       "landscape": {
@@ -12793,6 +12825,38 @@
       },
       "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/baipan-bhari-deva-et00355365-1686835658.jpg",
       "slug": "baipan-bhari-deva"
+    },
+    "bairavaa": {
+      "bmsCode": "ET00046078",
+      "landscape": {
+        "file": "landscape-poster.jpg",
+        "height": 324,
+        "quality": 30,
+        "resolvedUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/bairavaa-et00046078-11-11-2020-05-26-32.jpg",
+        "size": 20344,
+        "sizeKB": 19.87,
+        "sourceHash": "963506529cf9f6236d49ea7de9582e68cc633b8c6cdacac8a422241b0ebf913b",
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/bairavaa-et00046078-11-11-2020-05-26-32.jpg",
+        "type": "original",
+        "width": 576
+      },
+      "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/bairavaa-et00046078-11-11-2020-05-26-32.jpg",
+      "metadataHash": "d375685b8251462e1a47daa87d3fd36fcf07247b367364cb69a5523535d8cc77",
+      "moviesdbCode": null,
+      "name": "Bairavaa",
+      "poster": {
+        "file": "poster.jpg",
+        "height": 600,
+        "quality": 72,
+        "size": 20427,
+        "sizeKB": 19.95,
+        "sourceHash": "3e90aba12563f06e2730ca8d86dcc2cef7c2fe7954cc4130734f388d22d460d1",
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/bairavaa-et00046078-11-11-2020-05-26-32.jpg",
+        "type": "original",
+        "width": 400
+      },
+      "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/bairavaa-et00046078-11-11-2020-05-26-32.jpg",
+      "slug": "bairavaa"
     },
     "baj-gaya-baja": {
       "bmsCode": "_t_bajgayabaja",
@@ -22940,6 +23004,70 @@
       },
       "posterUrl": "",
       "slug": "cinema-chupista-mava"
+    },
+    "circle": {
+      "bmsCode": null,
+      "landscape": {
+        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526792-cl",
+        "file": "landscape-poster.jpg",
+        "height": 360,
+        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526792-clruqugttu-portrait.jpg",
+        "quality": 78,
+        "size": 20042,
+        "sizeKB": 19.57,
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526792-clruqugttu-portrait.jpg",
+        "type": "poster-bars",
+        "width": 640
+      },
+      "landscapeUrl": "",
+      "metadataHash": "0fc63f57effafb528c2f489a2a1bf9ad2a8b39671da3a9f7414db951c3bde52b",
+      "moviesdbCode": "ET00526792",
+      "name": "Circle",
+      "poster": {
+        "file": "poster.jpg",
+        "height": 600,
+        "quality": 29,
+        "size": 20061,
+        "sizeKB": 19.59,
+        "sourceHash": "0f167d0eb6f5aeb9f5ecfa5601be9ea6686e13407c39fe28214bbbc2a5e2ccfe",
+        "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526792-clruqugttu-portrait.jpg",
+        "type": "original",
+        "width": 400
+      },
+      "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526792-clruqugttu-portrait.jpg",
+      "slug": "circle"
+    },
+    "citizen": {
+      "bmsCode": "ET00526770",
+      "landscape": {
+        "file": "landscape-poster.jpg",
+        "height": 360,
+        "quality": 60,
+        "resolvedUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/citizen-et00526770-1798546409.jpg",
+        "size": 20472,
+        "sizeKB": 19.99,
+        "sourceHash": "d9303cffc2d0f7077cf6af3485848d06c0ddca9df5f52fffb020c2be1098e359",
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/citizen-et00526770-1798546409.jpg",
+        "type": "original",
+        "width": 640
+      },
+      "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/citizen-et00526770-1798546409.jpg",
+      "metadataHash": "3ae33cd3ac067721d7d030bbb108fa0878ed5d57236c5d50d8588f5116418a56",
+      "moviesdbCode": null,
+      "name": "Citizen",
+      "poster": {
+        "file": "poster.jpg",
+        "height": 600,
+        "quality": 90,
+        "size": 20261,
+        "sizeKB": 19.79,
+        "sourceHash": "7f6dc4526f54afe7b38b114d25520ea01ffa55bd2e8f25a9e4ae652b201c577e",
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/citizen-et00526770-1798546409.jpg",
+        "type": "original",
+        "width": 400
+      },
+      "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/citizen-et00526770-1798546409.jpg",
+      "slug": "citizen"
     },
     "citylights": {
       "bmsCode": "_t_citylights",
@@ -40812,6 +40940,38 @@
       "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/guardians-the-superheroes-et00053755-1769754860.jpg",
       "slug": "guardians-the-superheroes"
     },
+    "gud-bud-gyang": {
+      "bmsCode": null,
+      "landscape": {
+        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526785-tu",
+        "file": "landscape-poster.jpg",
+        "height": 360,
+        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526785-tubrdswrnn-portrait.jpg",
+        "quality": 61,
+        "size": 20337,
+        "sizeKB": 19.86,
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526785-tubrdswrnn-portrait.jpg",
+        "type": "poster-bars",
+        "width": 640
+      },
+      "landscapeUrl": "",
+      "metadataHash": "925d11fa93b1170d833737f98f97f6b446a8d99323aaead7d33401790f2c9700",
+      "moviesdbCode": "ET00526785",
+      "name": "Gud Bud Gyang",
+      "poster": {
+        "file": "poster.jpg",
+        "height": 486,
+        "quality": 30,
+        "size": 20178,
+        "sizeKB": 19.71,
+        "sourceHash": "4192c9c2c12cb8d3c9c582df30cbeb66643e639e71a354a27cba51ea07ff36bb",
+        "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526785-tubrdswrnn-portrait.jpg",
+        "type": "original",
+        "width": 324
+      },
+      "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526785-tubrdswrnn-portrait.jpg",
+      "slug": "gud-bud-gyang"
+    },
     "guest": {
       "bmsCode": "_t_guest",
       "landscape": {
@@ -42539,33 +42699,33 @@
     "happiloop": {
       "bmsCode": null,
       "landscape": {
-        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526775-gc",
+        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526775-ac",
         "file": "landscape-poster.jpg",
         "height": 360,
-        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526775-gcgualdclg-portrait.jpg",
-        "quality": 72,
-        "size": 20155,
-        "sizeKB": 19.68,
-        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526775-gcgualdclg-portrait.jpg",
+        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526775-accrntlckc-portrait.jpg",
+        "quality": 67,
+        "size": 20276,
+        "sizeKB": 19.8,
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526775-accrntlckc-portrait.jpg",
         "type": "poster-bars",
         "width": 640
       },
       "landscapeUrl": "",
-      "metadataHash": "1a89cb84c3d76deec5a882c784e8102ebc79e65cac68e2df59589fb3fd9f55a0",
+      "metadataHash": "24fee3a11f724cc90e50ac82e4d511bb5928744527fd65c756dd963d9fceed4c",
       "moviesdbCode": "ET00526775",
       "name": "Happiloop",
       "poster": {
         "file": "poster.jpg",
         "height": 540,
-        "quality": 30,
-        "size": 20447,
+        "quality": 27,
+        "size": 20450,
         "sizeKB": 19.97,
-        "sourceHash": "affb0e31d41b1e71378a836539b61744e923e66cf8da371e3975adcefcb9d45e",
-        "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526775-gcgualdclg-portrait.jpg",
+        "sourceHash": "575acd8c4c72fd164658ded0a071859e9d14cbecde242b7d7deb0fab3020ed70",
+        "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526775-accrntlckc-portrait.jpg",
         "type": "original",
         "width": 360
       },
-      "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526775-gcgualdclg-portrait.jpg",
+      "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526775-accrntlckc-portrait.jpg",
       "slug": "happiloop"
     },
     "happy-be-happy": {
@@ -46345,21 +46505,21 @@
         "width": 640
       },
       "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/icom-by-com-et00520279-1790868901.jpg",
-      "metadataHash": "58f0c86e7c01df76386ee550321094bce528160da75b2aac76cca5a85e091e1d",
+      "metadataHash": "556999276dec060ec61b2d588b72c210e12b82bb57c1951e225b22dbc1c5a6bf",
       "moviesdbCode": null,
       "name": "Icom By Com",
       "poster": {
-        "fallbackReason": "404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/icom-by-com-et00520279-1790868901.jpg",
+        "fallbackReason": "no-poster-url",
         "file": "poster.jpg",
         "height": 600,
         "quality": 69,
         "size": 20232,
         "sizeKB": 19.76,
-        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/icom-by-com-et00520279-1790868901.jpg",
+        "sourceUrl": "",
         "type": "fallback",
         "width": 400
       },
-      "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/icom-by-com-et00520279-1790868901.jpg",
+      "posterUrl": "",
       "slug": "icom-by-com"
     },
     "icu": {
@@ -58886,33 +59046,33 @@
     "kisi-ko-batana-mat": {
       "bmsCode": null,
       "landscape": {
-        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526774-zr",
+        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526774-ts",
         "file": "landscape-poster.jpg",
         "height": 360,
-        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526774-zrvkdxxpfk-portrait.jpg",
-        "quality": 87,
-        "size": 19645,
-        "sizeKB": 19.18,
-        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526774-zrvkdxxpfk-portrait.jpg",
+        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526774-tsapjlbtxh-portrait.jpg",
+        "quality": 76,
+        "size": 19954,
+        "sizeKB": 19.49,
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526774-tsapjlbtxh-portrait.jpg",
         "type": "poster-bars",
         "width": 640
       },
       "landscapeUrl": "",
-      "metadataHash": "187d6f92647aef58a1517589044729dff1a79ca511ca7a35fa5bde10beaa38dd",
+      "metadataHash": "ce54bdc169e59110576bc2a8f7a43930450c9e70d2bbfbc55e238cf2033e3a19",
       "moviesdbCode": "ET00526774",
       "name": "Kisi Ko Batana Mat",
       "poster": {
         "file": "poster.jpg",
         "height": 600,
-        "quality": 52,
-        "size": 20386,
-        "sizeKB": 19.91,
-        "sourceHash": "159c393aea66b66385526c64637737231c8e537f86a3b190efe889ca6475a118",
-        "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526774-zrvkdxxpfk-portrait.jpg",
+        "quality": 28,
+        "size": 20223,
+        "sizeKB": 19.75,
+        "sourceHash": "f270391f10256bfeb732a7e12caab7c3f2d9de35a0a305369ef8cb4ccd11c180",
+        "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526774-tsapjlbtxh-portrait.jpg",
         "type": "original",
         "width": 400
       },
-      "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526774-zrvkdxxpfk-portrait.jpg",
+      "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526774-tsapjlbtxh-portrait.jpg",
       "slug": "kisi-ko-batana-mat"
     },
     "kismat-talkies": {
@@ -73820,6 +73980,38 @@
       "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00514186-tskhahlngv-portrait.jpg",
       "slug": "moodar-koodam-2-mission-possible"
     },
+    "moogajjana-koli": {
+      "bmsCode": null,
+      "landscape": {
+        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526784-ra",
+        "file": "landscape-poster.jpg",
+        "height": 360,
+        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526784-raewfzvkyu-portrait.jpg",
+        "quality": 84,
+        "size": 20225,
+        "sizeKB": 19.75,
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526784-raewfzvkyu-portrait.jpg",
+        "type": "poster-bars",
+        "width": 640
+      },
+      "landscapeUrl": "",
+      "metadataHash": "d45d6a667e176544b4c90cbbefc791899e296adce72c96645b4f75b103bf1499",
+      "moviesdbCode": "ET00526784",
+      "name": "Moogajjana Koli",
+      "poster": {
+        "file": "poster.jpg",
+        "height": 600,
+        "quality": 34,
+        "size": 20181,
+        "sizeKB": 19.71,
+        "sourceHash": "8a10571b36b91e10f0d2eaf3fdf99d9ac5b2281e6c5d71aaf1b2eeb97fd720bb",
+        "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526784-raewfzvkyu-portrait.jpg",
+        "type": "original",
+        "width": 400
+      },
+      "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526784-raewfzvkyu-portrait.jpg",
+      "slug": "moogajjana-koli"
+    },
     "mookuthi-amman-2": {
       "bmsCode": "_t_mookuthiamman2",
       "landscape": {
@@ -75414,6 +75606,37 @@
       },
       "posterUrl": "",
       "slug": "munni-matric-pass-2"
+    },
+    "muqabla": {
+      "bmsCode": "ET00036088",
+      "landscape": {
+        "fallbackReason": "explicit-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/ET00036088.jp",
+        "file": "landscape-poster.jpg",
+        "height": 360,
+        "quality": 93,
+        "size": 19803,
+        "sizeKB": 19.34,
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/ET00036088.jpg",
+        "type": "fallback",
+        "width": 640
+      },
+      "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/ET00036088.jpg",
+      "metadataHash": "0f79e5e064442083303090dde7bf30469e698cb7c27ee6a9c427aa4d857b6baa",
+      "moviesdbCode": null,
+      "name": "Muqabla",
+      "poster": {
+        "fallbackReason": "no-poster-url",
+        "file": "poster.jpg",
+        "height": 600,
+        "quality": 73,
+        "size": 20478,
+        "sizeKB": 20.0,
+        "sourceUrl": "",
+        "type": "fallback",
+        "width": 400
+      },
+      "posterUrl": "",
+      "slug": "muqabla"
     },
     "murabi": {
       "bmsCode": "_t_murabi",
@@ -89693,6 +89916,38 @@
       },
       "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00499549-enspvtxkdr-portrait.jpg",
       "slug": "purushaha"
+    },
+    "purushan": {
+      "bmsCode": null,
+      "landscape": {
+        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526786-gv",
+        "file": "landscape-poster.jpg",
+        "height": 360,
+        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526786-gvrczlewga-portrait.jpg",
+        "quality": 73,
+        "size": 20235,
+        "sizeKB": 19.76,
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526786-gvrczlewga-portrait.jpg",
+        "type": "poster-bars",
+        "width": 640
+      },
+      "landscapeUrl": "",
+      "metadataHash": "855e92aeabfcc2663d1bf73f51310d316647b6ce51f142997b03758ebf2ed2fc",
+      "moviesdbCode": "ET00526786",
+      "name": "Purushan",
+      "poster": {
+        "file": "poster.jpg",
+        "height": 600,
+        "quality": 26,
+        "size": 20079,
+        "sizeKB": 19.61,
+        "sourceHash": "94e8463e16debaa6c0e98465c06e348ec4cfb6a6f69a06847c80cef1d3a15cbe",
+        "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526786-gvrczlewga-portrait.jpg",
+        "type": "original",
+        "width": 400
+      },
+      "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526786-gvrczlewga-portrait.jpg",
+      "slug": "purushan"
     },
     "pushpa-2-the-rule": {
       "bmsCode": "_t_pushpa2therule",
@@ -118505,6 +118760,38 @@
       "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/udaala-et00469786-1762417653.jpg",
       "slug": "udaala"
     },
+    "udaan-ek-nai-shuruat": {
+      "bmsCode": null,
+      "landscape": {
+        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526795-vt",
+        "file": "landscape-poster.jpg",
+        "height": 360,
+        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526795-vtvmdgnqdt-portrait.jpg",
+        "quality": 72,
+        "size": 20352,
+        "sizeKB": 19.88,
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526795-vtvmdgnqdt-portrait.jpg",
+        "type": "poster-bars",
+        "width": 640
+      },
+      "landscapeUrl": "",
+      "metadataHash": "1b0856f4b159a2c303a14ff0335ef0f70ad9ac074e303fd66356b85b91768f7c",
+      "moviesdbCode": "ET00526795",
+      "name": "Udaan Ek Nai Shuruat",
+      "poster": {
+        "file": "poster.jpg",
+        "height": 540,
+        "quality": 31,
+        "size": 20113,
+        "sizeKB": 19.64,
+        "sourceHash": "deeaaf526c8c7150c2b7a455cace5927292501c8b75944343c86f217402360fa",
+        "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526795-vtvmdgnqdt-portrait.jpg",
+        "type": "original",
+        "width": 360
+      },
+      "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526795-vtvmdgnqdt-portrait.jpg",
+      "slug": "udaan-ek-nai-shuruat"
+    },
     "udaharane": {
       "bmsCode": null,
       "landscape": {
@@ -125117,6 +125404,38 @@
       },
       "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/yamudu-et00510050-1785484713.jpg",
       "slug": "yamudu"
+    },
+    "yarammi-neenu": {
+      "bmsCode": null,
+      "landscape": {
+        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526790-ek",
+        "file": "landscape-poster.jpg",
+        "height": 360,
+        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526790-ekyybesxcg-portrait.jpg",
+        "quality": 74,
+        "size": 20380,
+        "sizeKB": 19.9,
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526790-ekyybesxcg-portrait.jpg",
+        "type": "poster-bars",
+        "width": 640
+      },
+      "landscapeUrl": "",
+      "metadataHash": "39aace7f4a67db5100ff443c96442e3ca2cf4b4e95d2ce4c9e98955b36a53421",
+      "moviesdbCode": "ET00526790",
+      "name": "Yarammi Neenu",
+      "poster": {
+        "file": "poster.jpg",
+        "height": 540,
+        "quality": 32,
+        "size": 20428,
+        "sizeKB": 19.95,
+        "sourceHash": "47d786026b4b548eca973703a961f6ba7996fa44bc7a2613a9ef65fce9bbe3f4",
+        "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526790-ekyybesxcg-portrait.jpg",
+        "type": "original",
+        "width": 360
+      },
+      "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526790-ekyybesxcg-portrait.jpg",
+      "slug": "yarammi-neenu"
     },
     "yaru-potta-kodu": {
       "bmsCode": "_t_yarupottakodu",
