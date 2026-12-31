@@ -1,0 +1,35 @@
+{
+  "codes": {
+    "bms": "ET00039091"
+  },
+  "duration": "2 hrs 32 mins",
+  "genres": [
+    "Action",
+    "Crime",
+    "Drama",
+    "Thriller"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 360,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/kabali-et00039091-1798544472.jpg",
+      "type": "original",
+      "width": 640
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/kabali-et00039091-1798544472.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [],
+  "name": "Kabali",
+  "rating": "U",
+  "releaseDate": "2016-07-22",
+  "slug": "kabali",
+  "version": 1
+}
