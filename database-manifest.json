@@ -43048,21 +43048,21 @@
       "slug": "har-maidan-fateh"
     },
     "hari-hara-putra": {
-      "bmsCode": null,
+      "bmsCode": "ET00526743",
       "landscape": {
-        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526743-zx",
         "file": "landscape-poster.jpg",
         "height": 360,
-        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526743-zxglwngavt-portrait.jpg",
-        "quality": 76,
-        "size": 20014,
-        "sizeKB": 19.54,
-        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526743-zxglwngavt-portrait.jpg",
-        "type": "poster-bars",
+        "quality": 34,
+        "resolvedUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/hari-hara-putra-et00526744-1798113382.jpg",
+        "size": 20157,
+        "sizeKB": 19.68,
+        "sourceHash": "8b3a93deee0f6e8c68fe8880cb44f0e5a52179c93ef8cb22b4643399cf72430c",
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/hari-hara-putra-et00526744-1798113382.jpg",
+        "type": "original",
         "width": 640
       },
-      "landscapeUrl": "",
-      "metadataHash": "9187c9fc3087dde7ae18c52ddb8f84b6324559a5c449ba00c85eb7c4adbc683f",
+      "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/hari-hara-putra-et00526744-1798113382.jpg",
+      "metadataHash": "05e28f4866b6113e527d24503f6b18f4459b5ce564f6131f9cd40f9c6095cec3",
       "moviesdbCode": "ET00526743",
       "name": "Hari Hara Putra",
       "poster": {
@@ -107646,21 +107646,21 @@
       "slug": "super-hit"
     },
     "super-kaand": {
-      "bmsCode": null,
+      "bmsCode": "ET00513419",
       "landscape": {
-        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00513419-bt",
         "file": "landscape-poster.jpg",
-        "height": 360,
-        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00513419-btzkexuwma-portrait.jpg",
-        "quality": 71,
-        "size": 20374,
-        "sizeKB": 19.9,
-        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00513419-btzkexuwma-portrait.jpg",
-        "type": "poster-bars",
-        "width": 640
+        "height": 324,
+        "quality": 31,
+        "resolvedUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/super-kaand-et00513419-1791810128.jpg",
+        "size": 20442,
+        "sizeKB": 19.96,
+        "sourceHash": "7f2d6a65957f48317429e95a994f6a6af5d213be1c5b699bcd7c6447c5c75908",
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/super-kaand-et00513419-1791810128.jpg",
+        "type": "original",
+        "width": 576
       },
-      "landscapeUrl": "",
-      "metadataHash": "312f5fb56dccaa81eb470a5f9c78c5284cbc797a730dd39e12d0bee2bcb49907",
+      "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/super-kaand-et00513419-1791810128.jpg",
+      "metadataHash": "c67a3e2543deb22d47311eba4279ff514945d52c2d50216ace554be274923ee1",
       "moviesdbCode": "ET00513419",
       "name": "Super Kaand",
       "poster": {
@@ -121541,21 +121541,21 @@
       "slug": "vasudheva-sutham"
     },
     "vatt-che-vasudevji": {
-      "bmsCode": null,
+      "bmsCode": "ET00526763",
       "landscape": {
-        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526763-yt",
         "file": "landscape-poster.jpg",
         "height": 360,
-        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526763-ytedradpbx-portrait.jpg",
-        "quality": 76,
-        "size": 20310,
-        "sizeKB": 19.83,
-        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526763-ytedradpbx-portrait.jpg",
-        "type": "poster-bars",
+        "quality": 40,
+        "resolvedUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/vatt-che-vasudevji-et00526763-1798466572.jpg",
+        "size": 20479,
+        "sizeKB": 20.0,
+        "sourceHash": "df5d9e023c582b1658b3a7e2c23b6fe281d9a506d2dcb25f10b007ae7896679a",
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/vatt-che-vasudevji-et00526763-1798466572.jpg",
+        "type": "original",
         "width": 640
       },
-      "landscapeUrl": "",
-      "metadataHash": "0af3b1ef837eb377469c891bd389133ebc6fb522ae3a53a9ce914e93b54e5b4d",
+      "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/vatt-che-vasudevji-et00526763-1798466572.jpg",
+      "metadataHash": "4975aec751a31162b4b1285abc0635a85e80348a7951e6cf9ad9e7da9bd19b5e",
       "moviesdbCode": "ET00526763",
       "name": "Vatt Che Vasudevji",
       "poster": {
