@@ -36793,21 +36793,21 @@
       "slug": "g2-goodachari-2"
     },
     "gaaju-the-revolution": {
-      "bmsCode": null,
+      "bmsCode": "ET00526740",
       "landscape": {
-        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526740-qd",
         "file": "landscape-poster.jpg",
-        "height": 360,
-        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526740-qdecnpgqmn-portrait.jpg",
-        "quality": 67,
-        "size": 20477,
-        "sizeKB": 20.0,
-        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526740-qdecnpgqmn-portrait.jpg",
-        "type": "poster-bars",
-        "width": 640
+        "height": 324,
+        "quality": 28,
+        "resolvedUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/gaaju-the-revolution-et00526740-1798709027.jpg",
+        "size": 20246,
+        "sizeKB": 19.77,
+        "sourceHash": "e801e95f62183570bc6e754771085e28f60eeae591240eef778fb4bd9a80f601",
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/gaaju-the-revolution-et00526740-1798709027.jpg",
+        "type": "original",
+        "width": 576
       },
-      "landscapeUrl": "",
-      "metadataHash": "4039cd0856cf80d733e24af3fbcb7cbfbf3491177d946fa858c5af5895907ad7",
+      "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/gaaju-the-revolution-et00526740-1798709027.jpg",
+      "metadataHash": "b0bf42ed828beebd845c8d1e55b72143e965337bb52f086e62c51f24c6cec7a3",
       "moviesdbCode": "ET00526740",
       "name": "Gaaju The Revolution",
       "poster": {
@@ -68841,21 +68841,21 @@
       "slug": "mandaadi"
     },
     "manduka": {
-      "bmsCode": null,
+      "bmsCode": "ET00526759",
       "landscape": {
-        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526759-us",
         "file": "landscape-poster.jpg",
         "height": 360,
-        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526759-ustpxegkta-portrait.jpg",
-        "quality": 78,
-        "size": 20365,
-        "sizeKB": 19.89,
-        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526759-ustpxegkta-portrait.jpg",
-        "type": "poster-bars",
+        "quality": 35,
+        "resolvedUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/manduka-et00526759-1798449845.jpg",
+        "size": 20407,
+        "sizeKB": 19.93,
+        "sourceHash": "d9a08dcc5e88b1b916631d5cb7a3b04a891e96af24c794e81634558ebb4c1191",
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/manduka-et00526759-1798449845.jpg",
+        "type": "original",
         "width": 640
       },
-      "landscapeUrl": "",
-      "metadataHash": "6bab7bbcfb2d271e2c1552feea6bbd89ca6d98de8d3607c27b984169839b27b2",
+      "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/manduka-et00526759-1798449845.jpg",
+      "metadataHash": "c9dedcccec2f313c1dd307ae86607c09dcec6d36595d490b5e6920bbfa29355b",
       "moviesdbCode": "ET00526759",
       "name": "Manduka",
       "poster": {
@@ -108700,6 +108700,38 @@
       "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/swahid-pranamo-tumak-et00462456-1757678750.jpg",
       "slug": "swahid-pranamo-tumak"
     },
+    "swamy": {
+      "bmsCode": "ET00312892",
+      "landscape": {
+        "file": "landscape-poster.jpg",
+        "height": 324,
+        "quality": 25,
+        "resolvedUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/swamy-et00312892-1798446790.jpg",
+        "size": 20195,
+        "sizeKB": 19.72,
+        "sourceHash": "de80c92a6cf9c8712ba477853acc8e26c3fa6904f62140a1a4877671342f9431",
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/swamy-et00312892-1798446790.jpg",
+        "type": "original",
+        "width": 576
+      },
+      "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/swamy-et00312892-1798446790.jpg",
+      "metadataHash": "e63955608d51b0c098671bd56d90384bb0d41b9d27e5a0deec5dba81be6a6186",
+      "moviesdbCode": null,
+      "name": "Swamy",
+      "poster": {
+        "file": "poster.jpg",
+        "height": 600,
+        "quality": 67,
+        "size": 20178,
+        "sizeKB": 19.71,
+        "sourceHash": "158c6216c7645ba27cbae947406212edce988a1c86e8eaf6fdeb6ddc892bff34",
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/swamy-et00312892-1798446790.jpg",
+        "type": "original",
+        "width": 400
+      },
+      "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/swamy-et00312892-1798446790.jpg",
+      "slug": "swamy"
+    },
     "swapnasundari": {
       "bmsCode": "_t_swapnasundari",
       "landscape": {
@@ -108733,21 +108765,21 @@
       "slug": "swapnasundari"
     },
     "swarna-medini": {
-      "bmsCode": null,
+      "bmsCode": "ET00526658",
       "landscape": {
-        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526658-le",
         "file": "landscape-poster.jpg",
         "height": 360,
-        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526658-lenmccxgvt-portrait.jpg",
-        "quality": 79,
-        "size": 20183,
-        "sizeKB": 19.71,
-        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526658-lenmccxgvt-portrait.jpg",
-        "type": "poster-bars",
+        "quality": 27,
+        "resolvedUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/swarna-medini-et00526658-1797248288.jpg",
+        "size": 20456,
+        "sizeKB": 19.98,
+        "sourceHash": "f0746fbd22e324ee75c78c14503c6737e7d72cd54803e636c06ada76614d4d89",
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/swarna-medini-et00526658-1797248288.jpg",
+        "type": "original",
         "width": 640
       },
-      "landscapeUrl": "",
-      "metadataHash": "b0d9f9d916b978dd528f1daac493e50f9b3038578874c547ecd343694cb0b8fa",
+      "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/swarna-medini-et00526658-1797248288.jpg",
+      "metadataHash": "9b19c38473813d679b1b2745927e2d7749914ee18374172412dfa4102c748541",
       "moviesdbCode": "ET00526658",
       "name": "Swarna Medini",
       "poster": {
@@ -113649,33 +113681,33 @@
     "the-intern": {
       "bmsCode": null,
       "landscape": {
-        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00125035-sg",
+        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00125035-ef",
         "file": "landscape-poster.jpg",
         "height": 360,
-        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00125035-sgxhwmjuxg-portrait.jpg",
+        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00125035-eftngbhzjq-portrait.jpg",
         "quality": 95,
-        "size": 12227,
-        "sizeKB": 11.94,
-        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00125035-sgxhwmjuxg-portrait.jpg",
+        "size": 12251,
+        "sizeKB": 11.96,
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00125035-eftngbhzjq-portrait.jpg",
         "type": "poster-bars",
         "width": 640
       },
       "landscapeUrl": "",
-      "metadataHash": "a653fb86d67f785cf1ed511565c48742c25ddadfc6dc73fe43ffae06654f329c",
+      "metadataHash": "5658f5f731d82974cb3a1ed170dfa52ae69cd296595dcba376787066626c1809",
       "moviesdbCode": "ET00125035",
       "name": "The Intern",
       "poster": {
         "file": "poster.jpg",
         "height": 600,
         "quality": 95,
-        "size": 16142,
-        "sizeKB": 15.76,
-        "sourceHash": "885b5e754b13a7062f6273ca4afe155d5643032f5e1edcdeab9b0a1ffed33e61",
-        "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00125035-sgxhwmjuxg-portrait.jpg",
+        "size": 16324,
+        "sizeKB": 15.94,
+        "sourceHash": "db63a1fd869f1d39a8025bb63618bc1fc11a45d42d6b4c1fbd2402f7169f2ba2",
+        "sourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00125035-eftngbhzjq-portrait.jpg",
         "type": "original",
         "width": 400
       },
-      "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00125035-sgxhwmjuxg-portrait.jpg",
+      "posterUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00125035-eftngbhzjq-portrait.jpg",
       "slug": "the-intern"
     },
     "the-invite": {

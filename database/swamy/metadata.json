@@ -1,0 +1,33 @@
+{
+  "codes": {
+    "bms": "ET00312892"
+  },
+  "duration": "2 hrs 34 mins",
+  "genres": [
+    "Action",
+    "Romantic"
+  ],
+  "images": {
+    "landscape": {
+      "derived": false,
+      "file": "landscape-poster.jpg",
+      "height": 324,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/swamy-et00312892-1798446790.jpg",
+      "type": "original",
+      "width": 576
+    },
+    "poster": {
+      "file": "poster.jpg",
+      "height": 600,
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/xlarge/swamy-et00312892-1798446790.jpg",
+      "type": "original",
+      "width": 400
+    }
+  },
+  "languages": [],
+  "name": "Swamy",
+  "rating": "U",
+  "releaseDate": "2005-09-30",
+  "slug": "swamy",
+  "version": 1
+}
