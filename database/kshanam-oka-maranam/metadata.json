@@ -1,16 +1,20 @@
 {
   "codes": {
+    "bms": "ET00526669",
     "moviesdb": "ET00526669"
   },
-  "duration": null,
-  "genres": [],
+  "duration": "2 hrs 11 mins",
+  "genres": [
+    "Horror",
+    "Thriller"
+  ],
   "images": {
     "landscape": {
-      "derived": true,
+      "derived": false,
       "file": "landscape-poster.jpg",
       "height": 360,
-      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526669-yhmgrdbekz-portrait.jpg",
-      "type": "poster-bars",
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/kshanam-oka-maranam-et00526669-1797336170.jpg",
+      "type": "original",
       "width": 640
     },
     "poster": {
@@ -23,7 +27,7 @@
   },
   "languages": [],
   "name": "Kshanam Oka Maranam",
-  "rating": null,
+  "rating": "UA13",
   "releaseDate": "2027-01-01",
   "slug": "kshanam-oka-maranam",
   "version": 1

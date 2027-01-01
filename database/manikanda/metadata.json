@@ -1,16 +1,21 @@
 {
   "codes": {
+    "bms": "ET00526749",
     "moviesdb": "ET00526749"
   },
-  "duration": null,
-  "genres": [],
+  "duration": "1 hr 52 mins",
+  "genres": [
+    "Action",
+    "Devotional",
+    "Drama"
+  ],
   "images": {
     "landscape": {
-      "derived": true,
+      "derived": false,
       "file": "landscape-poster.jpg",
       "height": 360,
-      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526749-efnquallps-portrait.jpg",
-      "type": "poster-bars",
+      "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/manikanda-et00526749-1798121986.jpg",
+      "type": "original",
       "width": 640
     },
     "poster": {
@@ -23,7 +28,7 @@
   },
   "languages": [],
   "name": "Manikanda",
-  "rating": null,
+  "rating": "UA13",
   "releaseDate": "2027-01-01",
   "slug": "manikanda",
   "version": 1
