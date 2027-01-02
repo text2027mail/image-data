@@ -59172,21 +59172,21 @@
       "slug": "kisholoyer-golpo"
     },
     "kisi-ko-batana-mat": {
-      "bmsCode": null,
+      "bmsCode": "ET00526774",
       "landscape": {
-        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526774-ts",
         "file": "landscape-poster.jpg",
         "height": 360,
-        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526774-tsapjlbtxh-portrait.jpg",
-        "quality": 76,
-        "size": 19954,
-        "sizeKB": 19.49,
-        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526774-tsapjlbtxh-portrait.jpg",
-        "type": "poster-bars",
+        "quality": 47,
+        "resolvedUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/kisi-ko-batana-mat-et00526774-1798608818.jpg",
+        "size": 20389,
+        "sizeKB": 19.91,
+        "sourceHash": "e358345ec460203f5456fc21fbf4022a21ce14b2a8ac7d679cfb3d6d6ee80caa",
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/kisi-ko-batana-mat-et00526774-1798608818.jpg",
+        "type": "original",
         "width": 640
       },
-      "landscapeUrl": "",
-      "metadataHash": "ce54bdc169e59110576bc2a8f7a43930450c9e70d2bbfbc55e238cf2033e3a19",
+      "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/kisi-ko-batana-mat-et00526774-1798608818.jpg",
+      "metadataHash": "519e9c8308850567de33eef90c334cc1fc60dd63260284974303cff28dab0a8e",
       "moviesdbCode": "ET00526774",
       "name": "Kisi Ko Batana Mat",
       "poster": {
@@ -124959,21 +124959,21 @@
       "slug": "whispers-of-the-river"
     },
     "white-umbrella": {
-      "bmsCode": null,
+      "bmsCode": "ET00526764",
       "landscape": {
-        "fallbackReason": "derived-failed: 404 Client Error: Not Found for url: https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526764-hf",
         "file": "landscape-poster.jpg",
         "height": 360,
-        "posterSourceUrl": "https://assets-in.bmscdn.com/discovery-catalog/events/et00526764-hfubrkzqsj-portrait.jpg",
-        "quality": 83,
-        "size": 20094,
-        "sizeKB": 19.62,
-        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/et00526764-hfubrkzqsj-portrait.jpg",
-        "type": "poster-bars",
+        "quality": 62,
+        "resolvedUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/white-umbrella-et00526764-1798546528.jpg",
+        "size": 20374,
+        "sizeKB": 19.9,
+        "sourceHash": "b05a5a0737c165429a46a708722f272c3e1a0fbf9375f281a1252bf4a07a0f8e",
+        "sourceUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/white-umbrella-et00526764-1798546528.jpg",
+        "type": "original",
         "width": 640
       },
-      "landscapeUrl": "",
-      "metadataHash": "fcf7df61e2388dc83f495228782aec0d041ee6796f7de865f5fd8bd9548e5e70",
+      "landscapeUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/listing/medium/white-umbrella-et00526764-1798546528.jpg",
+      "metadataHash": "cb4bd0ba32dcdc379614f6d5e2d9913bf622ac6dbb3ba7e9ba52e6c52c034e92",
       "moviesdbCode": "ET00526764",
       "name": "White Umbrella",
       "poster": {
